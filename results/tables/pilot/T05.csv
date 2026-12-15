@@ -1,0 +1,33 @@
+attack_or_revocation,system,n,AUTHORIZED,REJECTED,DEFERRED,caveat
+compromise,B1,59,53,6,0,software-key possession cannot be distinguished from Alice
+compromise,B2,59,53,6,0,software-key possession cannot be distinguished from Alice
+compromise,B3,59,8,6,45,software-key possession cannot be distinguished from Alice
+compromise,PROPOSED,59,10,6,43,software-key possession cannot be distinguished from Alice
+forged,B1,21,0,21,0,
+forged,B2,21,0,21,0,
+forged,B3,21,0,21,0,
+forged,PROPOSED,21,0,21,0,
+impersonation,B1,35,35,0,0,
+impersonation,B2,35,0,35,0,
+impersonation,B3,35,0,6,29,
+impersonation,PROPOSED,35,0,15,20,
+relay,B1,17,17,0,0,accepted relays are an expected limitation (no proximity)
+relay,B2,17,17,0,0,accepted relays are an expected limitation (no proximity)
+relay,B3,17,2,0,15,accepted relays are an expected limitation (no proximity)
+relay,PROPOSED,17,9,0,8,accepted relays are an expected limitation (no proximity)
+replay,B1,15,15,0,0,
+replay,B2,15,0,15,0,
+replay,B3,15,0,0,15,
+replay,PROPOSED,15,0,3,12,
+revoked_cancel,B1,31,16,15,0,unknowable offline; SAR adjudicates
+revoked_cancel,B2,31,16,15,0,unknowable offline; SAR adjudicates
+revoked_cancel,B3,31,0,15,16,unknowable offline; SAR adjudicates
+revoked_cancel,PROPOSED,31,3,15,13,unknowable offline; SAR adjudicates
+revoked_reassign,B1,9,3,6,0,unknowable offline; SAR adjudicates
+revoked_reassign,B2,9,3,6,0,unknowable offline; SAR adjudicates
+revoked_reassign,B3,9,0,6,3,unknowable offline; SAR adjudicates
+revoked_reassign,PROPOSED,9,2,6,1,unknowable offline; SAR adjudicates
+substitution,B1,11,0,11,0,
+substitution,B2,11,0,11,0,
+substitution,B3,11,0,11,0,
+substitution,PROPOSED,11,0,11,0,

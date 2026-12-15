@@ -1,0 +1,10 @@
+{
+  "R1_reject_equal": false,
+  "R1_effect_pp": 2.107728337236534,
+  "R2_KC_noninferior": true,
+  "R3_UAR_noninferior": false,
+  "exposure_diff_pp": 2.083333333333333,
+  "calibration_transferred": false,
+  "score_adds_availability": false,
+  "fixed_rule_authorizes_more": false
+}

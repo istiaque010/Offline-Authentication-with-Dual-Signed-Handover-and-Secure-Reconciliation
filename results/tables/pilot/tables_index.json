@@ -1,0 +1,280 @@
+[
+  {
+    "artifact_id": "T01",
+    "outputs": [
+      "results/tables/pilot/T01.csv",
+      "results/tables/pilot/T01.md",
+      "results/tables/pilot/T01.tex"
+    ],
+    "sources": [
+      "config/default.yaml"
+    ],
+    "columns": [
+      "item",
+      "value"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T02",
+    "outputs": [
+      "results/tables/pilot/T02.csv",
+      "results/tables/pilot/T02.md",
+      "results/tables/pilot/T02.tex"
+    ],
+    "sources": [
+      "data/manifests/pilot_mix.jsonl"
+    ],
+    "columns": [
+      "item",
+      "value"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T03",
+    "outputs": [
+      "results/tables/pilot/T03.csv",
+      "results/tables/pilot/T03.md",
+      "results/tables/pilot/T03.tex"
+    ],
+    "sources": [
+      "config/baselines.yaml"
+    ],
+    "columns": [
+      "capability",
+      "B1",
+      "B2",
+      "B3",
+      "PROPOSED"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T04",
+    "outputs": [
+      "results/tables/pilot/T04.csv",
+      "results/tables/pilot/T04.md",
+      "results/tables/pilot/T04.tex"
+    ],
+    "sources": [
+      "results/processed/pilot/calibration.json",
+      "config/fare.yaml"
+    ],
+    "columns": [
+      "parameter",
+      "definition",
+      "default",
+      "calibrated (tau=0.05)"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T05",
+    "outputs": [
+      "results/tables/pilot/T05.csv",
+      "results/tables/pilot/T05.md",
+      "results/tables/pilot/T05.tex"
+    ],
+    "sources": [
+      "results/processed/pilot/t05_attack_outcomes.csv"
+    ],
+    "columns": [
+      "attack_or_revocation",
+      "system",
+      "n",
+      "AUTHORIZED",
+      "REJECTED",
+      "DEFERRED",
+      "caveat"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T06",
+    "outputs": [
+      "results/tables/pilot/T06.csv",
+      "results/tables/pilot/T06.md",
+      "results/tables/pilot/T06.tex"
+    ],
+    "sources": [
+      "results/raw/pilot/trials.jsonl"
+    ],
+    "columns": [
+      "invariant",
+      "property",
+      "checks",
+      "failures",
+      "note"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T07",
+    "outputs": [
+      "results/tables/pilot/T07.csv",
+      "results/tables/pilot/T07.md",
+      "results/tables/pilot/T07.tex"
+    ],
+    "sources": [
+      "results/processed/pilot/t07_operation_counts.csv"
+    ],
+    "columns": [
+      "system",
+      "level",
+      "n",
+      "auth.ed25519_sign",
+      "auth.ed25519_verify",
+      "auth.sha256",
+      "handover.ed25519_sign",
+      "handover.ed25519_verify",
+      "handover.sha256",
+      "qr_auth",
+      "qr_handover",
+      "sar.ed25519_verify",
+      "sar.sha256"
+    ],
+    "method": "median of instrumented counters"
+  },
+  {
+    "artifact_id": "T08",
+    "outputs": [
+      "results/tables/pilot/T08.csv",
+      "results/tables/pilot/T08.md",
+      "results/tables/pilot/T08.tex"
+    ],
+    "sources": [
+      "results/processed/pilot/t08_ablation.csv"
+    ],
+    "columns": [
+      "variant",
+      "feasible",
+      "weights",
+      "step_up",
+      "defer",
+      "test_UAR",
+      "test_LDSR",
+      "LDSR_diff_vs_full_pp",
+      "ci95_low_pp",
+      "ci95_high_pp"
+    ],
+    "method": "paired bootstrap 95% CI"
+  },
+  {
+    "artifact_id": "T10",
+    "outputs": [
+      "results/tables/pilot/T10.csv",
+      "results/tables/pilot/T10.md",
+      "results/tables/pilot/T10.tex"
+    ],
+    "sources": [
+      "results/processed/pilot/t10_hypothesis_tests.csv"
+    ],
+    "columns": [
+      "comparison",
+      "primary",
+      "family",
+      "LDSR_PROPOSED",
+      "LDSR_comparator",
+      "effect_pp",
+      "ci95_low_pp",
+      "ci95_high_pp",
+      "p_value",
+      "test",
+      "n_legit_offline",
+      "n_unauth_offline",
+      "p_holm",
+      "test_UAR_PROPOSED",
+      "test_UAR_comparator",
+      "discordant_P_only",
+      "discordant_comp_only"
+    ],
+    "method": "paired bootstrap + exact McNemar, Holm"
+  },
+  {
+    "artifact_id": "ST01",
+    "outputs": [
+      "results/tables/pilot/ST01.csv",
+      "results/tables/pilot/ST01.md",
+      "results/tables/pilot/ST01.tex"
+    ],
+    "sources": [
+      "results/processed/pilot/sensitivity_alpha.csv"
+    ],
+    "columns": [
+      "alpha",
+      "feasible",
+      "n_cases",
+      "weights",
+      "step_up",
+      "defer",
+      "b3_max_age_s",
+      "test_UAR_PROPOSED",
+      "test_UAR_B3",
+      "test_LDSR_PROPOSED",
+      "test_LDSR_B3",
+      "LDSR_diff_pp",
+      "ci95_low_pp",
+      "ci95_high_pp",
+      "mcnemar_p"
+    ],
+    "method": "per-alpha recalibration; paired bootstrap; exact McNemar (exploratory)"
+  },
+  {
+    "artifact_id": "T09",
+    "outputs": [
+      "results/tables/pilot/T09.csv",
+      "results/tables/pilot/T09.md",
+      "results/tables/pilot/T09.tex"
+    ],
+    "sources": [
+      "results/raw/pilot/bench_f13_sar_categories.csv",
+      "results/raw/pilot/trials.jsonl"
+    ],
+    "columns": [
+      "source",
+      "event_category",
+      "expected_final",
+      "n",
+      "matching",
+      "double_fulfillment"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "QT01",
+    "outputs": [
+      "results/tables/pilot/QT01.csv",
+      "results/tables/pilot/QT01.md",
+      "results/tables/pilot/QT01.tex"
+    ],
+    "sources": [
+      "results/raw/pilot/bench_qf01_payload.csv"
+    ],
+    "columns": [
+      "item",
+      "value"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "QT02",
+    "outputs": [
+      "results/tables/pilot/QT02.csv",
+      "results/tables/pilot/QT02.md",
+      "results/tables/pilot/QT02.tex"
+    ],
+    "sources": [
+      "results/raw/pilot/qr_measurements_protocol.csv"
+    ],
+    "columns": [
+      "message_type",
+      "direction",
+      "emitted",
+      "max_frames",
+      "qr_versions",
+      "fields"
+    ],
+    "method": "counts"
+  }
+]

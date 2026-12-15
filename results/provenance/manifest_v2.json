@@ -1,0 +1,60 @@
+{
+  "stage": "v2",
+  "timestamp_utc": "2026-10-29T03:38:33Z",
+  "git_commit": "d530831d2fbfb4f9e5e3a81d63263a5767e8dd2d",
+  "environment": {
+    "OS": "Windows-11-10.0.26200-SP0",
+    "CPU": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "Logical CPUs": "24",
+    "RAM (GB)": "63.7",
+    "Python": "3.12.10",
+    "SQLite": "3.49.1",
+    "cryptography": "50.0.2",
+    "cbor2": "6.1.5",
+    "qrcode": "8.2",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.3",
+    "pytest": "9.2.0",
+    "pillow": "13.0.0"
+  },
+  "config_hash": "8bb4b15002f2723414241fd1baadb2b4613f0e4abfa29113f70afb8ef35ef433",
+  "config_files": {
+    "config\\baselines.yaml": "85242cfb5ea5e6cec613baab704ec6590e15b8023b37d2ab5a938429c0e05b79",
+    "config\\crypto.yaml": "9970a3884b80cdb2840ffa5cc5b8ee62b67d617fe75f15a5b368d8b33887bcfb",
+    "config\\default.yaml": "4e474852789df423f77f8e84c89c1c3d5e83c8e575d926bd90014817c3a18ae2",
+    "config\\experiment_plan.yaml": "9e3c87662638079d9735b7255e850d7938b05944dd76ffe0a5b528fc4f0136c7",
+    "config\\fare.yaml": "d666acc5e08852017c645066e1daea1ea8839203a3e083513f0ae705b6c00c06",
+    "config\\plotting.yaml": "42111bd816440c9ac6b9e1a7f1e8bb6791de9c1265b1448a50e8404e8316ad06",
+    "config\\qr.yaml": "788d6d6aa4cb07536882bdaf571d1ea21e4f845e1281fd8974169bcf90cdfd82",
+    "config\\scenarios.yaml": "e1a81caede144d47235bfe20c1a02fedf081a6965549bf02b2106a6dd88c14dc",
+    "config\\workload.yaml": "75d6a02b5a640f14caa78d3a068cd61144394b91002d715fb5cbf0b205765184"
+  },
+  "manifests": {
+    "data\\manifests\\v2_corr.jsonl": "37aeb10d46f49e6634b8e325b0bee44d178846d4f966490d1902d66c372a4766",
+    "data\\manifests\\v2_f04.jsonl": "ca7b2f33a64243cc6c5b09658c6507372d6139249f3d7ee25651b596fd191a9b",
+    "data\\manifests\\v2_families.jsonl": "7837a0a855d8be1058f30aaaf4eca936f025502407a5ade6e306c82cef100bac",
+    "data\\manifests\\v2_mix.jsonl": "c10c660cf6a5ebb84de5938d457067ced1587c87ce44b5398604614ff6655ec4",
+    "data\\manifests\\v2_rev.jsonl": "f62035a0b8c66fae5f51e227744b4ffeb795357d62ddedfb559e9974d68557fd",
+    "data\\manifests\\v2_sensitivity.jsonl": "d954addc3936354553fa71504560db92776ba09f976e4e4265a40cd344de3824"
+  },
+  "raw_artifacts": {
+    "results\\raw\\v2\\bench_f12_sar_throughput.csv": "a4d4aa310f2844bdaff309daef6e0e932d2f450aea28df2679911f1fce6b9f5a",
+    "results\\raw\\v2\\bench_f12b_sar_batch_sweep.csv": "72f86882369dfda00428bfc06e84558186c5362403de3d16844919427663485d",
+    "results\\raw\\v2\\bench_f13_sar_categories.csv": "fc31c775ea443acdede8d1aa1d5a21cf67b3019a1e04b3bb59fa54c7f182ee69",
+    "results\\raw\\v2\\bench_sar_race_crash.json": "acdc75edb1fb3320f60781076d176fd273cd90622815586cf2cbc3b5f6be755e",
+    "results\\raw\\v2\\qr_measurements_protocol.csv": "0f3a38d9f09baf092295626a33be4decc02e7c8fb26637695650881fbd9b619b",
+    "results\\raw\\v2\\reconciliation_protocol.csv": "f4f21c8941f32de32d3765abbe3ce06124ddf853e35ffaff00b0d0bec0899056",
+    "results\\raw\\v2\\timings.csv": "d0ef5e2eaf44a9c5f8c2fd91f644896385b46058512e16aebdf94e6978872966",
+    "results\\raw\\v2\\trials.jsonl": "cc13b4516e96b5e64eb56f014f08f512979636fb7bb67aae832876083cc09896",
+    "results\\raw\\v2\\trials_confirm.jsonl": "37fee86ec61e6ee9dfc27fb207ba673a858bdf2aa9545e59cbd29a174c74b70b",
+    "results\\raw\\v2\\trials_designed.jsonl": "bc0945247316313d04d3306e4fc210f20b3ff5aa6a656cfaa59ef56383774df4",
+    "results\\raw\\v2\\trials_explore.jsonl": "d7be026dabe805fd51d2d12378c4907463766d3ddbd3b3e0cda5e9d42b8ed7d9",
+    "results\\raw\\v2\\trials_families.jsonl": "a118ad080b52100e57ad3aef8031826c4a746cca0777437f06b07ddd3a1c8b72",
+    "results\\raw\\v2\\trials_sensitivity.jsonl": "c86908ea0d0faa6f0c81f4e18fffdcf0f30497d59c8ce89656c336a3ea38ce6d"
+  }
+}

@@ -1,0 +1,265 @@
+(* VARIANT of handover.pv: every honest recipient key sk_A may be stolen (event LeakA, key sent to the attacker). Expected: the authentication and record-integrity queries FAIL unless LeakA is allowed.
+   Only the lines marked MUTATION / VARIANT and the query block differ from handover.pv. *)
+
+(* ===========================================================================
+   handover.pv -- ProVerif model of the offline delivery handover protocol
+   (OAC + AOAP challenge-response + DSHR dual-signed record + SAR upload check).
+
+   Source of truth (the code wins over the paper):
+     src/offline_delivery/protocol/oac.py       OAC body, sign_oac / open_oac
+     src/offline_delivery/protocol/policy.py    signed assignment
+     src/offline_delivery/protocol/aoap.py      challenge_digest, sign_challenge, verify_response
+     src/offline_delivery/protocol/dshr.py      transcript_hash, statement, statement_digest,
+                                                sign_statement, verify_dshr, event_id
+     src/offline_delivery/protocol/messages.py  seal / open_sealed  (TAG || 0x00 || bytes)
+     src/offline_delivery/actors/alice.py       recipient: answer_challenge, on_result, sign_handover
+     src/offline_delivery/actors/bob.py         courier: begin/_mandatory, make_challenge,
+                                                on_response, auth_result, on_handover
+     src/offline_delivery/actors/server.py      issue_oac, assign, _authenticate_upload, _verify
+
+   Variant knobs: this file is the reference model. Variant files are copies with a
+   single, marked change (search for "MUTATION" / "VARIANT").
+
+   ABSTRACTIONS (see README.md for the full list):
+     * Ed25519 = ideal signature with message recovery (conservative: the attacker
+       learns every signed message). SHA-256 = free (injective, one-way) function.
+     * Canonical CBOR encodings = ProVerif tuples (unambiguous, as OD-CBOR-1 intends).
+     * Domain tags (OAC-v1, AUTH-v1, DSHR-v1, UPLOAD-v1, ...) = distinct constants.
+     * Time is not modelled: validity windows, status age, challenge lifetime (120 s),
+       FARE risk scoring and revocation are abstracted as "always pass". The handover
+       time t_i is a fresh name chosen by the courier, and the recipient's tolerance
+       check on t_i is modelled as accepting ANY t_i (over-approximation).
+     * The optional UV second factor (sigma_UV) is not modelled; sig_uv = NOUV.
+     * Location is not modelled: QR and upload channels are public Dolev-Yao channels.
+     * Server state (UNIQUE fulfilment, event_id dedup, crash atomicity) is not modelled.
+   =========================================================================== *)
+
+(* ---------------- channels: both fully attacker controlled ---------------- *)
+free qr: channel.     (* the optical QR channel between the two phones *)
+free net: channel.    (* provisioning broadcast + reconnection upload channel *)
+
+(* ---------------- primitives ---------------- *)
+type skey.
+type pkey.
+fun pk(skey): pkey.
+fun sign(bitstring, skey): bitstring.
+(* verification with message recovery: getting the message back from a signature is
+   strictly more power for the attacker than Ed25519 gives (sound over-approximation). *)
+reduc forall m: bitstring, k: skey; checksign(sign(m, k), pk(k)) = m.
+fun H(bitstring): bitstring.          (* SHA-256 over canonical CBOR *)
+
+(* domain-separation tags / labels (constants.py DOMAIN_x and LABEL_x) *)
+const TAG_OAC, TAG_ASSIGN, TAG_AUTH, TAG_DSHR, TAG_UPLOAD: bitstring.
+const LBL_AUTH, LBL_TRANSCRIPT, LBL_HANDOVER, LBL_EVENT: bitstring.
+const PERM_RECEIVE: bitstring.        (* "RECEIVE_PACKAGE" *)
+const MEANING: bitstring.             (* dshr.MEANING *)
+const AUTHORIZED: bitstring.          (* Decision.AUTHORIZED *)
+const LVL_STD: bitstring.             (* FareLevel.STANDARD_AUTH *)
+const NOUV: bitstring.                (* sig_uv = null *)
+
+(* ---------------- server-side and provisioning state ---------------- *)
+table recipients(pkey).                                   (* server.customers *)
+table couriers(pkey).                                     (* server.couriers, ACTIVE *)
+table issuedOAC(bitstring).                               (* server.oacs (issued copy) *)
+table assignedTo(bitstring, pkey).                        (* server.assignments: pkg -> courier pk *)
+table recipientOAC(pkey, bitstring, bitstring, pkey, bitstring, bitstring).
+      (* Alice.provision: (pkA, order, pkg, pkB, oac body, sigma_S), authentic online provisioning *)
+
+(* ---------------- events ---------------- *)
+event Issued(bitstring, bitstring, pkey, pkey).                        (* o, p, pkA, pkB *)
+event CorruptA(pkey).          (* a dishonest customer key, fully attacker controlled *)
+event CorruptB(pkey).          (* a dishonest courier key, fully attacker controlled *)
+event LeakA(pkey).            (* VARIANT leaked_ska: an honest recipient key is stolen *)
+(* AOAP *)
+event RecipientSigned(pkey, pkey, bitstring, bitstring, bitstring, bitstring).
+      (* pkA, pkB, o, p, sid, rB *)
+event CourierAccept(pkey, pkey, bitstring, bitstring, bitstring, bitstring).
+      (* pkA, pkB, o, p, sid, rB  -- Bob.on_response returns AUTHORIZED *)
+(* DSHR *)
+event RecipientSignedStmt(pkey, pkey, bitstring, bitstring, bitstring, bitstring, bitstring, bitstring).
+      (* pkA, pkB, o, p, sid, rB, h_auth, t_i *)
+event CourierSealed(pkey, pkey, bitstring, bitstring, bitstring, bitstring, bitstring, bitstring).
+(* SAR *)
+event ServerAccept(pkey, pkey, bitstring, bitstring, bitstring, bitstring, bitstring, bitstring).
+      (* pkA, pkB, o, p, sid, rB, h_auth, t_i -- Server._verify passes all checks *)
+
+(* ---------------- message builders (mirror the code) ---------------- *)
+(* aoap.challenge_digest: m = H(["AUTH-v1", rb, sid, order_id, package_id, pk_b]) *)
+letfun mAuth(rB: bitstring, s0: bitstring, o: bitstring, p: bitstring, pkB: pkey) =
+  H((LBL_AUTH, rB, s0, o, p, pkB)).
+(* dshr.transcript_hash: H(["TRANSCRIPT-v1", H(oac_bytes), challenge, sig_a, sig_uv, level]) *)
+letfun hAuth(oacb: bitstring, ch: bitstring, sigA: bitstring, uv: bitstring, lvl: bitstring) =
+  H((LBL_TRANSCRIPT, H(oacb), ch, sigA, uv, lvl)).
+(* dshr.statement + statement_digest: D = H(["HANDOVER-v1", {order,pkg,s0,h_auth,t_i,pk_a,pk_b,meaning}]) *)
+letfun stmt(o: bitstring, p: bitstring, s0: bitstring, ha: bitstring, ti: bitstring, pkA: pkey, pkB: pkey) =
+  (o, p, s0, ha, ti, pkA, pkB, MEANING).
+
+(* ===========================================================================
+   Server: issuing (server.assign + server.issue_oac), before the outage.
+   The server binds a fresh order/package to one registered recipient and one
+   registered courier. Status snapshot, validity and policy fields are folded into
+   the constant PERM_RECEIVE / fresh oac_id (not modelled).
+   =========================================================================== *)
+let Issue(skS: skey) =
+  get recipients(pkA) in
+  get couriers(pkB) in
+  new o: bitstring; new p: bitstring; new oacid: bitstring;
+  let oacb = (oacid, o, p, pkA, pkB, PERM_RECEIVE) in
+  let soac = sign((TAG_OAC, oacb), skS) in
+  let asgb = (o, p, pkB, pkA) in
+  let sasg = sign((TAG_ASSIGN, asgb), skS) in
+  event Issued(o, p, pkA, pkB);
+  insert issuedOAC(oacb);
+  insert assignedTo(p, pkB);
+  insert recipientOAC(pkA, o, p, pkB, oacb, soac);
+  out(net, (oacb, soac));          (* the OAC is not secret *)
+  out(net, (asgb, sasg)).          (* signed assignment delivered to the courier *)
+
+(* ===========================================================================
+   Recipient (Alice), key skA.
+   =========================================================================== *)
+(* Alice.present: show any of her OACs as M1 (QR). *)
+let RecipientPresent(pkA: pkey) =
+  get recipientOAC(=pkA, o, p, pkB, oacb, soac) in
+  out(qr, (oacb, soac)).
+
+(* Alice.answer_challenge + on_result + sign_handover for one challenge. *)
+let RecipientSession(skA: skey) =
+  let pkA = pk(skA) in
+  (* M2 CHALLENGE {rb, sid, order_id, package_id, pk_b} *)
+  in(qr, ch: bitstring);
+  let (rB: bitstring, ssid: bitstring, o: bitstring, p: bitstring, pkB: pkey) = ch in
+  (* mine = OAC for package_id; require order_id and pk_b to match it *)
+  get recipientOAC(=pkA, =o, =p, =pkB, oacb, soac) in
+  let sigA = sign((TAG_AUTH, mAuth(rB, ssid, o, p, pkB)), skA) in
+  event RecipientSigned(pkA, pkB, o, p, ssid, rB);
+  out(qr, (ssid, sigA));                                   (* M3 RESPONSE *)
+  (* M4 AUTH_RESULT {sid, decision, level, t_i}: unauthenticated; level and t_i are taken as sent.
+     Alice requires decision = AUTHORIZED and |t_i - local_now| <= tolerance; the clock check
+     is abstracted to "any t_i passes". *)
+  in(qr, (=ssid, =AUTHORIZED, lvl: bitstring, ti: bitstring));
+  let ha = hAuth(oacb, ch, sigA, NOUV, lvl) in
+  let st = stmt(o, p, ssid, ha, ti, pkA, pkB) in
+  let D = H((LBL_HANDOVER, st)) in
+  event RecipientSignedStmt(pkA, pkB, o, p, ssid, rB, ha, ti);
+  out(qr, (ssid, D, sign((TAG_DSHR, D), skA))).           (* M5 HANDOVER_ACK {sid, d, sig_da} *)
+
+(* ===========================================================================
+   Courier (Bob), key skB: one delivery attempt.
+   =========================================================================== *)
+let CourierSession(skB: skey, pkS: pkey) =
+  let pkB = pk(skB) in
+  (* the signed assignment in Bob's store (Bob.add_assignment verifies sigma_S) *)
+  in(net, (asgb: bitstring, sasg: bitstring));
+  if checksign(sasg, pkS) = (TAG_ASSIGN, asgb) then
+  let (ao: bitstring, ap: bitstring, =pkB, apkA: pkey) = asgb in      (* courier_pk = own pk *)
+  (* M1: OAC from the QR; open_oac verifies sigma_S *)
+  in(qr, (oacb: bitstring, soac: bitstring));
+  if checksign(soac, pkS) = (TAG_OAC, oacb) then
+  let (oacid: bitstring, o: bitstring, p: bitstring, pkA: pkey, =pkB, perm: bitstring) = oacb in
+  (* Bob._mandatory: package, order, courier, recipient key, permission *)
+  if p = ap then if o = ao then if pkA = apkA then if perm = PERM_RECEIVE then
+  (* M2: Bob.make_challenge *)
+  new rB: bitstring; new ssid: bitstring;
+  let ch = (rB, ssid, o, p, pkB) in
+  out(qr, ch);
+  (* M3: Bob.on_response -- sid must equal this session's sid; sid not yet used
+     (fresh per session, so used_sids is implicit); verify sigma_A over m *)
+  in(qr, (=ssid, sigA: bitstring));
+  if checksign(sigA, pkA) = (TAG_AUTH, mAuth(rB, ssid, o, p, pkB)) then
+  event CourierAccept(pkA, pkB, o, p, ssid, rB);
+  (* M4: Bob.auth_result proposes t_i (abstract fresh value) *)
+  new ti: bitstring;
+  out(qr, (ssid, AUTHORIZED, LVL_STD, ti));
+  (* M5: Bob.on_handover -- rebuild the statement from Bob's own record *)
+  in(qr, (=ssid, d: bitstring, sigDA: bitstring));
+  let ha = hAuth(oacb, ch, sigA, NOUV, LVL_STD) in
+  let st = stmt(o, p, ssid, ha, ti, pkA, pkB) in
+  let D = H((LBL_HANDOVER, st)) in
+  if d = D then
+  if checksign(sigDA, pkA) = (TAG_DSHR, D) then
+  let sigDB = sign((TAG_DSHR, D), skB) in
+  event CourierSealed(pkA, pkB, o, p, ssid, rB, ha, ti);
+  (* upload bundle {courier_pk, oac, challenge, sig_a, sig_uv, level, record}, sealed UPLOAD-v1 *)
+  let bundle = (pkB, (oacb, soac), ch, sigA, NOUV, LVL_STD, (ti, st, sigDA, sigDB)) in
+  out(net, (bundle, sign((TAG_UPLOAD, bundle), skB))).
+
+(* ===========================================================================
+   Server reconciliation: Server._authenticate_upload + Server._verify (dshr profile,
+   holder_proof = true). Revocation adjudication, t_i <= now, dedup and the
+   fulfilment UNIQUE constraint are not modelled; ServerAccept = all crypto checks pass.
+   =========================================================================== *)
+let ServerReconcile(skS: skey) =
+  let pkS = pk(skS) in
+  in(net, (bundle: bitstring, sup: bitstring));
+  let (pkB: pkey, (oacb: bitstring, soac: bitstring), ch: bitstring, sigA: bitstring,
+       uv: bitstring, lvl: bitstring, (ti: bitstring, st: bitstring, sigDA: bitstring, sigDB: bitstring)) = bundle in
+  (* _authenticate_upload: courier_pk is a registered ACTIVE courier; seal verifies *)
+  get couriers(=pkB) in
+  if checksign(sup, pkB) = (TAG_UPLOAD, bundle) then
+  (* _verify: OAC signature, issued copy, assigned courier == uploader == oac.pk_b *)
+  if checksign(soac, pkS) = (TAG_OAC, oacb) then
+  get issuedOAC(=oacb) in
+  let (oacid: bitstring, o: bitstring, p: bitstring, pkA: pkey, =pkB, perm: bitstring) = oacb in
+  get assignedTo(=p, =pkB) in
+  (* challenge binding and recipient signature *)
+  let (rB: bitstring, ssid: bitstring, =o, =p, =pkB) = ch in
+  if checksign(sigA, pkA) = (TAG_AUTH, mAuth(rB, ssid, o, p, pkB)) then
+  (* recompute the statement; st must equal it and st.t_i must equal record.t_i *)
+  let ha = hAuth(oacb, ch, sigA, uv, lvl) in
+  let (=o, =p, =ssid, =ha, sti: bitstring, =pkA, =pkB, =MEANING) = st in
+  if sti = ti then
+  (* verify_dshr: both signatures over D with the statement's pk_a and pk_b *)
+  let D = H((LBL_HANDOVER, st)) in
+  if checksign(sigDA, pkA) = (TAG_DSHR, D) then
+  if checksign(sigDB, pkB) = (TAG_DSHR, D) then
+  (* EID = H(["EVENT-v1", order, pkg, sid, pk_b]) -- the identity used for dedup *)
+  let eid = H((LBL_EVENT, o, p, ssid, pkB)) in
+  event ServerAccept(pkA, pkB, o, p, ssid, rB, ha, ti).
+
+(* ===========================================================================
+   Queries (VARIANT leaked_ska: honest recipients' sk_A may leak, event LeakA)
+   =========================================================================== *)
+(* L1 expected FALSE: the main-model authentication query, without a LeakA disjunct *)
+query pkA: pkey, pkB: pkey, o: bitstring, p: bitstring, sess: bitstring, rB: bitstring;
+  event(CourierAccept(pkA, pkB, o, p, sess, rB)) ==>
+    event(RecipientSigned(pkA, pkB, o, p, sess, rB)) || event(CorruptA(pkA)).
+(* L2 expected FALSE: server-side record integrity, without a LeakA disjunct *)
+query pkA: pkey, pkB: pkey, o: bitstring, p: bitstring, sess: bitstring, rB: bitstring, ha: bitstring, ti: bitstring;
+  event(ServerAccept(pkA, pkB, o, p, sess, rB, ha, ti)) ==>
+    event(RecipientSignedStmt(pkA, pkB, o, p, sess, rB, ha, ti)) || event(CorruptA(pkA)).
+(* L3 expected TRUE: key leakage is the only way to break L1 *)
+query pkA: pkey, pkB: pkey, o: bitstring, p: bitstring, sess: bitstring, rB: bitstring;
+  event(CourierAccept(pkA, pkB, o, p, sess, rB)) ==>
+    event(RecipientSigned(pkA, pkB, o, p, sess, rB)) || event(CorruptA(pkA)) || event(LeakA(pkA)).
+(* L4 expected TRUE: key leakage is the only way to break L2 *)
+query pkA: pkey, pkB: pkey, o: bitstring, p: bitstring, sess: bitstring, rB: bitstring, ha: bitstring, ti: bitstring;
+  event(ServerAccept(pkA, pkB, o, p, sess, rB, ha, ti)) ==>
+    event(RecipientSignedStmt(pkA, pkB, o, p, sess, rB, ha, ti)) || event(CorruptA(pkA)) || event(LeakA(pkA)).
+(* L5 expected TRUE: courier accountability does not depend on sk_A *)
+query pkA: pkey, pkB: pkey, o: bitstring, p: bitstring, sess: bitstring, rB: bitstring, ha: bitstring, ti: bitstring;
+  event(ServerAccept(pkA, pkB, o, p, sess, rB, ha, ti)) ==>
+    event(CourierSealed(pkA, pkB, o, p, sess, rB, ha, ti)) || event(CorruptB(pkB)).
+
+(* ===========================================================================
+   System
+   =========================================================================== *)
+process
+  new skS: skey;
+  let pkS = pk(skS) in
+  out(net, pkS);
+  (
+    (* honest recipients, unbounded; each runs unboundedly many sessions *)
+    (! new skA: skey; let pkA = pk(skA) in insert recipients(pkA); out(net, pkA);
+         ((! RecipientPresent(pkA)) | (! RecipientSession(skA))
+          | (event LeakA(pkA); out(net, skA))))   (* VARIANT leaked_ska *)
+  | (* honest couriers *)
+    (! new skB: skey; let pkB = pk(skB) in insert couriers(pkB); out(net, pkB);
+         (! CourierSession(skB, pkS)))
+  | (* dishonest customers registered with the server (attacker holds the key) *)
+    (! new skM: skey; event CorruptA(pk(skM)); insert recipients(pk(skM)); out(net, skM))
+  | (* dishonest couriers registered with the server (attacker holds the key) *)
+    (! new skE: skey; event CorruptB(pk(skE)); insert couriers(pk(skE)); out(net, skE))
+  | (! Issue(skS))
+  | (! ServerReconcile(skS))
+  )

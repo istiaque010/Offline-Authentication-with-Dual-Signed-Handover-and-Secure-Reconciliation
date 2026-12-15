@@ -1,0 +1,62 @@
+{
+  "stage": "main",
+  "timestamp_utc": "2026-10-28T06:54:53Z",
+  "git_commit": "HEAD",
+  "environment": {
+    "OS": "Windows-11-10.0.26200-SP0",
+    "CPU": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "Logical CPUs": "24",
+    "RAM (GB)": "63.7",
+    "Python": "3.12.10",
+    "SQLite": "3.49.1",
+    "cryptography": "50.0.2",
+    "cbor2": "6.1.5",
+    "qrcode": "8.2",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.3",
+    "pytest": "9.2.0",
+    "pillow": "13.0.0"
+  },
+  "config_hash": "1c4bf6b03bd5042dfda21740d2b71aeb9ef3bb32b4d1529d29c031409e4a5f58",
+  "config_files": {
+    "config\\baselines.yaml": "85242cfb5ea5e6cec613baab704ec6590e15b8023b37d2ab5a938429c0e05b79",
+    "config\\crypto.yaml": "9970a3884b80cdb2840ffa5cc5b8ee62b67d617fe75f15a5b368d8b33887bcfb",
+    "config\\default.yaml": "4e474852789df423f77f8e84c89c1c3d5e83c8e575d926bd90014817c3a18ae2",
+    "config\\experiment_plan.yaml": "be981c8474cd0cbd8812c3e4cc30bcd083f513f9943b42883f846034ba50de9e",
+    "config\\fare.yaml": "d666acc5e08852017c645066e1daea1ea8839203a3e083513f0ae705b6c00c06",
+    "config\\plotting.yaml": "42111bd816440c9ac6b9e1a7f1e8bb6791de9c1265b1448a50e8404e8316ad06",
+    "config\\qr.yaml": "788d6d6aa4cb07536882bdaf571d1ea21e4f845e1281fd8974169bcf90cdfd82",
+    "config\\scenarios.yaml": "8064ea7f12aa09e95b58768f37fa9bcfb0ca5dc117b6d97ecda310c49e2e0588",
+    "config\\workload.yaml": "75d6a02b5a640f14caa78d3a068cd61144394b91002d715fb5cbf0b205765184"
+  },
+  "manifests": {
+    "data\\manifests\\main_f04.jsonl": "ca7b2f33a64243cc6c5b09658c6507372d6139249f3d7ee25651b596fd191a9b",
+    "data\\manifests\\main_f07.jsonl": "c7876dc20c6dac4015aa518d91359f6bd47cd809f79c0efc7971db9eb47f1a58",
+    "data\\manifests\\main_families.jsonl": "7837a0a855d8be1058f30aaaf4eca936f025502407a5ade6e306c82cef100bac",
+    "data\\manifests\\main_mix.jsonl": "c10c660cf6a5ebb84de5938d457067ced1587c87ce44b5398604614ff6655ec4"
+  },
+  "raw_artifacts": {
+    "results\\raw\\main\\bench_f09_components.csv": "3d5f1c4c1e48927f879401c91f1ad46c5f82b4bf549f1629fd40cfa9895c2bb2",
+    "results\\raw\\main\\bench_f10_concurrency.csv": "30935db5584b7e9cd276a904f3d1ae8ccb17a2e1fe7d6fd6ad92e1f5d06a2311",
+    "results\\raw\\main\\bench_f12_sar_throughput.csv": "6249994e8c48883b22bca9a1eae52d89e4ea96366cab0248ab9940033dae4308",
+    "results\\raw\\main\\bench_f13_sar_categories.csv": "1f0ebac3d4000898831e667dd64d4cd98d68c592356b6ab4e73323dd539d3275",
+    "results\\raw\\main\\bench_f14_storage.csv": "603e603118f142ea79790b1a011f3cbde33ac475eb79f673bc0d1af8357754f4",
+    "results\\raw\\main\\bench_qf01_payload.csv": "111a510c8d6d51cd74f18bb7993f05c8ad6c307a53ca2b8203cf7a59f4d0798f",
+    "results\\raw\\main\\bench_qf02_degradation.csv": "39d859fc6a33be017daae6c1fe753a762a37d39fb2dff3de65a03f2a384595e0",
+    "results\\raw\\main\\bench_qf03_ecc.csv": "83190d415ff2c7a1f2c5a1dff582005ef2af64d60d8b2584b0ef2a2f7e6fece7",
+    "results\\raw\\main\\bench_sar_race_crash.json": "72bfd5e5d84d70bf92d3412e0d7ee1e32e29f37db4319c575aa2fdb7be8300ca",
+    "results\\raw\\main\\qr_measurements_protocol.csv": "893d37dbfafe1ece485de6ca6ea498b32fdce4442a4ad59a7350654b6b99bc56",
+    "results\\raw\\main\\reconciliation_protocol.csv": "d72cbc009e29dd83801822130e03958ace4458ea57e382aabbdf109da10ff132",
+    "results\\raw\\main\\timings.csv": "07e763afdf4d68032426ab827103400df4a9f70f03548524eb2b0e2601a8c25f",
+    "results\\raw\\main\\trials.jsonl": "445fcf1efc627eb57fd7359f2b0bb890b19781757e012516db1c7500c4699c1b",
+    "results\\raw\\main\\trials_confirm.jsonl": "274ef04b13b94df5e4664896ffa79aa9d56cfb1b9d8bf03a71e4a1bc2dde6b12",
+    "results\\raw\\main\\trials_designed.jsonl": "3f380074431710b07aa788a6e8549fc701895c5626d6ddcaaaee8253472cdbec",
+    "results\\raw\\main\\trials_explore.jsonl": "781bc7447a6bdc1873cf0faaf4e63bb58863a0ae4bab00d4eb6d2cc1c122d9de",
+    "results\\raw\\main\\trials_families.jsonl": "496e0e1beb6d7f9fa8719439c28bc5ceb05129c01b04870606261a1226a69548"
+  }
+}

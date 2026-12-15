@@ -1,0 +1,371 @@
+{
+  "stage": "main",
+  "started_utc": "2026-10-28T06:21:20Z",
+  "seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "manifest_sha256": {
+    "mix": "c10c660cf6a5ebb84de5938d457067ced1587c87ce44b5398604614ff6655ec4",
+    "families": "7837a0a855d8be1058f30aaaf4eca936f025502407a5ade6e306c82cef100bac",
+    "f04": "e7ac1cf20a7ab37b1d0f9708d3d84b10d030dbab077d1cdcd772cb2135b4e42c",
+    "f07": "c7876dc20c6dac4015aa518d91359f6bd47cd809f79c0efc7971db9eb47f1a58"
+  },
+  "replay_validation_explore": {
+    "B1": {
+      "n": 19998,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B2": {
+      "n": 19998,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3": {
+      "n": 19998,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED": {
+      "n": 19998,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    }
+  },
+  "replay_validation_confirm": {
+    "B1": {
+      "n": 8062,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B2": {
+      "n": 8062,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3": {
+      "n": 8062,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED": {
+      "n": 8062,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    }
+  },
+  "calibration": {
+    "proposed": {
+      "0.05": {
+        "feasible": true,
+        "tau": 0.05,
+        "weights": [
+          0.2,
+          0.8,
+          0.0,
+          0.0
+        ],
+        "step_up": 0.15,
+        "defer": 0.6,
+        "max_age_s": 28800,
+        "step_up_floor_krw": 500000,
+        "step_up_enabled": true,
+        "val_UAR": 0.049479166666666664,
+        "val_LDSR": 0.4936519790888723,
+        "val_deferral": 0.5237957051654092,
+        "train_top_k": [
+          [
+            0.0,
+            0.9,
+            0.0,
+            0.1
+          ],
+          [
+            0.0,
+            0.7,
+            0.0,
+            0.3
+          ],
+          [
+            0.1,
+            0.9,
+            0.0,
+            0.0
+          ],
+          [
+            0.2,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.2
+          ],
+          [
+            0.1,
+            0.7,
+            0.0,
+            0.2
+          ],
+          [
+            0.3,
+            0.7,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9,
+            0.1,
+            0.0
+          ],
+          [
+            0.1,
+            0.8,
+            0.0,
+            0.1
+          ]
+        ]
+      },
+      "0.02": {
+        "feasible": true,
+        "tau": 0.02,
+        "weights": [
+          0.1,
+          0.9,
+          0.0,
+          0.0
+        ],
+        "step_up": 0.05,
+        "defer": 0.3,
+        "max_age_s": 28800,
+        "step_up_floor_krw": 500000,
+        "step_up_enabled": true,
+        "val_UAR": 0.01953125,
+        "val_LDSR": 0.29424943988050783,
+        "val_deferral": 0.6967498549042368,
+        "train_top_k": [
+          [
+            0.2,
+            0.6,
+            0.0,
+            0.2
+          ],
+          [
+            0.2,
+            0.7,
+            0.0,
+            0.1
+          ],
+          [
+            0.2,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.9,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.1,
+            0.1
+          ],
+          [
+            0.0,
+            0.5,
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.6,
+            0.0,
+            0.3
+          ],
+          [
+            0.1,
+            0.6,
+            0.2,
+            0.1
+          ],
+          [
+            0.0,
+            0.7,
+            0.2,
+            0.1
+          ]
+        ]
+      },
+      "0.1": {
+        "feasible": true,
+        "tau": 0.1,
+        "weights": [
+          0.0,
+          0.8,
+          0.0,
+          0.2
+        ],
+        "step_up": 0.35,
+        "defer": 0.6,
+        "max_age_s": 28800,
+        "step_up_floor_krw": 500000,
+        "step_up_enabled": true,
+        "val_UAR": 0.09765625,
+        "val_LDSR": 0.6314413741598207,
+        "val_deferral": 0.4001741149158445,
+        "train_top_k": [
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.2
+          ],
+          [
+            0.1,
+            0.9,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7,
+            0.0,
+            0.3
+          ],
+          [
+            0.0,
+            0.9,
+            0.0,
+            0.1
+          ],
+          [
+            0.1,
+            0.8,
+            0.0,
+            0.1
+          ],
+          [
+            0.1,
+            0.7,
+            0.0,
+            0.2
+          ],
+          [
+            0.2,
+            0.7,
+            0.0,
+            0.1
+          ],
+          [
+            0.2,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.6,
+            0.0,
+            0.4
+          ]
+        ]
+      }
+    },
+    "b3": {
+      "0.05": {
+        "feasible": true,
+        "tau": 0.05,
+        "max_age_s": 1800,
+        "val_UAR": 0.03125,
+        "val_LDSR": 0.070201643017177,
+        "val_deferral": 0.8662217063261752
+      },
+      "0.02": {
+        "feasible": true,
+        "tau": 0.02,
+        "max_age_s": 900,
+        "val_UAR": 0.010416666666666666,
+        "val_LDSR": 0.022031366691560868,
+        "val_deferral": 0.9109112013929194
+      },
+      "0.1": {
+        "feasible": true,
+        "tau": 0.1,
+        "max_age_s": 5400,
+        "val_UAR": 0.09895833333333333,
+        "val_LDSR": 0.256908140403286,
+        "val_deferral": 0.6964596633778294
+      }
+    },
+    "b3f": {
+      "0.05": {
+        "feasible": true,
+        "tau": 0.05,
+        "max_age_s": 27900,
+        "rule": "always",
+        "val_UAR": 0.049479166666666664,
+        "val_LDSR": 0.4133681852128454,
+        "val_deferral": 0.5789320951828206
+      },
+      "0.02": {
+        "feasible": true,
+        "tau": 0.02,
+        "max_age_s": 8100,
+        "rule": "always",
+        "val_UAR": 0.01953125,
+        "val_LDSR": 0.20126960418222553,
+        "val_deferral": 0.7603017991874638
+      },
+      "0.1": {
+        "feasible": true,
+        "tau": 0.1,
+        "max_age_s": 86400,
+        "rule": "always",
+        "val_UAR": 0.08072916666666667,
+        "val_LDSR": 0.5810306198655714,
+        "val_deferral": 0.4338363319791062
+      }
+    }
+  },
+  "config_hash": "13842febeb720e15102ec46f4a2650d8aec506cd1dd035cb97dff635d13e7a69",
+  "runtime_s": 637.6868131160736,
+  "config_files": {
+    "config\\baselines.yaml": "85242cfb5ea5e6cec613baab704ec6590e15b8023b37d2ab5a938429c0e05b79",
+    "config\\crypto.yaml": "9970a3884b80cdb2840ffa5cc5b8ee62b67d617fe75f15a5b368d8b33887bcfb",
+    "config\\default.yaml": "4e474852789df423f77f8e84c89c1c3d5e83c8e575d926bd90014817c3a18ae2",
+    "config\\experiment_plan.yaml": "a72fe844f9a0c8f54503371e7a13731106476f97ab0235eaadd40f2021161e6e",
+    "config\\fare.yaml": "d666acc5e08852017c645066e1daea1ea8839203a3e083513f0ae705b6c00c06",
+    "config\\plotting.yaml": "42111bd816440c9ac6b9e1a7f1e8bb6791de9c1265b1448a50e8404e8316ad06",
+    "config\\qr.yaml": "788d6d6aa4cb07536882bdaf571d1ea21e4f845e1281fd8974169bcf90cdfd82",
+    "config\\scenarios.yaml": "8064ea7f12aa09e95b58768f37fa9bcfb0ca5dc117b6d97ecda310c49e2e0588",
+    "config\\workload.yaml": "75d6a02b5a640f14caa78d3a068cd61144394b91002d715fb5cbf0b205765184"
+  }
+}

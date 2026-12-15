@@ -1,0 +1,250 @@
+[
+  {
+    "artifact_id": "T01",
+    "outputs": [
+      "results/tables/debug/T01.csv",
+      "results/tables/debug/T01.md",
+      "results/tables/debug/T01.tex"
+    ],
+    "sources": [
+      "config/default.yaml"
+    ],
+    "columns": [
+      "item",
+      "value"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T02",
+    "outputs": [
+      "results/tables/debug/T02.csv",
+      "results/tables/debug/T02.md",
+      "results/tables/debug/T02.tex"
+    ],
+    "sources": [
+      "data/manifests/debug_mix.jsonl"
+    ],
+    "columns": [
+      "item",
+      "value"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T03",
+    "outputs": [
+      "results/tables/debug/T03.csv",
+      "results/tables/debug/T03.md",
+      "results/tables/debug/T03.tex"
+    ],
+    "sources": [
+      "config/baselines.yaml"
+    ],
+    "columns": [
+      "capability",
+      "B1",
+      "B2",
+      "B3",
+      "PROPOSED"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T04",
+    "outputs": [
+      "results/tables/debug/T04.csv",
+      "results/tables/debug/T04.md",
+      "results/tables/debug/T04.tex"
+    ],
+    "sources": [
+      "results/processed/debug/calibration.json",
+      "config/fare.yaml"
+    ],
+    "columns": [
+      "parameter",
+      "definition",
+      "default",
+      "calibrated (tau=0.05)"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T05",
+    "outputs": [
+      "results/tables/debug/T05.csv",
+      "results/tables/debug/T05.md",
+      "results/tables/debug/T05.tex"
+    ],
+    "sources": [
+      "results/processed/debug/t05_attack_outcomes.csv"
+    ],
+    "columns": [
+      "attack_or_revocation",
+      "system",
+      "n",
+      "AUTHORIZED",
+      "REJECTED",
+      "DEFERRED",
+      "caveat"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T06",
+    "outputs": [
+      "results/tables/debug/T06.csv",
+      "results/tables/debug/T06.md",
+      "results/tables/debug/T06.tex"
+    ],
+    "sources": [
+      "results/raw/debug/trials.jsonl"
+    ],
+    "columns": [
+      "invariant",
+      "property",
+      "checks",
+      "failures",
+      "note"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "T07",
+    "outputs": [
+      "results/tables/debug/T07.csv",
+      "results/tables/debug/T07.md",
+      "results/tables/debug/T07.tex"
+    ],
+    "sources": [
+      "results/processed/debug/t07_operation_counts.csv"
+    ],
+    "columns": [
+      "system",
+      "level",
+      "n",
+      "auth.ed25519_sign",
+      "auth.ed25519_verify",
+      "auth.sha256",
+      "handover.ed25519_sign",
+      "handover.ed25519_verify",
+      "handover.sha256",
+      "qr_auth",
+      "qr_handover",
+      "sar.ed25519_verify",
+      "sar.sha256"
+    ],
+    "method": "median of instrumented counters"
+  },
+  {
+    "artifact_id": "T08",
+    "outputs": [
+      "results/tables/debug/T08.csv",
+      "results/tables/debug/T08.md",
+      "results/tables/debug/T08.tex"
+    ],
+    "sources": [
+      "results/processed/debug/t08_ablation.csv"
+    ],
+    "columns": [
+      "variant",
+      "feasible",
+      "weights",
+      "step_up",
+      "defer",
+      "test_UAR",
+      "test_LDSR",
+      "LDSR_diff_vs_full_pp",
+      "ci95_low_pp",
+      "ci95_high_pp"
+    ],
+    "method": "paired bootstrap 95% CI"
+  },
+  {
+    "artifact_id": "T10",
+    "outputs": [
+      "results/tables/debug/T10.csv",
+      "results/tables/debug/T10.md",
+      "results/tables/debug/T10.tex"
+    ],
+    "sources": [
+      "results/processed/debug/t10_hypothesis_tests.csv"
+    ],
+    "columns": [
+      "comparison",
+      "primary",
+      "test_UAR_PROPOSED",
+      "test_UAR_B3",
+      "test_LDSR_PROPOSED",
+      "test_LDSR_B3",
+      "effect_pp",
+      "ci95_low_pp",
+      "ci95_high_pp",
+      "test",
+      "discordant_P_only",
+      "discordant_B3_only",
+      "p_value",
+      "n_legit_offline",
+      "n_unauth_offline",
+      "p_holm"
+    ],
+    "method": "paired bootstrap + exact McNemar, Holm"
+  },
+  {
+    "artifact_id": "T09",
+    "outputs": [
+      "results/tables/debug/T09.csv",
+      "results/tables/debug/T09.md",
+      "results/tables/debug/T09.tex"
+    ],
+    "sources": [
+      "results/raw/debug/bench_f13_sar_categories.csv",
+      "results/raw/debug/trials.jsonl"
+    ],
+    "columns": [
+      "source",
+      "event_category",
+      "expected_final",
+      "n",
+      "matching",
+      "double_fulfillment"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "QT01",
+    "outputs": [
+      "results/tables/debug/QT01.csv",
+      "results/tables/debug/QT01.md",
+      "results/tables/debug/QT01.tex"
+    ],
+    "sources": [
+      "results/raw/debug/bench_qf01_payload.csv"
+    ],
+    "columns": [
+      "item",
+      "value"
+    ],
+    "method": "counts"
+  },
+  {
+    "artifact_id": "QT02",
+    "outputs": [
+      "results/tables/debug/QT02.csv",
+      "results/tables/debug/QT02.md",
+      "results/tables/debug/QT02.tex"
+    ],
+    "sources": [
+      "results/raw/debug/qr_measurements_protocol.csv"
+    ],
+    "columns": [
+      "message_type",
+      "direction",
+      "emitted",
+      "max_frames",
+      "qr_versions",
+      "fields"
+    ],
+    "method": "counts"
+  }
+]

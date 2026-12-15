@@ -1,0 +1,55 @@
+[v6] fresh seeds OK (88 prior seeds checked); systems ['B1', 'B2', 'B3', 'B3F', 'FARE_v03', 'FARE']
+[v6] A normal: 6000 cases x 6 systems in 93s
+[v6] A outage_0.5h_hz0.004: 4000 cases x 6 systems in 68s
+[v6] A outage_0.5h_hz0.05: 4000 cases x 6 systems in 68s
+[v6] A outage_2h_hz0.004: 4000 cases x 6 systems in 66s
+[v6] A outage_2h_hz0.05: 4000 cases x 6 systems in 67s
+[v6] A outage_8h_hz0.004: 4000 cases x 6 systems in 66s
+[v6] A outage_8h_hz0.05: 4000 cases x 6 systems in 82s
+[v6] A outage_24h_hz0.004: 4000 cases x 6 systems in 90s
+[v6] A outage_24h_hz0.05: 4000 cases x 6 systems in 92s
+[v6] A outage_72h_hz0.004: 4000 cases x 6 systems in 87s
+[v6] A outage_72h_hz0.05: 4000 cases x 6 systems in 91s
+[v6] A stolen_key_0.5h: 2000 cases x 6 systems in 65s
+[v6] A stolen_key_2h: 2000 cases x 6 systems in 65s
+[v6] A stolen_key_8h: 2000 cases x 6 systems in 63s
+[v6] A stolen_key_24h: 2000 cases x 6 systems in 64s
+[v6] A stolen_key_72h: 2000 cases x 6 systems in 63s
+[v6] A attack_forged: 2000 cases x 6 systems in 54s
+[v6] A attack_impersonation: 2000 cases x 6 systems in 53s
+[v6] A attack_replay: 2000 cases x 6 systems in 53s
+[v6] A attack_substitution: 2000 cases x 6 systems in 54s
+[v6] A attack_relay: 2000 cases x 6 systems in 45s
+[v6] A attack_compromise: 2000 cases x 6 systems in 55s
+[v6] delayed sync delay=0 h mode=naive: 3000 packages in 15s
+[v6] delayed sync delay=0 h mode=idempotent: 3000 packages in 16s
+[v6] delayed sync delay=0 h mode=no_revocation: 3000 packages in 13s
+[v6] delayed sync delay=0 h mode=upload_time_revocation: 3000 packages in 14s
+[v6] delayed sync delay=0 h mode=full: 3000 packages in 13s
+[v6] delayed sync delay=1 h mode=naive: 3000 packages in 13s
+[v6] delayed sync delay=1 h mode=idempotent: 3000 packages in 13s
+[v6] delayed sync delay=1 h mode=no_revocation: 3000 packages in 13s
+[v6] delayed sync delay=1 h mode=upload_time_revocation: 3000 packages in 13s
+[v6] delayed sync delay=1 h mode=full: 3000 packages in 14s
+[v6] delayed sync delay=24 h mode=naive: 3000 packages in 13s
+[v6] delayed sync delay=24 h mode=idempotent: 3000 packages in 14s
+[v6] delayed sync delay=24 h mode=no_revocation: 3000 packages in 14s
+[v6] delayed sync delay=24 h mode=upload_time_revocation: 3000 packages in 14s
+[v6] delayed sync delay=24 h mode=full: 3000 packages in 13s
+[v6] delayed sync delay=72 h mode=naive: 3000 packages in 13s
+[v6] delayed sync delay=72 h mode=idempotent: 3000 packages in 13s
+[v6] delayed sync delay=72 h mode=no_revocation: 3000 packages in 14s
+[v6] delayed sync delay=72 h mode=upload_time_revocation: 3000 packages in 16s
+[v6] delayed sync delay=72 h mode=full: 3000 packages in 14s
+[v6] conflicts/duplicates mode=naive: [{'scenario': 'concurrent_conflicting_sessions', 'sar_mode': 'naive', 'packages': 1000, 'submissions': 4000, 'k': 4, 'accepted': 4000, 'disputed': 0, 'exactly_one': 0, 'double_fulfilment_packages': 1000, 'fulfilment_actions': 4000}, {'scenario': 'duplicate_uploads_k2', 'sar_mode': 'naive', 'packages': 1000, 'submissions': 2000, 'k': 2, 'accepted': 2000, 'disputed': 0, 'exactly_one': 0, 'double_fulfilment_packages': 1000, 'fulfilment_actions': 2000}, {'scenario': 'duplicate_uploads_k5', 'sar_mode': 'naive', 'packages': 1000, 'submissions': 5000, 'k': 5, 'accepted': 5000, 'disputed': 0, 'exactly_one': 0, 'double_fulfilment_packages': 1000, 'fulfilment_actions': 5000}]
+[v6] conflicts/duplicates mode=idempotent: [{'scenario': 'concurrent_conflicting_sessions', 'sar_mode': 'idempotent', 'packages': 1000, 'submissions': 4000, 'k': 4, 'accepted': 4000, 'disputed': 0, 'exactly_one': 0, 'double_fulfilment_packages': 1000, 'fulfilment_actions': 4000}, {'scenario': 'duplicate_uploads_k2', 'sar_mode': 'idempotent', 'packages': 1000, 'submissions': 2000, 'k': 2, 'accepted': 1000, 'disputed': 0, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}, {'scenario': 'duplicate_uploads_k5', 'sar_mode': 'idempotent', 'packages': 1000, 'submissions': 5000, 'k': 5, 'accepted': 1000, 'disputed': 0, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}]
+[v6] conflicts/duplicates mode=no_revocation: [{'scenario': 'concurrent_conflicting_sessions', 'sar_mode': 'no_revocation', 'packages': 1000, 'submissions': 4000, 'k': 4, 'accepted': 1000, 'disputed': 3000, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}, {'scenario': 'duplicate_uploads_k2', 'sar_mode': 'no_revocation', 'packages': 1000, 'submissions': 2000, 'k': 2, 'accepted': 1000, 'disputed': 0, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}, {'scenario': 'duplicate_uploads_k5', 'sar_mode': 'no_revocation', 'packages': 1000, 'submissions': 5000, 'k': 5, 'accepted': 1000, 'disputed': 0, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}]
+[v6] conflicts/duplicates mode=upload_time_revocation: [{'scenario': 'concurrent_conflicting_sessions', 'sar_mode': 'upload_time_revocation', 'packages': 1000, 'submissions': 4000, 'k': 4, 'accepted': 1000, 'disputed': 3000, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}, {'scenario': 'duplicate_uploads_k2', 'sar_mode': 'upload_time_revocation', 'packages': 1000, 'submissions': 2000, 'k': 2, 'accepted': 1000, 'disputed': 0, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}, {'scenario': 'duplicate_uploads_k5', 'sar_mode': 'upload_time_revocation', 'packages': 1000, 'submissions': 5000, 'k': 5, 'accepted': 1000, 'disputed': 0, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}]
+[v6] conflicts/duplicates mode=full: [{'scenario': 'concurrent_conflicting_sessions', 'sar_mode': 'full', 'packages': 1000, 'submissions': 4000, 'k': 4, 'accepted': 1000, 'disputed': 3000, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}, {'scenario': 'duplicate_uploads_k2', 'sar_mode': 'full', 'packages': 1000, 'submissions': 2000, 'k': 2, 'accepted': 1000, 'disputed': 0, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}, {'scenario': 'duplicate_uploads_k5', 'sar_mode': 'full', 'packages': 1000, 'submissions': 5000, 'k': 5, 'accepted': 1000, 'disputed': 0, 'exactly_one': 1000, 'double_fulfilment_packages': 0, 'fulfilment_actions': 1000}]
+[v6] compromised courier: 36000 instances; errors=36
+[v6] E crash recovery: {'per_event': {'trials': 100, 'process_crashes_observed': 100, 'recovered_exactly_once': 100}, 'batch': {'trials': 30, 'batch_size': 50, 'process_crashes_observed': 30, 'no_partial_batch_visible': 30, 'recovered_exactly_once': 30}}
+[v6] performance rep 0: 10 runs
+[v6] performance rep 1: 10 runs
+[v6] performance rep 2: 10 runs
+[v6] parts ABCDEF done in 2630s; earlier results unchanged=True
+EXIT 0

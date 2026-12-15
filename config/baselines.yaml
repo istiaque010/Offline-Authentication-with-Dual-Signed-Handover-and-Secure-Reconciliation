@@ -1,0 +1,6 @@
+systems: [B1, B2, B3, PROPOSED]
+b3:
+  default_max_age_s: 14400
+  tuning_grid_minutes: [15, 30, 60, 90, 120, 180, 240, 300, 360, 420, 480]
+b1:
+  token: issuer-signed bearer token (OAC bytes), expiry-bound, no holder proof

@@ -1,0 +1,16 @@
+mode: png                        # png = real QR images decoded from pixels; bypass = labelled non-QR
+ecc: M
+encoding: base45                 # base45 (alphanumeric QR mode) | base64url (byte mode)
+decoder: aruco                   # aruco (cv2.QRCodeDetectorAruco) | classic (cv2.QRCodeDetector)
+box_size: 4
+border: 4
+max_frame_chars: 1000
+max_frames: 8
+keep_png: false                  # delete PNGs after decoding in bulk runs (demo keeps them)
+degradation:
+  blur_sigma: [0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0]
+  noise_std: [0, 20, 40, 60, 80, 100, 120]
+  rotation_deg: [0, 5, 15, 30, 45, 60, 90]
+  scale: [1.0, 0.8, 0.6, 0.5, 0.4, 0.3, 0.25]
+  jpeg_quality: [95, 75, 50, 30, 20, 10, 5]
+  trials_per_level: 20

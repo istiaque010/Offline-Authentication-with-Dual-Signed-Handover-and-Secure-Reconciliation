@@ -1,0 +1,2402 @@
+{
+ "B01-00000": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B01-00001": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B01-00002": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B01-00003": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B01-00004": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B01-00005": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B01-00006": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B01-00007": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B02-00000": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B02-00001": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B02-00002": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B02-00003": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B02-00004": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B02-00005": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B02-00006": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B02-00007": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B03-00000": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B03-00001": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B03-00002": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B03-00003": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B03-00004": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B03-00005": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B03-00006": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B03-00007": {
+  "S1": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H1",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B04-00000": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B04-00001": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B04-00002": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B04-00003": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B04-00004": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B04-00005": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B04-00006": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B04-00007": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B05-00000": {
+  "S1": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B05-00001": {
+  "S1": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B05-00002": {
+  "S1": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B05-00003": {
+  "S1": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B05-00004": {
+  "S1": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B05-00005": {
+  "S1": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B05-00006": {
+  "S1": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B05-00007": {
+  "S1": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H3",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B06-00000": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B06-00001": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B06-00002": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B06-00003": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B06-00004": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B06-00005": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B06-00006": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B06-00007": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B07-00000": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B07-00001": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B07-00002": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B07-00003": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B07-00004": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B07-00005": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B07-00006": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B07-00007": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B08-00000": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B08-00001": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B08-00002": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B08-00003": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B08-00004": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B08-00005": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B08-00006": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B08-00007": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B09-00000": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B09-00001": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B09-00002": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B09-00003": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B09-00004": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B09-00005": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B09-00006": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B09-00007": {
+  "S1": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H2",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H2",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B10-00000": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B10-00001": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B10-00002": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B10-00003": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B10-00004": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B10-00005": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B10-00006": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B10-00007": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B11-00000": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B11-00001": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B11-00002": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B11-00003": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B11-00004": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B11-00005": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B11-00006": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B11-00007": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B12-00000": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B12-00001": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B12-00002": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B12-00003": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B12-00004": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B12-00005": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B12-00006": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B12-00007": {
+  "S1": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H6",
+   "expected_fulfilled": "s1",
+   "expected_flag": "conflict",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H6",
+   "expected_fulfilled": null,
+   "expected_flag": "review",
+   "decidable": true
+  }
+ },
+ "B13-00000": {
+  "S1": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B13-00001": {
+  "S1": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B13-00002": {
+  "S1": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B13-00003": {
+  "S1": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B13-00004": {
+  "S1": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B13-00005": {
+  "S1": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B13-00006": {
+  "S1": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B13-00007": {
+  "S1": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S2": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  },
+  "S3": {
+   "class": "H7",
+   "expected_fulfilled": "s1",
+   "expected_flag": null,
+   "decidable": true
+  }
+ },
+ "B14-00000": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B14-00001": {
+  "S1": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S2": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S3": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  }
+ },
+ "B14-00002": {
+  "S1": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B14-00003": {
+  "S1": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B14-00004": {
+  "S1": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H4",
+   "expected_fulfilled": null,
+   "expected_flag": "incident",
+   "decidable": true
+  }
+ },
+ "B14-00005": {
+  "S1": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S2": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S3": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  }
+ },
+ "B14-00006": {
+  "S1": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B14-00007": {
+  "S1": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S2": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  },
+  "S3": {
+   "class": "H5",
+   "expected_fulfilled": null,
+   "expected_flag": "refused",
+   "decidable": true
+  }
+ },
+ "B15-00000": {
+  "S1": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S2": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S3": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  }
+ },
+ "B15-00001": {
+  "S1": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  },
+  "S2": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  },
+  "S3": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  }
+ },
+ "B15-00002": {
+  "S1": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S2": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S3": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  }
+ },
+ "B15-00003": {
+  "S1": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  },
+  "S2": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  },
+  "S3": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  }
+ },
+ "B15-00004": {
+  "S1": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S2": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S3": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  }
+ },
+ "B15-00005": {
+  "S1": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  },
+  "S2": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  },
+  "S3": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  }
+ },
+ "B15-00006": {
+  "S1": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S2": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  },
+  "S3": {
+   "class": "H9",
+   "expected_fulfilled": null,
+   "expected_flag": "evidence_gap",
+   "decidable": false
+  }
+ },
+ "B15-00007": {
+  "S1": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  },
+  "S2": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  },
+  "S3": {
+   "class": "H10",
+   "expected_fulfilled": null,
+   "expected_flag": null,
+   "decidable": false
+  }
+ }
+}

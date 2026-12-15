@@ -1,0 +1,3082 @@
+[
+ {
+  "history_id": "B01-00000",
+  "status_time": 1000000,
+  "revocation_time": 1025678,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1026378,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1026498
+   }
+  ]
+ },
+ {
+  "history_id": "B01-00001",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1026650,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1026770
+   }
+  ]
+ },
+ {
+  "history_id": "B01-00002",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1010409,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1010529
+   }
+  ]
+ },
+ {
+  "history_id": "B01-00003",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1015311,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1015431
+   }
+  ]
+ },
+ {
+  "history_id": "B01-00004",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1007329,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1007449
+   }
+  ]
+ },
+ {
+  "history_id": "B01-00005",
+  "status_time": 1000000,
+  "revocation_time": 1009623,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1018959,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1019079
+   }
+  ]
+ },
+ {
+  "history_id": "B01-00006",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1003894,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1004014
+   }
+  ]
+ },
+ {
+  "history_id": "B01-00007",
+  "status_time": 1000000,
+  "revocation_time": 1012442,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1015600,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1015720
+   }
+  ]
+ },
+ {
+  "history_id": "B02-00000",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1014379,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1018099
+   }
+  ]
+ },
+ {
+  "history_id": "B02-00001",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1000624,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1004344
+   }
+  ]
+ },
+ {
+  "history_id": "B02-00002",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1011313,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1015033
+   }
+  ]
+ },
+ {
+  "history_id": "B02-00003",
+  "status_time": 1000000,
+  "revocation_time": 1000838,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1022060,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1025780
+   }
+  ]
+ },
+ {
+  "history_id": "B02-00004",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1020446,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1024166
+   }
+  ]
+ },
+ {
+  "history_id": "B02-00005",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1027928,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1031648
+   }
+  ]
+ },
+ {
+  "history_id": "B02-00006",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1003112,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1006832
+   }
+  ]
+ },
+ {
+  "history_id": "B02-00007",
+  "status_time": 1000000,
+  "revocation_time": 1000011,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1021911,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1025631
+   }
+  ]
+ },
+ {
+  "history_id": "B03-00000",
+  "status_time": 1000000,
+  "revocation_time": 1045570,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1022262,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1108782
+   }
+  ]
+ },
+ {
+  "history_id": "B03-00001",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1025304,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1111824
+   }
+  ]
+ },
+ {
+  "history_id": "B03-00002",
+  "status_time": 1000000,
+  "revocation_time": 1049763,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1013526,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1100046
+   }
+  ]
+ },
+ {
+  "history_id": "B03-00003",
+  "status_time": 1000000,
+  "revocation_time": 1006324,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1007271,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1093791
+   }
+  ]
+ },
+ {
+  "history_id": "B03-00004",
+  "status_time": 1000000,
+  "revocation_time": 1006442,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1003770,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1090290
+   }
+  ]
+ },
+ {
+  "history_id": "B03-00005",
+  "status_time": 1000000,
+  "revocation_time": 1014061,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1013651,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1100171
+   }
+  ]
+ },
+ {
+  "history_id": "B03-00006",
+  "status_time": 1000000,
+  "revocation_time": 1033884,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1024053,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1110573
+   }
+  ]
+ },
+ {
+  "history_id": "B03-00007",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1011281,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1097801
+   }
+  ]
+ },
+ {
+  "history_id": "B04-00000",
+  "status_time": 1000000,
+  "revocation_time": 1017502,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1008478,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1267798
+   }
+  ]
+ },
+ {
+  "history_id": "B04-00001",
+  "status_time": 1000000,
+  "revocation_time": 1013663,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1016006,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1275326
+   }
+  ]
+ },
+ {
+  "history_id": "B04-00002",
+  "status_time": 1000000,
+  "revocation_time": 1001137,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1010351,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1269671
+   }
+  ]
+ },
+ {
+  "history_id": "B04-00003",
+  "status_time": 1000000,
+  "revocation_time": 1214764,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1003523,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1262843
+   }
+  ]
+ },
+ {
+  "history_id": "B04-00004",
+  "status_time": 1000000,
+  "revocation_time": 1054516,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1000854,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1260174
+   }
+  ]
+ },
+ {
+  "history_id": "B04-00005",
+  "status_time": 1000000,
+  "revocation_time": 1094760,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1017970,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1277290
+   }
+  ]
+ },
+ {
+  "history_id": "B04-00006",
+  "status_time": 1000000,
+  "revocation_time": 1086122,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1025437,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1284757
+   }
+  ]
+ },
+ {
+  "history_id": "B04-00007",
+  "status_time": 1000000,
+  "revocation_time": 1052221,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1021722,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1281042
+   }
+  ]
+ },
+ {
+  "history_id": "B05-00000",
+  "status_time": 1000000,
+  "revocation_time": 986768,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1023211,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1026811
+   }
+  ]
+ },
+ {
+  "history_id": "B05-00001",
+  "status_time": 1000000,
+  "revocation_time": 994305,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1010779,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1014379
+   }
+  ]
+ },
+ {
+  "history_id": "B05-00002",
+  "status_time": 1000000,
+  "revocation_time": 987643,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1009539,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1013139
+   }
+  ]
+ },
+ {
+  "history_id": "B05-00003",
+  "status_time": 1000000,
+  "revocation_time": 987939,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1025992,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1029592
+   }
+  ]
+ },
+ {
+  "history_id": "B05-00004",
+  "status_time": 1000000,
+  "revocation_time": 999658,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1018195,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1021795
+   }
+  ]
+ },
+ {
+  "history_id": "B05-00005",
+  "status_time": 1000000,
+  "revocation_time": 997054,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1011174,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1014774
+   }
+  ]
+ },
+ {
+  "history_id": "B05-00006",
+  "status_time": 1000000,
+  "revocation_time": 999805,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1017804,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1021404
+   }
+  ]
+ },
+ {
+  "history_id": "B05-00007",
+  "status_time": 1000000,
+  "revocation_time": 998885,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1009908,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1013508
+   }
+  ]
+ },
+ {
+  "history_id": "B06-00000",
+  "status_time": 1000000,
+  "revocation_time": 1003717,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1025820,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1029420
+   }
+  ]
+ },
+ {
+  "history_id": "B06-00001",
+  "status_time": 1000000,
+  "revocation_time": 1011454,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1022792,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1026392
+   }
+  ]
+ },
+ {
+  "history_id": "B06-00002",
+  "status_time": 1000000,
+  "revocation_time": 1012332,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1022783,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1026383
+   }
+  ]
+ },
+ {
+  "history_id": "B06-00003",
+  "status_time": 1000000,
+  "revocation_time": 1011616,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1015536,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1019136
+   }
+  ]
+ },
+ {
+  "history_id": "B06-00004",
+  "status_time": 1000000,
+  "revocation_time": 1005471,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1012950,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1016550
+   }
+  ]
+ },
+ {
+  "history_id": "B06-00005",
+  "status_time": 1000000,
+  "revocation_time": 1001618,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1006081,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1009681
+   }
+  ]
+ },
+ {
+  "history_id": "B06-00006",
+  "status_time": 1000000,
+  "revocation_time": 1000072,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1003301,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1006901
+   }
+  ]
+ },
+ {
+  "history_id": "B06-00007",
+  "status_time": 1000000,
+  "revocation_time": 1007613,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1008288,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1011888
+   }
+  ]
+ },
+ {
+  "history_id": "B07-00000",
+  "status_time": 1000000,
+  "revocation_time": 1031870,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1015184,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1101584
+   }
+  ]
+ },
+ {
+  "history_id": "B07-00001",
+  "status_time": 1000000,
+  "revocation_time": 1084273,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1006941,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1093341
+   }
+  ]
+ },
+ {
+  "history_id": "B07-00002",
+  "status_time": 1000000,
+  "revocation_time": 1051888,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1022974,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1109374
+   }
+  ]
+ },
+ {
+  "history_id": "B07-00003",
+  "status_time": 1000000,
+  "revocation_time": 1089847,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1006197,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1092597
+   }
+  ]
+ },
+ {
+  "history_id": "B07-00004",
+  "status_time": 1000000,
+  "revocation_time": 1091637,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1011176,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1097576
+   }
+  ]
+ },
+ {
+  "history_id": "B07-00005",
+  "status_time": 1000000,
+  "revocation_time": 1077882,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1021656,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1108056
+   }
+  ]
+ },
+ {
+  "history_id": "B07-00006",
+  "status_time": 1000000,
+  "revocation_time": 1051544,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1001579,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1087979
+   }
+  ]
+ },
+ {
+  "history_id": "B07-00007",
+  "status_time": 1000000,
+  "revocation_time": 1037645,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1024387,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1110787
+   }
+  ]
+ },
+ {
+  "history_id": "B08-00000",
+  "status_time": 1000000,
+  "revocation_time": 1023825,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1023825,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1027425
+   }
+  ]
+ },
+ {
+  "history_id": "B08-00001",
+  "status_time": 1000000,
+  "revocation_time": 1023374,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1023373,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1026973
+   }
+  ]
+ },
+ {
+  "history_id": "B08-00002",
+  "status_time": 1000000,
+  "revocation_time": 1006405,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1006372,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1009972
+   }
+  ]
+ },
+ {
+  "history_id": "B08-00003",
+  "status_time": 1000000,
+  "revocation_time": 1025996,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1026046,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1029646
+   }
+  ]
+ },
+ {
+  "history_id": "B08-00004",
+  "status_time": 1000000,
+  "revocation_time": 1003423,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1003420,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1007020
+   }
+  ]
+ },
+ {
+  "history_id": "B08-00005",
+  "status_time": 1000000,
+  "revocation_time": 1022141,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1022127,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1025727
+   }
+  ]
+ },
+ {
+  "history_id": "B08-00006",
+  "status_time": 1000000,
+  "revocation_time": 1021714,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1021723,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1025323
+   }
+  ]
+ },
+ {
+  "history_id": "B08-00007",
+  "status_time": 1000000,
+  "revocation_time": 1020459,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1020407,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1024007
+   }
+  ]
+ },
+ {
+  "history_id": "B09-00000",
+  "status_time": 1000000,
+  "revocation_time": 1027605,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1027632,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1031232
+   }
+  ]
+ },
+ {
+  "history_id": "B09-00001",
+  "status_time": 1000000,
+  "revocation_time": 1006793,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1007030,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1010630
+   }
+  ]
+ },
+ {
+  "history_id": "B09-00002",
+  "status_time": 1000000,
+  "revocation_time": 1023383,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1023124,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1026724
+   }
+  ]
+ },
+ {
+  "history_id": "B09-00003",
+  "status_time": 1000000,
+  "revocation_time": 1007612,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1007902,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1011502
+   }
+  ]
+ },
+ {
+  "history_id": "B09-00004",
+  "status_time": 1000000,
+  "revocation_time": 1021954,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1021731,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1025331
+   }
+  ]
+ },
+ {
+  "history_id": "B09-00005",
+  "status_time": 1000000,
+  "revocation_time": 1017968,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1018029,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1021629
+   }
+  ]
+ },
+ {
+  "history_id": "B09-00006",
+  "status_time": 1000000,
+  "revocation_time": 1003310,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1003099,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1006699
+   }
+  ]
+ },
+ {
+  "history_id": "B09-00007",
+  "status_time": 1000000,
+  "revocation_time": 1012888,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1012736,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1016336
+   }
+  ]
+ },
+ {
+  "history_id": "B10-00000",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1028576,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1030563,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1034163
+   },
+   {
+    "session": "s2",
+    "time": 1034223
+   }
+  ]
+ },
+ {
+  "history_id": "B10-00001",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1004767,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1008276,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1011876
+   },
+   {
+    "session": "s2",
+    "time": 1011936
+   }
+  ]
+ },
+ {
+  "history_id": "B10-00002",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1007850,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1008034,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1011634
+   },
+   {
+    "session": "s2",
+    "time": 1011694
+   }
+  ]
+ },
+ {
+  "history_id": "B10-00003",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1023290,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1024791,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1028391
+   },
+   {
+    "session": "s2",
+    "time": 1028451
+   }
+  ]
+ },
+ {
+  "history_id": "B10-00004",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1024204,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1025394,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1028994
+   },
+   {
+    "session": "s2",
+    "time": 1029054
+   }
+  ]
+ },
+ {
+  "history_id": "B10-00005",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1003919,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1005547,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1009147
+   },
+   {
+    "session": "s2",
+    "time": 1009207
+   }
+  ]
+ },
+ {
+  "history_id": "B10-00006",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1019849,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1022791,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1026391
+   },
+   {
+    "session": "s2",
+    "time": 1026451
+   }
+  ]
+ },
+ {
+  "history_id": "B10-00007",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1004697,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1005267,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1008867
+   },
+   {
+    "session": "s2",
+    "time": 1008927
+   }
+  ]
+ },
+ {
+  "history_id": "B11-00000",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1027360,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1027808,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s2",
+    "time": 1031408
+   },
+   {
+    "session": "s1",
+    "time": 1031468
+   }
+  ]
+ },
+ {
+  "history_id": "B11-00001",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1002537,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1003598,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s2",
+    "time": 1007198
+   },
+   {
+    "session": "s1",
+    "time": 1007258
+   }
+  ]
+ },
+ {
+  "history_id": "B11-00002",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1024882,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1026721,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s2",
+    "time": 1030321
+   },
+   {
+    "session": "s1",
+    "time": 1030381
+   }
+  ]
+ },
+ {
+  "history_id": "B11-00003",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1011387,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1013521,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s2",
+    "time": 1017121
+   },
+   {
+    "session": "s1",
+    "time": 1017181
+   }
+  ]
+ },
+ {
+  "history_id": "B11-00004",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1007709,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1007806,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s2",
+    "time": 1011406
+   },
+   {
+    "session": "s1",
+    "time": 1011466
+   }
+  ]
+ },
+ {
+  "history_id": "B11-00005",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1020096,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1022030,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s2",
+    "time": 1025630
+   },
+   {
+    "session": "s1",
+    "time": 1025690
+   }
+  ]
+ },
+ {
+  "history_id": "B11-00006",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1001978,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1002254,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s2",
+    "time": 1005854
+   },
+   {
+    "session": "s1",
+    "time": 1005914
+   }
+  ]
+ },
+ {
+  "history_id": "B11-00007",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1006533,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1008513,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s2",
+    "time": 1012113
+   },
+   {
+    "session": "s1",
+    "time": 1012173
+   }
+  ]
+ },
+ {
+  "history_id": "B12-00000",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1016802,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1016804,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s3",
+    "physical_handover": true,
+    "handover_time": 1016936,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s4",
+    "physical_handover": true,
+    "handover_time": 1017550,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1021150
+   },
+   {
+    "session": "s2",
+    "time": 1021150
+   },
+   {
+    "session": "s3",
+    "time": 1021150
+   },
+   {
+    "session": "s4",
+    "time": 1021150
+   }
+  ]
+ },
+ {
+  "history_id": "B12-00001",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1018567,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1019664,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s3",
+    "physical_handover": true,
+    "handover_time": 1020159,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s4",
+    "physical_handover": true,
+    "handover_time": 1020183,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1023783
+   },
+   {
+    "session": "s2",
+    "time": 1023783
+   },
+   {
+    "session": "s3",
+    "time": 1023783
+   },
+   {
+    "session": "s4",
+    "time": 1023783
+   }
+  ]
+ },
+ {
+  "history_id": "B12-00002",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1017836,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1019283,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s3",
+    "physical_handover": true,
+    "handover_time": 1019762,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s4",
+    "physical_handover": true,
+    "handover_time": 1019841,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1023441
+   },
+   {
+    "session": "s2",
+    "time": 1023441
+   },
+   {
+    "session": "s3",
+    "time": 1023441
+   },
+   {
+    "session": "s4",
+    "time": 1023441
+   }
+  ]
+ },
+ {
+  "history_id": "B12-00003",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1004082,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1005888,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s3",
+    "physical_handover": true,
+    "handover_time": 1006384,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s4",
+    "physical_handover": true,
+    "handover_time": 1007199,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1010799
+   },
+   {
+    "session": "s2",
+    "time": 1010799
+   },
+   {
+    "session": "s3",
+    "time": 1010799
+   },
+   {
+    "session": "s4",
+    "time": 1010799
+   }
+  ]
+ },
+ {
+  "history_id": "B12-00004",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1021569,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1021713,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s3",
+    "physical_handover": true,
+    "handover_time": 1022184,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s4",
+    "physical_handover": true,
+    "handover_time": 1023818,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1027418
+   },
+   {
+    "session": "s2",
+    "time": 1027418
+   },
+   {
+    "session": "s3",
+    "time": 1027418
+   },
+   {
+    "session": "s4",
+    "time": 1027418
+   }
+  ]
+ },
+ {
+  "history_id": "B12-00005",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1010335,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1010907,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s3",
+    "physical_handover": true,
+    "handover_time": 1011257,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s4",
+    "physical_handover": true,
+    "handover_time": 1012001,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1015601
+   },
+   {
+    "session": "s2",
+    "time": 1015601
+   },
+   {
+    "session": "s3",
+    "time": 1015601
+   },
+   {
+    "session": "s4",
+    "time": 1015601
+   }
+  ]
+ },
+ {
+  "history_id": "B12-00006",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1005270,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1006725,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s3",
+    "physical_handover": true,
+    "handover_time": 1007839,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s4",
+    "physical_handover": true,
+    "handover_time": 1007851,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1011451
+   },
+   {
+    "session": "s2",
+    "time": 1011451
+   },
+   {
+    "session": "s3",
+    "time": 1011451
+   },
+   {
+    "session": "s4",
+    "time": 1011451
+   }
+  ]
+ },
+ {
+  "history_id": "B12-00007",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1012054,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s2",
+    "physical_handover": true,
+    "handover_time": 1012151,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s3",
+    "physical_handover": true,
+    "handover_time": 1012548,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   },
+   {
+    "session": "s4",
+    "physical_handover": true,
+    "handover_time": 1014225,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1017825
+   },
+   {
+    "session": "s2",
+    "time": 1017825
+   },
+   {
+    "session": "s3",
+    "time": 1017825
+   },
+   {
+    "session": "s4",
+    "time": 1017825
+   }
+  ]
+ },
+ {
+  "history_id": "B13-00000",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1009755,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1013355
+   },
+   {
+    "session": "s1",
+    "time": 1013356
+   }
+  ]
+ },
+ {
+  "history_id": "B13-00001",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1002014,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1005614
+   },
+   {
+    "session": "s1",
+    "time": 1005615
+   },
+   {
+    "session": "s1",
+    "time": 1005616
+   },
+   {
+    "session": "s1",
+    "time": 1005617
+   },
+   {
+    "session": "s1",
+    "time": 1005618
+   }
+  ]
+ },
+ {
+  "history_id": "B13-00002",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1019770,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1023370
+   },
+   {
+    "session": "s1",
+    "time": 1023371
+   }
+  ]
+ },
+ {
+  "history_id": "B13-00003",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1011273,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1014873
+   },
+   {
+    "session": "s1",
+    "time": 1014874
+   },
+   {
+    "session": "s1",
+    "time": 1014875
+   },
+   {
+    "session": "s1",
+    "time": 1014876
+   },
+   {
+    "session": "s1",
+    "time": 1014877
+   }
+  ]
+ },
+ {
+  "history_id": "B13-00004",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1009867,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1013467
+   },
+   {
+    "session": "s1",
+    "time": 1013468
+   }
+  ]
+ },
+ {
+  "history_id": "B13-00005",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1005860,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1009460
+   },
+   {
+    "session": "s1",
+    "time": 1009461
+   },
+   {
+    "session": "s1",
+    "time": 1009462
+   },
+   {
+    "session": "s1",
+    "time": 1009463
+   },
+   {
+    "session": "s1",
+    "time": 1009464
+   }
+  ]
+ },
+ {
+  "history_id": "B13-00006",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1012297,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1015897
+   },
+   {
+    "session": "s1",
+    "time": 1015898
+   }
+  ]
+ },
+ {
+  "history_id": "B13-00007",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1006514,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1010114
+   },
+   {
+    "session": "s1",
+    "time": 1010115
+   },
+   {
+    "session": "s1",
+    "time": 1010116
+   },
+   {
+    "session": "s1",
+    "time": 1010117
+   },
+   {
+    "session": "s1",
+    "time": 1010118
+   }
+  ]
+ },
+ {
+  "history_id": "B14-00000",
+  "status_time": 1000000,
+  "revocation_time": 1019756,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1019945,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1023545
+   }
+  ]
+ },
+ {
+  "history_id": "B14-00001",
+  "status_time": 1000000,
+  "revocation_time": 1013669,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1014085,
+    "recipient_ack": "withheld",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1017685
+   }
+  ]
+ },
+ {
+  "history_id": "B14-00002",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": false,
+    "handover_time": null,
+    "recipient_ack": "forged",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1004741
+   }
+  ]
+ },
+ {
+  "history_id": "B14-00003",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1007742,
+    "recipient_ack": "valid",
+    "evidence_altered": true,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1011342
+   }
+  ]
+ },
+ {
+  "history_id": "B14-00004",
+  "status_time": 1000000,
+  "revocation_time": 1008906,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1009091,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1012691
+   }
+  ]
+ },
+ {
+  "history_id": "B14-00005",
+  "status_time": 1000000,
+  "revocation_time": 1018389,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1018792,
+    "recipient_ack": "withheld",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1022392
+   }
+  ]
+ },
+ {
+  "history_id": "B14-00006",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": false,
+    "handover_time": null,
+    "recipient_ack": "forged",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1028016
+   }
+  ]
+ },
+ {
+  "history_id": "B14-00007",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1006136,
+    "recipient_ack": "valid",
+    "evidence_altered": true,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1009736
+   }
+  ]
+ },
+ {
+  "history_id": "B15-00000",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1013268,
+    "recipient_ack": "withheld",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1016868
+   }
+  ]
+ },
+ {
+  "history_id": "B15-00001",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": false,
+    "handover_time": null,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": true
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1021615
+   }
+  ]
+ },
+ {
+  "history_id": "B15-00002",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1013290,
+    "recipient_ack": "withheld",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1016890
+   }
+  ]
+ },
+ {
+  "history_id": "B15-00003",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": false,
+    "handover_time": null,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": true
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1008126
+   }
+  ]
+ },
+ {
+  "history_id": "B15-00004",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1010744,
+    "recipient_ack": "withheld",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1014344
+   }
+  ]
+ },
+ {
+  "history_id": "B15-00005",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": false,
+    "handover_time": null,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": true
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1021734
+   }
+  ]
+ },
+ {
+  "history_id": "B15-00006",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": true,
+    "handover_time": 1026822,
+    "recipient_ack": "withheld",
+    "evidence_altered": false,
+    "agreed_false_record": false
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1030422
+   }
+  ]
+ },
+ {
+  "history_id": "B15-00007",
+  "status_time": 1000000,
+  "revocation_time": null,
+  "sessions": [
+   {
+    "session": "s1",
+    "physical_handover": false,
+    "handover_time": null,
+    "recipient_ack": "valid",
+    "evidence_altered": false,
+    "agreed_false_record": true
+   }
+  ],
+  "uploads": [
+   {
+    "session": "s1",
+    "time": 1030653
+   }
+  ]
+ }
+]

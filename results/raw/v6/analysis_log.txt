@@ -1,0 +1,24 @@
+[ANALYSIS] [v6] compromised courier: 55 instances not applicable (no handover to attack), of which 36 raised in the harness
+[ANALYSIS] [v6] analysis: 270 paired comparisons (A); classification counts:
+class  better  similar  worse
+part                         
+A          90      138     42
+B          15        1      0
+C           4        8      0
+D           9       16      5
+[EXP] provenance -> results\provenance\manifest_v6.json
+EXIT 0
+[FIG]   X01 -> X01.png
+[FIG]   X02 -> X02.png
+[FIG]   X03 -> X03.png
+[FIG]   X04 -> X04.png
+[FIG]   X05 -> X05.png
+[TAB]   XT01 (11 rows)
+[TAB]   XT02 (10 rows)
+[TAB]   XT03 (18 rows)
+[TAB]   XT04 (16 rows)
+[TAB]   XT05 (15 rows)
+[TAB]   XT06 (6 rows)
+[TAB]   XT07 (10 rows)
+[REPORT] 5 figures, 7 tables; manifest results\provenance\figure_table_manifest_v6.json; overlap audit PASS -> results\reports\figure_table_overlap_audit_v6.md
+[VERIFY] PASS: all artifacts trace to hashed sources; no placeholders; QR measurements from PNG; CIs present

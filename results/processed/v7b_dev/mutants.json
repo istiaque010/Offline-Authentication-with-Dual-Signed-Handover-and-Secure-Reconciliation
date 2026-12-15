@@ -1,0 +1,91 @@
+{
+ "unmodified_SAR": {
+  "incorrect_acceptance": 152,
+  "incorrect_rejection": 0,
+  "false_dispute": 97,
+  "missed_fulfillment": 97,
+  "attribution_error": 300,
+  "double_fulfillment": 0,
+  "flag_mismatch": 152
+ },
+ "M1_strict_revocation_compare": {
+  "incorrect_acceptance": 183,
+  "incorrect_rejection": 0,
+  "false_dispute": 96,
+  "missed_fulfillment": 96,
+  "attribution_error": 300,
+  "double_fulfillment": 0,
+  "flag_mismatch": 183,
+  "detected": true
+ },
+ "M2_upload_time_for_handover_time": {
+  "incorrect_acceptance": 0,
+  "incorrect_rejection": 0,
+  "false_dispute": 1014,
+  "missed_fulfillment": 1014,
+  "attribution_error": 300,
+  "double_fulfillment": 0,
+  "flag_mismatch": 0,
+  "detected": true
+ },
+ "M3_no_status_comparison": {
+  "incorrect_acceptance": 152,
+  "incorrect_rejection": 0,
+  "false_dispute": 97,
+  "missed_fulfillment": 97,
+  "attribution_error": 300,
+  "double_fulfillment": 0,
+  "flag_mismatch": 452,
+  "detected": true
+ },
+ "M4_no_package_uniqueness": {
+  "incorrect_acceptance": 152,
+  "incorrect_rejection": 0,
+  "false_dispute": 97,
+  "missed_fulfillment": 97,
+  "attribution_error": 300,
+  "double_fulfillment": 600,
+  "flag_mismatch": 152,
+  "detected": true
+ },
+ "M5_no_event_deduplication": {
+  "incorrect_acceptance": 0,
+  "incorrect_rejection": 0,
+  "false_dispute": 97,
+  "missed_fulfillment": 2471,
+  "attribution_error": 0,
+  "double_fulfillment": 0,
+  "flag_mismatch": 152,
+  "detected": true
+ },
+ "M6_last_upload_wins": {
+  "incorrect_acceptance": 152,
+  "incorrect_rejection": 0,
+  "false_dispute": 97,
+  "missed_fulfillment": 97,
+  "attribution_error": 300,
+  "double_fulfillment": 600,
+  "flag_mismatch": 152,
+  "detected": true
+ },
+ "M7_event_without_fulfillment": {
+  "incorrect_acceptance": 0,
+  "incorrect_rejection": 0,
+  "false_dispute": 97,
+  "missed_fulfillment": 2471,
+  "attribution_error": 0,
+  "double_fulfillment": 600,
+  "flag_mismatch": 152,
+  "detected": true
+ },
+ "M8_stated_time_not_checked": {
+  "incorrect_acceptance": 227,
+  "incorrect_rejection": 0,
+  "false_dispute": 97,
+  "missed_fulfillment": 97,
+  "attribution_error": 300,
+  "double_fulfillment": 0,
+  "flag_mismatch": 227,
+  "detected": true
+ }
+}

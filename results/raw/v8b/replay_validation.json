@@ -1,0 +1,47 @@
+{
+  "PROPOSED_v04/mix": {
+    "n": 30000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  },
+  "B3F_cal/mix": {
+    "n": 30000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  },
+  "B3F/mix": {
+    "n": 30000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  },
+  "PROPOSED_v04/rev": {
+    "n": 20000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  },
+  "B3F_cal/rev": {
+    "n": 20000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  },
+  "B3F/rev": {
+    "n": 20000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  },
+  "PROPOSED_v04/kc": {
+    "n": 30000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  },
+  "B3F_cal/kc": {
+    "n": 30000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  },
+  "B3F/kc": {
+    "n": 30000,
+    "mismatches": 0,
+    "authorized_without_complete_handover": 0
+  }
+}

@@ -1,0 +1,5 @@
+dpi: 300
+formats: [png, pdf]
+colors: {B1: "#9e9e9e", B2: "#1f77b4", B3: "#ff7f0e", PROPOSED: "#2ca02c"}
+markers: {B1: "s", B2: "^", B3: "D", PROPOSED: "o"}
+font_size: 10

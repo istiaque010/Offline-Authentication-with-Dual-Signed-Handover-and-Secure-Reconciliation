@@ -1,0 +1,22 @@
+[EXP] [v4] fresh seeds OK (54 prior seeds checked); sets: mix=30000, rev=20000, kc=30000, out_mix_0.5h=6000, out_kc_0.5h=3000, out_rev_0.5h=3000, out_mix_2h=6000, out_kc_2h=3000, out_rev_2h=3000, out_mix_8h=6000, out_kc_8h=3000, out_rev_8h=3000, out_mix_24h=6000, out_kc_24h=3000, out_rev_24h=3000, corr=6000, families=200; KC compromise attempts=28454
+[EXP] [v4] mix: 30000 cases x 3 systems in 281s; replay mismatches: 0
+[EXP] [v4] rev: 20000 cases x 3 systems in 207s; replay mismatches: 0
+[EXP] [v4] kc: 30000 cases x 3 systems in 494s; replay mismatches: 0
+[EXP] [v4] out_mix_0.5h: 6000 cases x 3 systems in 82s; replay mismatches: 0
+[EXP] [v4] out_kc_0.5h: 3000 cases x 3 systems in 51s; replay mismatches: 0
+[EXP] [v4] out_rev_0.5h: 3000 cases x 3 systems in 39s; replay mismatches: 0
+[EXP] [v4] out_mix_2h: 6000 cases x 3 systems in 78s; replay mismatches: 0
+[EXP] [v4] out_kc_2h: 3000 cases x 3 systems in 49s; replay mismatches: 0
+[EXP] [v4] out_rev_2h: 3000 cases x 3 systems in 41s; replay mismatches: 0
+[EXP] [v4] out_mix_8h: 6000 cases x 3 systems in 76s; replay mismatches: 0
+[EXP] [v4] out_kc_8h: 3000 cases x 3 systems in 48s; replay mismatches: 0
+[EXP] [v4] out_rev_8h: 3000 cases x 3 systems in 38s; replay mismatches: 0
+[EXP] [v4] out_mix_24h: 6000 cases x 3 systems in 72s; replay mismatches: 0
+[EXP] [v4] out_kc_24h: 3000 cases x 3 systems in 47s; replay mismatches: 0
+[EXP] [v4] out_rev_24h: 3000 cases x 3 systems in 38s; replay mismatches: 0
+[EXP] [v4] corr: 6000 cases x 3 systems in 107s; replay mismatches: 0
+[EXP] [v4] families (QR png): {('B3F', 'LIMITATION'): 13, ('B3F', 'PASS'): 183, ('B3F', 'POLICY_DEFER'): 4, ('PROPOSED_v04', 'LIMITATION'): 11, ('PROPOSED_v04', 'PASS'): 184, ('PROPOSED_v04', 'POLICY_DEFER'): 5}
+[EXP] [v4] done in 1774s; replay mismatches=0; earlier results unchanged=True
+[ANALYSIS] [v4] analysis: H1 +0.01 pp (p_holm 0.0005), H2 +1.33 pp (p_holm 1.03e-17), H3 -6.49 pp; claim {'H1_noninferior_KC': True, 'H2_more_LDSR': True, 'G1_UAR_holds': True, 'G2_exposure_holds': False, 'claim_supported': True, 'qualified_by_guardrail': True, 'rule': "'v0.4 gives stolen-key protection non-inferior to B3F while completing more legitimate offline deliveries' is SUPPORTED only if H1 and H2 reject (Holm) with H2 effect > 0 AND G1 and G2 hold; if a guardrail fails the claim must be qualified by it; if H1 or H2 fails it is NOT supported"}
+[EXP] provenance -> results\provenance\manifest_v4.json
+EXIT 0

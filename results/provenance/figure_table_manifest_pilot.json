@@ -1,0 +1,702 @@
+{
+  "stage": "pilot",
+  "config_hash": "c3bb108853dcd17224c7d537378a9af00c871f0f8249c42d244f14022fa5bd2f",
+  "artifacts": [
+    {
+      "artifact_id": "F01",
+      "kind": "figure",
+      "research_question": "RQ1",
+      "independent_variables": "outage duration (h)",
+      "dependent_variables": "UAR (%)",
+      "aggregation": "Wilson 95% CI per outage level",
+      "source_description": "confirm test trials",
+      "source_files": {
+        "results\\processed\\pilot\\f01_f02_by_outage.csv": "fcd322920fee6f6eea7bceee92387a021a38fc76a7668497a4aaca76cef551b4"
+      },
+      "statistical_method": "Wilson 95% CI per outage level",
+      "unique_insight": "security degradation vs outage length",
+      "overlap_with": "T05 uses the same confirm trials but tabulates per-attack categories (no outage axis)",
+      "output_paths": [
+        "results\\figures\\pilot\\F01.png",
+        "results\\figures\\pilot\\F01.pdf",
+        "results\\figures\\pilot\\F01_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F02",
+      "kind": "figure",
+      "research_question": "RQ2",
+      "independent_variables": "outage duration (h)",
+      "dependent_variables": "LDSR (%)",
+      "aggregation": "Wilson 95% CI per outage level",
+      "source_description": "confirm test trials",
+      "source_files": {
+        "results\\processed\\pilot\\f01_f02_by_outage.csv": "fcd322920fee6f6eea7bceee92387a021a38fc76a7668497a4aaca76cef551b4"
+      },
+      "statistical_method": "Wilson 95% CI per outage level",
+      "unique_insight": "availability degradation vs outage length",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\F02.png",
+        "results\\figures\\pilot\\F02.pdf",
+        "results\\figures\\pilot\\F02_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F03",
+      "kind": "figure",
+      "research_question": "RQ2",
+      "independent_variables": "policy threshold sweep (B3 age; FARE step-up/defer)",
+      "dependent_variables": "UAR vs LDSR",
+      "aggregation": "held-out test replay; selected points from validation",
+      "source_description": "explore test trials + calibration",
+      "source_files": {
+        "results\\processed\\pilot\\f03_frontier.csv": "ba2e960c9df30271f82d78aac409cfce134ee11bc419a3ac96d8d1fd06e2e6f7"
+      },
+      "statistical_method": "held-out test replay; selected points from validation",
+      "unique_insight": "matched-UAR frontier comparison",
+      "overlap_with": "T10 reports inference at the selected points only, not the sweep",
+      "output_paths": [
+        "results\\figures\\pilot\\F03.png",
+        "results\\figures\\pilot\\F03.pdf",
+        "results\\figures\\pilot\\F03_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F04",
+      "kind": "figure",
+      "research_question": "RQ1",
+      "independent_variables": "signed snapshot age (min), outage & elapsed fixed",
+      "dependent_variables": "revocation exposure (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "designed F04 factorial",
+      "source_files": {
+        "results\\processed\\pilot\\f04_staleness.csv": "17b51fef23e76cc4578b939ef5be0f4f71ab3e2be62da24fe86632cc0a507fe6"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "isolated stale-status effect",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\F04.png",
+        "results\\figures\\pilot\\F04.pdf",
+        "results\\figures\\pilot\\F04_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F05",
+      "kind": "figure",
+      "research_question": "RQ2",
+      "independent_variables": "maximum allowed snapshot age (min)",
+      "dependent_variables": "deferral of legitimate attempts (%)",
+      "aggregation": "Wilson 95% CI; test replay",
+      "source_description": "explore test trials",
+      "source_files": {
+        "results\\processed\\pilot\\f05_deferral_limits.csv": "5279d920893fe56ff03ab67ad094ea0129c514a4972427564b4b3565dd246b84"
+      },
+      "statistical_method": "Wilson 95% CI; test replay",
+      "unique_insight": "cost of mandatory strictness",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\F05.png",
+        "results\\figures\\pilot\\F05.pdf",
+        "results\\figures\\pilot\\F05_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F06",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "package value band",
+      "dependent_variables": "share of standard/step-up/defer",
+      "aggregation": "counts -> shares",
+      "source_description": "confirm PROPOSED test trials",
+      "source_files": {
+        "results\\processed\\pilot\\f06_fare_by_value.csv": "bbd863d67e89879544e8b752f074478b611a87046569b6a3f39c6fbfd18689cd"
+      },
+      "statistical_method": "counts -> shares",
+      "unique_insight": "risk-dependent decision allocation",
+      "overlap_with": "T04 lists configuration, not decision shares",
+      "output_paths": [
+        "results\\figures\\pilot\\F06.png",
+        "results\\figures\\pilot\\F06.pdf",
+        "results\\figures\\pilot\\F06_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F07",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "device-assurance condition",
+      "dependent_variables": "UAR under key compromise (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "designed F07 set",
+      "source_files": {
+        "results\\processed\\pilot\\f07_assurance.csv": "62da059d638bdb7f40d8b4141997da4b397ebf0f65fb5392d7a43fffa9f97bb3"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "independent assurance impact",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\F07.png",
+        "results\\figures\\pilot\\F07.pdf",
+        "results\\figures\\pilot\\F07_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F08",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "w_f x w_v",
+      "dependent_variables": "validation LDSR s.t. UAR<=tau",
+      "aggregation": "per-cell calibration on train, scored on validation",
+      "source_description": "explore train/validation trials",
+      "source_files": {
+        "results\\processed\\pilot\\f08_weights.csv": "b12b82c6227be263bf8866faff368b3edf03254872b771ef4597712310a8c674"
+      },
+      "statistical_method": "per-cell calibration on train, scored on validation",
+      "unique_insight": "robustness to weights",
+      "overlap_with": "T08 ablates features; F08 varies weights",
+      "output_paths": [
+        "results\\figures\\pilot\\F08.png",
+        "results\\figures\\pilot\\F08.pdf",
+        "results\\figures\\pilot\\F08_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F09",
+      "kind": "figure",
+      "research_question": "RQ4",
+      "independent_variables": "protocol component/operation",
+      "dependent_variables": "latency (ms)",
+      "aggregation": "distribution over repetitions",
+      "source_description": "component microbenchmark",
+      "source_files": {
+        "results\\raw\\pilot\\bench_f09_components.csv": "07930eee8658cec9c57b7bbbe7c37419cb67ffe516628eb5fec29dcee5279fd2"
+      },
+      "statistical_method": "distribution over repetitions",
+      "unique_insight": "computational bottlenecks",
+      "overlap_with": "T07 counts operations; F09 measures latency",
+      "output_paths": [
+        "results\\figures\\pilot\\F09.png",
+        "results\\figures\\pilot\\F09.pdf",
+        "results\\figures\\pilot\\F09_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F10",
+      "kind": "figure",
+      "research_question": "RQ4",
+      "independent_variables": "concurrent sessions",
+      "dependent_variables": "p50/p95 auth latency (ms)",
+      "aggregation": "quantiles",
+      "source_description": "concurrency benchmark",
+      "source_files": {
+        "results\\raw\\pilot\\bench_f10_concurrency.csv": "c5ab338dd0b081e6e16519853a8cbd363d8d202546b5659aecfea8a5b4487bf3"
+      },
+      "statistical_method": "quantiles",
+      "unique_insight": "PC workload scaling",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\F10.png",
+        "results\\figures\\pilot\\F10.pdf",
+        "results\\figures\\pilot\\F10_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F11",
+      "kind": "figure",
+      "research_question": "RQ4",
+      "independent_variables": "message type",
+      "dependent_variables": "QR envelope bytes",
+      "aggregation": "distribution; frames annotated",
+      "source_description": "real-PNG protocol QR measurements",
+      "source_files": {
+        "results\\raw\\pilot\\qr_measurements_protocol.csv": "29d0636010b8509f4023dc951ec7fa8fd27a11fe89fad0257b5752180b3423fe"
+      },
+      "statistical_method": "distribution; frames annotated",
+      "unique_insight": "QR transport feasibility",
+      "overlap_with": "QT02 lists frame counts/fields, not size distributions",
+      "output_paths": [
+        "results\\figures\\pilot\\F11.png",
+        "results\\figures\\pilot\\F11.pdf",
+        "results\\figures\\pilot\\F11_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F12",
+      "kind": "figure",
+      "research_question": "RQ5",
+      "independent_variables": "queued events",
+      "dependent_variables": "SAR events/s",
+      "aggregation": "single run per size",
+      "source_description": "SAR throughput benchmark",
+      "source_files": {
+        "results\\raw\\pilot\\bench_f12_sar_throughput.csv": "131613747852a3333ea0e66465e1eef853942a3f331333d7b7cb07ec10d5e3b7"
+      },
+      "statistical_method": "single run per size",
+      "unique_insight": "SAR scalability",
+      "overlap_with": "T09 reports correctness; F12 throughput",
+      "output_paths": [
+        "results\\figures\\pilot\\F12.png",
+        "results\\figures\\pilot\\F12.pdf",
+        "results\\figures\\pilot\\F12_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F13",
+      "kind": "figure",
+      "research_question": "RQ5",
+      "independent_variables": "event category",
+      "dependent_variables": "SAR latency (ms)",
+      "aggregation": "distribution",
+      "source_description": "SAR category benchmark",
+      "source_files": {
+        "results\\raw\\pilot\\bench_f13_sar_categories.csv": "1792c5dcb080a008ea8f1333d3807b0fdb5d6584812fec1b8c835edc64ce25a9"
+      },
+      "statistical_method": "distribution",
+      "unique_insight": "cost of adjudication",
+      "overlap_with": "T09 reports final states; F13 latency",
+      "output_paths": [
+        "results\\figures\\pilot\\F13.png",
+        "results\\figures\\pilot\\F13.pdf",
+        "results\\figures\\pilot\\F13_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "F14",
+      "kind": "figure",
+      "research_question": "RQ5",
+      "independent_variables": "pending handovers",
+      "dependent_variables": "courier storage (MB)",
+      "aggregation": "checkpoints",
+      "source_description": "queue storage benchmark",
+      "source_files": {
+        "results\\raw\\pilot\\bench_f14_storage.csv": "77cc4cd5eecf3f29341da63fd100c461e5a6fc3c3213b1aa9a5ede1aa5361706"
+      },
+      "statistical_method": "checkpoints",
+      "unique_insight": "local storage scaling",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\F14.png",
+        "results\\figures\\pilot\\F14.pdf",
+        "results\\figures\\pilot\\F14_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "QF01",
+      "kind": "figure",
+      "research_question": "RQ4",
+      "independent_variables": "payload bytes x text encoding",
+      "dependent_variables": "encode/decode ms",
+      "aggregation": "median",
+      "source_description": "QR payload sweep",
+      "source_files": {
+        "results\\raw\\pilot\\bench_qf01_payload.csv": "1c85caf194a8adebb3b81c73738e6fc62c4697b0edeede93f1f1ee4e070de72c"
+      },
+      "statistical_method": "median",
+      "unique_insight": "QR processing cost vs size",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\QF01.png",
+        "results\\figures\\pilot\\QF01.pdf",
+        "results\\figures\\pilot\\QF01_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "QF02",
+      "kind": "figure",
+      "research_question": "RQ4",
+      "independent_variables": "degradation type/level x decoder",
+      "dependent_variables": "decode success (%)",
+      "aggregation": "mean over seeded trials",
+      "source_description": "QR degradation benchmark",
+      "source_files": {
+        "results\\raw\\pilot\\bench_qf02_degradation.csv": "39d859fc6a33be017daae6c1fe753a762a37d39fb2dff3de65a03f2a384595e0"
+      },
+      "statistical_method": "mean over seeded trials",
+      "unique_insight": "software-image robustness",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\QF02.png",
+        "results\\figures\\pilot\\QF02.pdf",
+        "results\\figures\\pilot\\QF02_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "QF03",
+      "kind": "figure",
+      "research_question": "RQ4",
+      "independent_variables": "ECC level",
+      "dependent_variables": "capacity; noisy decode success",
+      "aggregation": "binary search; mean",
+      "source_description": "QR ECC benchmark",
+      "source_files": {
+        "results\\raw\\pilot\\bench_qf03_ecc.csv": "369a339d9eae0589922fcc8eeac323a58166b49b884718d842567dcee8e62a7c"
+      },
+      "statistical_method": "binary search; mean",
+      "unique_insight": "ECC capacity/robustness trade-off",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\pilot\\QF03.png",
+        "results\\figures\\pilot\\QF03.pdf",
+        "results\\figures\\pilot\\QF03_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "T01",
+      "kind": "table",
+      "research_question": "General",
+      "independent_variables": "platform & configuration",
+      "dependent_variables": [
+        "item",
+        "value"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "config\\default.yaml": "4e474852789df423f77f8e84c89c1c3d5e83c8e575d926bd90014817c3a18ae2"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "reproducibility metadata",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T01.csv",
+        "results\\tables\\pilot\\T01.md",
+        "results\\tables\\pilot\\T01.tex"
+      ]
+    },
+    {
+      "artifact_id": "T02",
+      "kind": "table",
+      "research_question": "General",
+      "independent_variables": "workload & threat model",
+      "dependent_variables": [
+        "item",
+        "value"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "data\\manifests\\pilot_mix.jsonl": "2b8377131d6bed612f0e7a559b67cc1788e16b708fbdb8d7d0b4fa2b4067047a"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "inputs and assumptions",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T02.csv",
+        "results\\tables\\pilot\\T02.md",
+        "results\\tables\\pilot\\T02.tex"
+      ]
+    },
+    {
+      "artifact_id": "T03",
+      "kind": "table",
+      "research_question": "General",
+      "independent_variables": "baseline capabilities",
+      "dependent_variables": [
+        "capability",
+        "B1",
+        "B2",
+        "B3",
+        "PROPOSED"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "config\\baselines.yaml": "85242cfb5ea5e6cec613baab704ec6590e15b8023b37d2ab5a938429c0e05b79"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "architectural comparison",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T03.csv",
+        "results\\tables\\pilot\\T03.md",
+        "results\\tables\\pilot\\T03.tex"
+      ]
+    },
+    {
+      "artifact_id": "T04",
+      "kind": "table",
+      "research_question": "RQ3",
+      "independent_variables": "FARE policy configuration",
+      "dependent_variables": [
+        "parameter",
+        "definition",
+        "default",
+        "calibrated (tau=0.05)"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\pilot\\calibration.json": "e49ae92b65a6c0d71219eea612cabcb7aa16be4d754e5d6cf4627c8b544d4fa4",
+        "config\\fare.yaml": "d666acc5e08852017c645066e1daea1ea8839203a3e083513f0ae705b6c00c06"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "policy specification incl. calibrated values",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T04.csv",
+        "results\\tables\\pilot\\T04.md",
+        "results\\tables\\pilot\\T04.tex"
+      ]
+    },
+    {
+      "artifact_id": "T05",
+      "kind": "table",
+      "research_question": "RQ1",
+      "independent_variables": "attack-specific outcomes",
+      "dependent_variables": [
+        "attack_or_revocation",
+        "system",
+        "n",
+        "AUTHORIZED",
+        "REJECTED",
+        "DEFERRED",
+        "caveat"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\pilot\\t05_attack_outcomes.csv": "b62ce10ea61a7c5fa6647e864251799fb6ef6f26e9b339d43a7d4b72f6d4abb1"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "categorical counts per attack, not outage trends",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T05.csv",
+        "results\\tables\\pilot\\T05.md",
+        "results\\tables\\pilot\\T05.tex"
+      ]
+    },
+    {
+      "artifact_id": "T06",
+      "kind": "table",
+      "research_question": "RQ1",
+      "independent_variables": "protocol correctness properties",
+      "dependent_variables": [
+        "invariant",
+        "property",
+        "checks",
+        "failures",
+        "note"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\raw\\pilot\\trials.jsonl": "fa541dd273ec3e925908951395dd09b417fe5d28818194e4f05fb621d37a960b"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "invariant verification",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T06.csv",
+        "results\\tables\\pilot\\T06.md",
+        "results\\tables\\pilot\\T06.tex"
+      ]
+    },
+    {
+      "artifact_id": "T07",
+      "kind": "table",
+      "research_question": "RQ4",
+      "independent_variables": "protocol operation counts",
+      "dependent_variables": [
+        "system",
+        "level",
+        "n",
+        "auth.ed25519_sign",
+        "auth.ed25519_verify",
+        "auth.sha256",
+        "handover.ed25519_sign",
+        "handover.ed25519_verify",
+        "handover.sha256",
+        "qr_auth",
+        "qr_handover",
+        "sar.ed25519_verify",
+        "sar.sha256"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\pilot\\t07_operation_counts.csv": "7c8a0acab7e48563f6e82eaa06ad45e1f0a5810e2fd4486f98c7d045039521c8"
+      },
+      "statistical_method": "median of instrumented counters",
+      "unique_insight": "complexity, not latency",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T07.csv",
+        "results\\tables\\pilot\\T07.md",
+        "results\\tables\\pilot\\T07.tex"
+      ]
+    },
+    {
+      "artifact_id": "T08",
+      "kind": "table",
+      "research_question": "RQ3",
+      "independent_variables": "FARE ablation",
+      "dependent_variables": [
+        "variant",
+        "feasible",
+        "weights",
+        "step_up",
+        "defer",
+        "test_UAR",
+        "test_LDSR",
+        "LDSR_diff_vs_full_pp",
+        "ci95_low_pp",
+        "ci95_high_pp"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\pilot\\t08_ablation.csv": "d95be3f15c86115884d94a1d830bef5a74ee1927a6b43f6229ff9043594779b3"
+      },
+      "statistical_method": "paired bootstrap 95% CI",
+      "unique_insight": "component contribution",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T08.csv",
+        "results\\tables\\pilot\\T08.md",
+        "results\\tables\\pilot\\T08.tex"
+      ]
+    },
+    {
+      "artifact_id": "T10",
+      "kind": "table",
+      "research_question": "RQ2",
+      "independent_variables": "statistical hypothesis tests",
+      "dependent_variables": [
+        "comparison",
+        "primary",
+        "family",
+        "LDSR_PROPOSED",
+        "LDSR_comparator",
+        "effect_pp",
+        "ci95_low_pp",
+        "ci95_high_pp",
+        "p_value",
+        "test",
+        "n_legit_offline",
+        "n_unauth_offline",
+        "p_holm",
+        "test_UAR_PROPOSED",
+        "test_UAR_comparator",
+        "discordant_P_only",
+        "discordant_comp_only"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\pilot\\t10_hypothesis_tests.csv": "07375b0cd476ae8b8e62be58fab6f7e39bf52b6f2ccb7e386be3c174d49e6abc"
+      },
+      "statistical_method": "paired bootstrap + exact McNemar, Holm",
+      "unique_insight": "inference",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T10.csv",
+        "results\\tables\\pilot\\T10.md",
+        "results\\tables\\pilot\\T10.tex"
+      ]
+    },
+    {
+      "artifact_id": "ST01",
+      "kind": "table",
+      "research_question": "RQ2",
+      "independent_variables": "attacker value-targeting alpha",
+      "dependent_variables": [
+        "alpha",
+        "feasible",
+        "n_cases",
+        "weights",
+        "step_up",
+        "defer",
+        "b3_max_age_s",
+        "test_UAR_PROPOSED",
+        "test_UAR_B3",
+        "test_LDSR_PROPOSED",
+        "test_LDSR_B3",
+        "LDSR_diff_pp",
+        "ci95_low_pp",
+        "ci95_high_pp",
+        "mcnemar_p"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\pilot\\sensitivity_alpha.csv": "0d110f1faae5d0f591b2d83f3c670bf06b5f5e1a9a380c3471f915ef8829648d"
+      },
+      "statistical_method": "per-alpha recalibration; paired bootstrap; exact McNemar (exploratory)",
+      "unique_insight": "robustness of the primary comparison to a key assumption",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\ST01.csv",
+        "results\\tables\\pilot\\ST01.md",
+        "results\\tables\\pilot\\ST01.tex"
+      ]
+    },
+    {
+      "artifact_id": "T09",
+      "kind": "table",
+      "research_question": "RQ5",
+      "independent_variables": "SAR reconciliation correctness",
+      "dependent_variables": [
+        "source",
+        "event_category",
+        "expected_final",
+        "n",
+        "matching",
+        "double_fulfillment"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\raw\\pilot\\bench_f13_sar_categories.csv": "1792c5dcb080a008ea8f1333d3807b0fdb5d6584812fec1b8c835edc64ce25a9",
+        "results\\raw\\pilot\\trials.jsonl": "fa541dd273ec3e925908951395dd09b417fe5d28818194e4f05fb621d37a960b"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "state correctness, not throughput",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\T09.csv",
+        "results\\tables\\pilot\\T09.md",
+        "results\\tables\\pilot\\T09.tex"
+      ]
+    },
+    {
+      "artifact_id": "QT01",
+      "kind": "table",
+      "research_question": "RQ4",
+      "independent_variables": "QR envelope schema & parameters",
+      "dependent_variables": [
+        "item",
+        "value"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\raw\\pilot\\bench_qf01_payload.csv": "1c85caf194a8adebb3b81c73738e6fc62c4697b0edeede93f1f1ee4e070de72c"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "transport specification",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\QT01.csv",
+        "results\\tables\\pilot\\QT01.md",
+        "results\\tables\\pilot\\QT01.tex"
+      ]
+    },
+    {
+      "artifact_id": "QT02",
+      "kind": "table",
+      "research_question": "RQ4",
+      "independent_variables": "QR message inventory & frame counts",
+      "dependent_variables": [
+        "message_type",
+        "direction",
+        "emitted",
+        "max_frames",
+        "qr_versions",
+        "fields"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\raw\\pilot\\qr_measurements_protocol.csv": "29d0636010b8509f4023dc951ec7fa8fd27a11fe89fad0257b5752180b3423fe"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "message classes, not size distributions",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\pilot\\QT02.csv",
+        "results\\tables\\pilot\\QT02.md",
+        "results\\tables\\pilot\\QT02.tex"
+      ]
+    }
+  ]
+}

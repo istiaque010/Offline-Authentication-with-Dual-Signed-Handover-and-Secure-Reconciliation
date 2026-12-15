@@ -1,0 +1,4 @@
+# Store and check out every file byte-for-byte (no line-ending conversion).
+# The pre-registered stages verify SHA-256 hashes of frozen source and configuration files
+# (freeze/*.json); converting line endings on checkout would break those checks.
+* -text

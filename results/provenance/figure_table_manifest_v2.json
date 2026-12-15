@@ -1,0 +1,398 @@
+{
+  "stage": "v2",
+  "config_hash": "8bb4b15002f2723414241fd1baadb2b4613f0e4abfa29113f70afb8ef35ef433",
+  "artifacts": [
+    {
+      "artifact_id": "V01",
+      "kind": "figure",
+      "research_question": "RQ2",
+      "independent_variables": "revocation-exposure budget eps x UAR budget tau",
+      "dependent_variables": "test LDSR; achieved test exposure",
+      "aggregation": "Wilson 95% CI; operating points selected on validation",
+      "source_description": "test replay of explore evidence (primary cell = executed)",
+      "source_files": {
+        "results\\processed\\v2\\tradeoff_v2.csv": "0f8861f0ab1870650c50c52661b32d778f15975eab67ba75ff2e1d69b2307f86"
+      },
+      "statistical_method": "Wilson 95% CI; operating points selected on validation",
+      "unique_insight": "security-availability trade-off under two security constraints",
+      "overlap_with": "VT02 reports executed primary-cell rates of all systems; V01 the replayed tau x eps sweep of 3 methods",
+      "output_paths": [
+        "results\\figures\\v2\\V01.png",
+        "results\\figures\\v2\\V01.pdf",
+        "results\\figures\\v2\\V01_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "V02",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "signed status-age limit x FARE defer threshold",
+      "dependent_variables": "test UAR, exposure, LDSR",
+      "aggregation": "point estimates per grid cell",
+      "source_description": "test replay, selected PROPOSED weights",
+      "source_files": {
+        "results\\processed\\v2\\grid_v2.csv": "6cb6ce8233731674b1c1e846aa2ed0e1628ad1d34511ac5e9028aa6724b67bf5"
+      },
+      "statistical_method": "point estimates per grid cell",
+      "unique_insight": "how freshness limit and risk threshold trade security for availability",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\v2\\V02.png",
+        "results\\figures\\v2\\V02.pdf",
+        "results\\figures\\v2\\V02_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "V03",
+      "kind": "figure",
+      "research_question": "RQ1",
+      "independent_variables": "signed snapshot age (min)",
+      "dependent_variables": "revocation exposure (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "designed F04 factorial (executed)",
+      "source_files": {
+        "results\\processed\\v2\\f04_v2.csv": "8e330ab6bf8f8db1f4ffefcb0cb4d8d78c9471be48e7679d1d58cd720ca21993"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "stale-revocation exposure: v0.1 vs v0.2 vs baselines",
+      "overlap_with": "VT02 reports pooled REV-test exposure; V03 the designed staleness factorial",
+      "output_paths": [
+        "results\\figures\\v2\\V03.png",
+        "results\\figures\\v2\\V03.pdf",
+        "results\\figures\\v2\\V03_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "V04",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "P(second factor usable | key stolen)",
+      "dependent_variables": "UAR under key compromise (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "designed CORR set (executed)",
+      "source_files": {
+        "results\\processed\\v2\\corr_v2.csv": "dd05a1fabbc01567e136882e3ff0bfce3e532f7224caeb2c1db8b123c542a0d9"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "correlated key + second-factor compromise",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\v2\\V04.png",
+        "results\\figures\\v2\\V04.pdf",
+        "results\\figures\\v2\\V04_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "V05",
+      "kind": "figure",
+      "research_question": "RQ2",
+      "independent_variables": "threat-model condition",
+      "dependent_variables": "LDSR and UAR difference PROPOSED - B3F (pp)",
+      "aggregation": "paired bootstrap 95% CI",
+      "source_description": "sensitivity sets (executed, frozen policies)",
+      "source_files": {
+        "results\\processed\\v2\\sensitivity_diff_v2.csv": "cdca60193c90c033ce886c63d932ee4339e1cc80b5ef71245d806e95e54554c2"
+      },
+      "statistical_method": "paired bootstrap 95% CI",
+      "unique_insight": "robustness of FARE's contribution to assumptions",
+      "overlap_with": "VT05 reports absolute rates per system; V05 paired differences with CIs",
+      "output_paths": [
+        "results\\figures\\v2\\V05.png",
+        "results\\figures\\v2\\V05.pdf",
+        "results\\figures\\v2\\V05_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "V06",
+      "kind": "figure",
+      "research_question": "RQ1/RQ2",
+      "independent_variables": "outage duration (h)",
+      "dependent_variables": "UAR and LDSR (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "confirmatory test execution",
+      "source_files": {
+        "results\\processed\\v2\\outage_v2.csv": "59b597993aaa0a77e3f6761b70d09685705b0573cd91f9d2819afced4bc9b728"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "security and availability vs outage length",
+      "overlap_with": "VT02 pools outage levels; V06 resolves them",
+      "output_paths": [
+        "results\\figures\\v2\\V06.png",
+        "results\\figures\\v2\\V06.pdf",
+        "results\\figures\\v2\\V06_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "V07",
+      "kind": "figure",
+      "research_question": "RQ5",
+      "independent_variables": "queued events",
+      "dependent_variables": "SAR events/s",
+      "aggregation": "single run per size and mode",
+      "source_description": "SAR throughput benchmark (v0.2) + v0.1 measurements",
+      "source_files": {
+        "results\\raw\\v2\\bench_f12_sar_throughput.csv": "a4d4aa310f2844bdaff309daef6e0e932d2f450aea28df2679911f1fce6b9f5a",
+        "results\\raw\\main\\bench_f12_sar_throughput.csv": "6249994e8c48883b22bca9a1eae52d89e4ea96366cab0248ab9940033dae4308"
+      },
+      "statistical_method": "single run per size and mode",
+      "unique_insight": "SAR scalability after indexing and group commit",
+      "overlap_with": "VT06 reports correctness; V07 throughput",
+      "output_paths": [
+        "results\\figures\\v2\\V07.png",
+        "results\\figures\\v2\\V07.pdf",
+        "results\\figures\\v2\\V07_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "V08",
+      "kind": "figure",
+      "research_question": "RQ5",
+      "independent_variables": "group-commit batch size",
+      "dependent_variables": "SAR events/s",
+      "aggregation": "single run per batch size",
+      "source_description": "SAR batch sweep",
+      "source_files": {
+        "results\\raw\\v2\\bench_f12b_sar_batch_sweep.csv": "72f86882369dfda00428bfc06e84558186c5362403de3d16844919427663485d"
+      },
+      "statistical_method": "single run per batch size",
+      "unique_insight": "cost of per-event durability",
+      "overlap_with": "VT06 reports correctness; V08 batch-size throughput",
+      "output_paths": [
+        "results\\figures\\v2\\V08.png",
+        "results\\figures\\v2\\V08.pdf",
+        "results\\figures\\v2\\V08_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "VT01",
+      "kind": "table",
+      "research_question": "RQ3",
+      "independent_variables": "calibrated operating points",
+      "dependent_variables": [
+        "system",
+        "weights (f, v, d, c, f*v)",
+        "status-age limit (min)",
+        "step-up / defer",
+        "fixed step-up rule",
+        "val UAR (bound)",
+        "val exposure (bound)",
+        "val LDSR"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v2\\calibration.json": "d33818e1d79ea2277a6738f126ed5b3681df99e45123c585a4f0595e328d828d"
+      },
+      "statistical_method": "validation selection",
+      "unique_insight": "policy specification incl. validation bounds",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v2\\VT01.csv",
+        "results\\tables\\v2\\VT01.md",
+        "results\\tables\\v2\\VT01.tex"
+      ]
+    },
+    {
+      "artifact_id": "VT02",
+      "kind": "table",
+      "research_question": "RQ1/RQ2",
+      "independent_variables": "systems incl. v0.1 point",
+      "dependent_variables": [
+        "system",
+        "UAR",
+        "LDSR",
+        "LDSR after SAR",
+        "legit deferral",
+        "revocation exposure (REV)",
+        "value-weighted exposure (REV)",
+        "revocation exposure (MIX, k/n)"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v2\\metrics_v2.csv": "462eb4e98b18f27d0b2414e146f211d27c2262ce030ef1c9cd2d4bedd49d7d78"
+      },
+      "statistical_method": "Wilson 95 % CI",
+      "unique_insight": "original vs improved security and availability (executed)",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v2\\VT02.csv",
+        "results\\tables\\v2\\VT02.md",
+        "results\\tables\\v2\\VT02.tex"
+      ]
+    },
+    {
+      "artifact_id": "VT03",
+      "kind": "table",
+      "research_question": "RQ2",
+      "independent_variables": "hypothesis tests",
+      "dependent_variables": [
+        "hypothesis",
+        "family",
+        "comparison",
+        "cell",
+        "PROPOSED_rate",
+        "comparator_rate",
+        "effect_pp",
+        "ci95_low_pp",
+        "ci95_high_pp",
+        "p_value",
+        "p_holm",
+        "discordant_first_only",
+        "discordant_second_only",
+        "n"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v2\\hypothesis_tests_v2.csv": "7fe9efeac2753e932c220fc1d5462ba745204638f5207584489dac5bc111e0d3"
+      },
+      "statistical_method": "paired bootstrap + McNemar + Holm",
+      "unique_insight": "inference with Holm correction",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v2\\VT03.csv",
+        "results\\tables\\v2\\VT03.md",
+        "results\\tables\\v2\\VT03.tex"
+      ]
+    },
+    {
+      "artifact_id": "VT04",
+      "kind": "table",
+      "research_question": "RQ3",
+      "independent_variables": "FARE v0.2 ablation",
+      "dependent_variables": [
+        "variant",
+        "feasible",
+        "weights",
+        "max_age_s",
+        "step_up",
+        "defer",
+        "test_UAR",
+        "test_LDSR",
+        "test_exposure",
+        "test_value_weighted_exposure",
+        "LDSR_diff_vs_full_pp",
+        "LDSR_ci_low_pp",
+        "LDSR_ci_high_pp",
+        "EXP_diff_vs_full_pp",
+        "EXP_ci_low_pp",
+        "EXP_ci_high_pp"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v2\\ablation_v2.csv": "f0eef73c690bbde7a310c1e22081347596b1d5c8ddae85045814467e8f33bdfb"
+      },
+      "statistical_method": "paired bootstrap vs full",
+      "unique_insight": "contribution of each change",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v2\\VT04.csv",
+        "results\\tables\\v2\\VT04.md",
+        "results\\tables\\v2\\VT04.tex"
+      ]
+    },
+    {
+      "artifact_id": "VT05",
+      "kind": "table",
+      "research_question": "RQ2",
+      "independent_variables": "sensitivity conditions x systems",
+      "dependent_variables": [
+        "condition",
+        "B1",
+        "B2",
+        "B3",
+        "B3F",
+        "PROPOSED",
+        "PROPOSED_v01"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v2\\sensitivity_v2.csv": "8461a6782a02406c858b4a66ba4cd11913cbae7398a4e3a68b4bd74d1a12809b"
+      },
+      "statistical_method": "rates; CIs in sensitivity_v2.csv",
+      "unique_insight": "absolute rates (complements V05 differences)",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v2\\VT05.csv",
+        "results\\tables\\v2\\VT05.md",
+        "results\\tables\\v2\\VT05.tex"
+      ]
+    },
+    {
+      "artifact_id": "VT06",
+      "kind": "table",
+      "research_question": "RQ5",
+      "independent_variables": "SAR correctness checks at scale",
+      "dependent_variables": [
+        "check",
+        "expected",
+        "observed",
+        "double fulfillments",
+        "pass",
+        "throughput"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\raw\\v2\\bench_f12_sar_throughput.csv": "a4d4aa310f2844bdaff309daef6e0e932d2f450aea28df2679911f1fce6b9f5a",
+        "results\\raw\\v2\\bench_sar_race_crash.json": "acdc75edb1fb3320f60781076d176fd273cd90622815586cf2cbc3b5f6be755e"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "state correctness, not throughput curves",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v2\\VT06.csv",
+        "results\\tables\\v2\\VT06.md",
+        "results\\tables\\v2\\VT06.tex"
+      ]
+    },
+    {
+      "artifact_id": "VT07",
+      "kind": "table",
+      "research_question": "RQ1",
+      "independent_variables": "scenario families x systems",
+      "dependent_variables": [
+        "family",
+        "B1",
+        "B2",
+        "B3",
+        "B3F",
+        "PROPOSED"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v2\\scenario_matrix_long.csv": "46bc13c618d5cb6d577de0c23dfd67667536bcd0a96733252462495517ae92ca"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "real-QR property verdicts",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v2\\VT07.csv",
+        "results\\tables\\v2\\VT07.md",
+        "results\\tables\\v2\\VT07.tex"
+      ]
+    },
+    {
+      "artifact_id": "VT08",
+      "kind": "table",
+      "research_question": "General",
+      "independent_variables": "assumptions register",
+      "dependent_variables": [
+        "parameter",
+        "value",
+        "kind",
+        "varied in"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "config\\scenarios.yaml": "e1a81caede144d47235bfe20c1a02fedf081a6965549bf02b2106a6dd88c14dc",
+        "config\\workload.yaml": "75d6a02b5a640f14caa78d3a068cd61144394b91002d715fb5cbf0b205765184"
+      },
+      "statistical_method": "configuration",
+      "unique_insight": "synthetic inputs vs measured outputs",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v2\\VT08.csv",
+        "results\\tables\\v2\\VT08.md",
+        "results\\tables\\v2\\VT08.tex"
+      ]
+    }
+  ]
+}

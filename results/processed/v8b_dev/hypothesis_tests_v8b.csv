@@ -1,0 +1,7 @@
+hypothesis,metric,comparison,rate_first,rate_second,effect_pp,ci95_low_pp,ci95_high_pp,p_value,discordant_first_only,discordant_second_only,n,test,family,p_holm,reject,ni_margin_pp
+R1 availability,LDSR,PROPOSED_v04 - B3F_cal,0.3255269320843091,0.3044496487119438,2.107728337236534,0.0,4.215456674473068,0.0783538818359375,15,6,427,"exact McNemar, two-sided",confirmatory,0.156707763671875,False,
+R2 KC non-inferiority,KC,PROPOSED_v04 - B3F_cal,0.024742268041237112,0.024742268041237112,0.0,0.0,0.0,0.0004997501249375312,0,0,485,one-sided bootstrap non-inferiority,confirmatory,0.0014992503748125937,True,1.0
+R3 UAR non-inferiority,UAR,PROPOSED_v04 - B3F_cal,0.02631578947368421,0.017543859649122806,0.8771929824561403,0.0,2.631578947368421,0.25787106446776614,1,0,114,one-sided bootstrap non-inferiority,confirmatory,0.25787106446776614,False,1.0
+calibration check,exposure,PROPOSED_v04 - B3F_cal,0.08333333333333333,0.0625,2.083333333333333,0.0,6.25,1.0,1,0,48,"exact McNemar, two-sided",descriptive,,,
+reference,LDSR,B3F_cal - B3F,0.3044496487119438,0.30210772833723654,0.234192037470726,0.0,0.702576112412178,1.0,1,0,427,"exact McNemar, two-sided",descriptive,,,
+reference,exposure,B3F_cal - B3F,0.0625,0.0625,0.0,0.0,0.0,1.0,0,0,48,"exact McNemar, two-sided",descriptive,,,

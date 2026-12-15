@@ -1,0 +1,903 @@
+Process 0 (that is, the initial process):
+{1}new skS: skey;
+{2}let pkS: pkey = pk(skS) in
+{3}out(net, pkS);
+(
+    {4}!
+    {5}new skA: skey;
+    {6}let pkA: pkey = pk(skA) in
+    {7}insert recipients(pkA);
+    {8}out(net, pkA);
+    (
+        {9}!
+        {11}get recipientOAC(=pkA,o: bitstring,p: bitstring,pkB: pkey,oacb: bitstring,soac: bitstring) in
+        {10}out(qr, (oacb,soac))
+    ) | (
+        {12}!
+        {13}let skA_1: skey = skA in
+        {14}let pkA_1: pkey = pk(skA_1) in
+        {15}in(qr, ch: bitstring);
+        {16}let (rB: bitstring,ssid: bitstring,o_1: bitstring,p_1: bitstring,pkB_1: pkey) = ch in
+        {27}get recipientOAC(=pkA_1,=o_1,=p_1,=pkB_1,oacb_1: bitstring,soac_1: bitstring) in
+        {17}let sigA: bitstring = sign((TAG_AUTH,H((LBL_AUTH,rB,ssid,o_1,p_1,pkB_1))),skA_1) in
+        {18}event RecipientSigned(pkA_1,pkB_1,o_1,p_1,ssid,rB);
+        {19}out(qr, (ssid,sigA));
+        {20}in(qr, (=ssid,=AUTHORIZED,lvl: bitstring,ti: bitstring));
+        {21}let uv: bitstring = NOUV in
+        {22}let ha: bitstring = H((LBL_TRANSCRIPT,H(oacb_1),ch,sigA,uv,lvl)) in
+        {23}let st: bitstring = (o_1,p_1,ssid,ha,ti,pkA_1,pkB_1,MEANING) in
+        {24}let D: bitstring = H((LBL_HANDOVER,st)) in
+        {25}event RecipientSignedStmt(pkA_1,pkB_1,o_1,p_1,ssid,rB,ha,ti);
+        {26}out(qr, (ssid,D,sign((TAG_DSHR,D),skA_1)))
+    ) | (
+        {28}event LeakA(pkA);
+        {29}out(net, skA)
+    )
+) | (
+    {30}!
+    {31}new skB: skey;
+    {32}let pkB_2: pkey = pk(skB) in
+    {33}insert couriers(pkB_2);
+    {34}out(net, pkB_2);
+    {35}!
+    {36}let skB_1: skey = skB in
+    {37}let pkB_3: pkey = pk(skB_1) in
+    {38}in(net, (asgb: bitstring,sasg: bitstring));
+    {39}if (checksign(sasg,pkS) = (TAG_ASSIGN,asgb)) then
+    {40}let (ao: bitstring,ap: bitstring,=pkB_3,apkA: pkey) = asgb in
+    {41}in(qr, (oacb_2: bitstring,soac_2: bitstring));
+    {42}if (checksign(soac_2,pkS) = (TAG_OAC,oacb_2)) then
+    {43}let (oacid: bitstring,o_2: bitstring,p_2: bitstring,pkA_2: pkey,=pkB_3,perm: bitstring) = oacb_2 in
+    {44}if (p_2 = ap) then
+    {45}if (o_2 = ao) then
+    {46}if (pkA_2 = apkA) then
+    {47}if (perm = PERM_RECEIVE) then
+    {48}new rB_1: bitstring;
+    {49}new ssid_1: bitstring;
+    {50}let ch_1: bitstring = (rB_1,ssid_1,o_2,p_2,pkB_3) in
+    {51}out(qr, ch_1);
+    {52}in(qr, (=ssid_1,sigA_1: bitstring));
+    {53}let rB_2: bitstring = rB_1 in
+    {54}let s0: bitstring = ssid_1 in
+    {55}if (checksign(sigA_1,pkA_2) = (TAG_AUTH,H((LBL_AUTH,rB_2,s0,o_2,p_2,pkB_3)))) then
+    {56}event CourierAccept(pkA_2,pkB_3,o_2,p_2,ssid_1,rB_1);
+    {57}new ti_1: bitstring;
+    {58}out(qr, (ssid_1,AUTHORIZED,LVL_STD,ti_1));
+    {59}in(qr, (=ssid_1,d: bitstring,sigDA: bitstring));
+    {60}let uv_1: bitstring = NOUV in
+    {61}let lvl_1: bitstring = LVL_STD in
+    {62}let ha_1: bitstring = H((LBL_TRANSCRIPT,H(oacb_2),ch_1,sigA_1,uv_1,lvl_1)) in
+    {63}let s0_1: bitstring = ssid_1 in
+    {64}let ti_2: bitstring = ti_1 in
+    {65}let st_1: bitstring = (o_2,p_2,s0_1,ha_1,ti_2,pkA_2,pkB_3,MEANING) in
+    {66}let D_1: bitstring = H((LBL_HANDOVER,st_1)) in
+    {67}if (d = D_1) then
+    {68}if (checksign(sigDA,pkA_2) = (TAG_DSHR,D_1)) then
+    {69}let sigDB: bitstring = sign((TAG_DSHR,D_1),skB_1) in
+    {70}event CourierSealed(pkA_2,pkB_3,o_2,p_2,ssid_1,rB_1,ha_1,ti_1);
+    {71}let bundle: bitstring = (pkB_3,(oacb_2,soac_2),ch_1,sigA_1,NOUV,LVL_STD,(ti_1,st_1,sigDA,sigDB)) in
+    {72}out(net, (bundle,sign((TAG_UPLOAD,bundle),skB_1)))
+) | (
+    {73}!
+    {74}new skM: skey;
+    {75}event CorruptA(pk(skM));
+    {76}insert recipients(pk(skM));
+    {77}out(net, skM)
+) | (
+    {78}!
+    {79}new skE: skey;
+    {80}event CorruptB(pk(skE));
+    {81}insert couriers(pk(skE));
+    {82}out(net, skE)
+) | (
+    {83}!
+    {84}let skS_1: skey = skS in
+    {99}get recipients(pkA_3: pkey) in
+    {98}get couriers(pkB_4: pkey) in
+    {85}new o_3: bitstring;
+    {86}new p_3: bitstring;
+    {87}new oacid_1: bitstring;
+    {88}let oacb_3: bitstring = (oacid_1,o_3,p_3,pkA_3,pkB_4,PERM_RECEIVE) in
+    {89}let soac_3: bitstring = sign((TAG_OAC,oacb_3),skS_1) in
+    {90}let asgb_1: bitstring = (o_3,p_3,pkB_4,pkA_3) in
+    {91}let sasg_1: bitstring = sign((TAG_ASSIGN,asgb_1),skS_1) in
+    {92}event Issued(o_3,p_3,pkA_3,pkB_4);
+    {93}insert issuedOAC(oacb_3);
+    {94}insert assignedTo(p_3,pkB_4);
+    {95}insert recipientOAC(pkA_3,o_3,p_3,pkB_4,oacb_3,soac_3);
+    {96}out(net, (oacb_3,soac_3));
+    {97}out(net, (asgb_1,sasg_1))
+) | (
+    {100}!
+    {101}let skS_2: skey = skS in
+    {102}let pkS_1: pkey = pk(skS_2) in
+    {103}in(net, (bundle_1: bitstring,sup: bitstring));
+    {104}let (pkB_5: pkey,(oacb_4: bitstring,soac_4: bitstring),ch_2: bitstring,sigA_2: bitstring,uv_2: bitstring,lvl_2: bitstring,(ti_3: bitstring,st_2: bitstring,sigDA_1: bitstring,sigDB_1: bitstring)) = bundle_1 in
+    {120}get couriers(=pkB_5) in
+    {105}if (checksign(sup,pkB_5) = (TAG_UPLOAD,bundle_1)) then
+    {106}if (checksign(soac_4,pkS_1) = (TAG_OAC,oacb_4)) then
+    {119}get issuedOAC(=oacb_4) in
+    {107}let (oacid_2: bitstring,o_4: bitstring,p_4: bitstring,pkA_4: pkey,=pkB_5,perm_1: bitstring) = oacb_4 in
+    {118}get assignedTo(=p_4,=pkB_5) in
+    {108}let (rB_3: bitstring,ssid_2: bitstring,=o_4,=p_4,=pkB_5) = ch_2 in
+    {109}if (checksign(sigA_2,pkA_4) = (TAG_AUTH,H((LBL_AUTH,rB_3,ssid_2,o_4,p_4,pkB_5)))) then
+    {110}let ha_2: bitstring = H((LBL_TRANSCRIPT,H(oacb_4),ch_2,sigA_2,uv_2,lvl_2)) in
+    {111}let (=o_4,=p_4,=ssid_2,=ha_2,sti: bitstring,=pkA_4,=pkB_5,=MEANING) = st_2 in
+    {112}if (sti = ti_3) then
+    {113}let D_2: bitstring = H((LBL_HANDOVER,st_2)) in
+    {114}if (checksign(sigDA_1,pkA_4) = (TAG_DSHR,D_2)) then
+    {115}if (checksign(sigDB_1,pkB_5) = (TAG_DSHR,D_2)) then
+    {116}let eid: bitstring = H((LBL_EVENT,o_4,p_4,ssid_2,pkB_5)) in
+    {117}event ServerAccept(pkA_4,pkB_5,o_4,p_4,ssid_2,rB_3,ha_2,ti_3)
+)
+
+--  Process 1 (that is, process 0, with let moved downwards):
+{1}new skS: skey;
+{2}let pkS: pkey = pk(skS) in
+{3}out(net, pkS);
+(
+    {4}!
+    {5}new skA: skey;
+    {6}let pkA: pkey = pk(skA) in
+    {7}insert recipients(pkA);
+    {8}out(net, pkA);
+    (
+        {9}!
+        {11}get recipientOAC(=pkA,o: bitstring,p: bitstring,pkB: pkey,oacb: bitstring,soac: bitstring) in
+        {10}out(qr, (oacb,soac))
+    ) | (
+        {12}!
+        {15}in(qr, ch: bitstring);
+        {16}let (rB: bitstring,ssid: bitstring,o_1: bitstring,p_1: bitstring,pkB_1: pkey) = ch in
+        {13}let skA_1: skey = skA in
+        {14}let pkA_1: pkey = pk(skA_1) in
+        {27}get recipientOAC(=pkA_1,=o_1,=p_1,=pkB_1,oacb_1: bitstring,soac_1: bitstring) in
+        {18}event RecipientSigned(pkA_1,pkB_1,o_1,p_1,ssid,rB);
+        {17}let sigA: bitstring = sign((TAG_AUTH,H((LBL_AUTH,rB,ssid,o_1,p_1,pkB_1))),skA_1) in
+        {19}out(qr, (ssid,sigA));
+        {20}in(qr, (=ssid,=AUTHORIZED,lvl: bitstring,ti: bitstring));
+        {21}let uv: bitstring = NOUV in
+        {22}let ha: bitstring = H((LBL_TRANSCRIPT,H(oacb_1),ch,sigA,uv,lvl)) in
+        {25}event RecipientSignedStmt(pkA_1,pkB_1,o_1,p_1,ssid,rB,ha,ti);
+        {23}let st: bitstring = (o_1,p_1,ssid,ha,ti,pkA_1,pkB_1,MEANING) in
+        {24}let D: bitstring = H((LBL_HANDOVER,st)) in
+        {26}out(qr, (ssid,D,sign((TAG_DSHR,D),skA_1)))
+    ) | (
+        {28}event LeakA(pkA);
+        {29}out(net, skA)
+    )
+) | (
+    {30}!
+    {31}new skB: skey;
+    {32}let pkB_2: pkey = pk(skB) in
+    {33}insert couriers(pkB_2);
+    {34}out(net, pkB_2);
+    {35}!
+    {38}in(net, (asgb: bitstring,sasg: bitstring));
+    {39}if (checksign(sasg,pkS) = (TAG_ASSIGN,asgb)) then
+    {36}let skB_1: skey = skB in
+    {37}let pkB_3: pkey = pk(skB_1) in
+    {40}let (ao: bitstring,ap: bitstring,=pkB_3,apkA: pkey) = asgb in
+    {41}in(qr, (oacb_2: bitstring,soac_2: bitstring));
+    {42}if (checksign(soac_2,pkS) = (TAG_OAC,oacb_2)) then
+    {43}let (oacid: bitstring,o_2: bitstring,p_2: bitstring,pkA_2: pkey,=pkB_3,perm: bitstring) = oacb_2 in
+    {44}if (p_2 = ap) then
+    {45}if (o_2 = ao) then
+    {46}if (pkA_2 = apkA) then
+    {47}if (perm = PERM_RECEIVE) then
+    {48}new rB_1: bitstring;
+    {49}new ssid_1: bitstring;
+    {50}let ch_1: bitstring = (rB_1,ssid_1,o_2,p_2,pkB_3) in
+    {51}out(qr, ch_1);
+    {52}in(qr, (=ssid_1,sigA_1: bitstring));
+    {54}let s0: bitstring = ssid_1 in
+    {53}let rB_2: bitstring = rB_1 in
+    {55}if (checksign(sigA_1,pkA_2) = (TAG_AUTH,H((LBL_AUTH,rB_2,s0,o_2,p_2,pkB_3)))) then
+    {56}event CourierAccept(pkA_2,pkB_3,o_2,p_2,ssid_1,rB_1);
+    {57}new ti_1: bitstring;
+    {58}out(qr, (ssid_1,AUTHORIZED,LVL_STD,ti_1));
+    {59}in(qr, (=ssid_1,d: bitstring,sigDA: bitstring));
+    {64}let ti_2: bitstring = ti_1 in
+    {63}let s0_1: bitstring = ssid_1 in
+    {61}let lvl_1: bitstring = LVL_STD in
+    {60}let uv_1: bitstring = NOUV in
+    {62}let ha_1: bitstring = H((LBL_TRANSCRIPT,H(oacb_2),ch_1,sigA_1,uv_1,lvl_1)) in
+    {65}let st_1: bitstring = (o_2,p_2,s0_1,ha_1,ti_2,pkA_2,pkB_3,MEANING) in
+    {66}let D_1: bitstring = H((LBL_HANDOVER,st_1)) in
+    {67}if (d = D_1) then
+    {68}if (checksign(sigDA,pkA_2) = (TAG_DSHR,D_1)) then
+    {70}event CourierSealed(pkA_2,pkB_3,o_2,p_2,ssid_1,rB_1,ha_1,ti_1);
+    {69}let sigDB: bitstring = sign((TAG_DSHR,D_1),skB_1) in
+    {71}let bundle: bitstring = (pkB_3,(oacb_2,soac_2),ch_1,sigA_1,NOUV,LVL_STD,(ti_1,st_1,sigDA,sigDB)) in
+    {72}out(net, (bundle,sign((TAG_UPLOAD,bundle),skB_1)))
+) | (
+    {73}!
+    {74}new skM: skey;
+    {75}event CorruptA(pk(skM));
+    {76}insert recipients(pk(skM));
+    {77}out(net, skM)
+) | (
+    {78}!
+    {79}new skE: skey;
+    {80}event CorruptB(pk(skE));
+    {81}insert couriers(pk(skE));
+    {82}out(net, skE)
+) | (
+    {83}!
+    {99}get recipients(pkA_3: pkey) in
+    {98}get couriers(pkB_4: pkey) in
+    {85}new o_3: bitstring;
+    {86}new p_3: bitstring;
+    {87}new oacid_1: bitstring;
+    {92}event Issued(o_3,p_3,pkA_3,pkB_4);
+    {88}let oacb_3: bitstring = (oacid_1,o_3,p_3,pkA_3,pkB_4,PERM_RECEIVE) in
+    {93}insert issuedOAC(oacb_3);
+    {94}insert assignedTo(p_3,pkB_4);
+    {84}let skS_1: skey = skS in
+    {89}let soac_3: bitstring = sign((TAG_OAC,oacb_3),skS_1) in
+    {95}insert recipientOAC(pkA_3,o_3,p_3,pkB_4,oacb_3,soac_3);
+    {96}out(net, (oacb_3,soac_3));
+    {90}let asgb_1: bitstring = (o_3,p_3,pkB_4,pkA_3) in
+    {91}let sasg_1: bitstring = sign((TAG_ASSIGN,asgb_1),skS_1) in
+    {97}out(net, (asgb_1,sasg_1))
+) | (
+    {100}!
+    {103}in(net, (bundle_1: bitstring,sup: bitstring));
+    {104}let (pkB_5: pkey,(oacb_4: bitstring,soac_4: bitstring),ch_2: bitstring,sigA_2: bitstring,uv_2: bitstring,lvl_2: bitstring,(ti_3: bitstring,st_2: bitstring,sigDA_1: bitstring,sigDB_1: bitstring)) = bundle_1 in
+    {120}get couriers(=pkB_5) in
+    {105}if (checksign(sup,pkB_5) = (TAG_UPLOAD,bundle_1)) then
+    {101}let skS_2: skey = skS in
+    {102}let pkS_1: pkey = pk(skS_2) in
+    {106}if (checksign(soac_4,pkS_1) = (TAG_OAC,oacb_4)) then
+    {119}get issuedOAC(=oacb_4) in
+    {107}let (oacid_2: bitstring,o_4: bitstring,p_4: bitstring,pkA_4: pkey,=pkB_5,perm_1: bitstring) = oacb_4 in
+    {118}get assignedTo(=p_4,=pkB_5) in
+    {108}let (rB_3: bitstring,ssid_2: bitstring,=o_4,=p_4,=pkB_5) = ch_2 in
+    {109}if (checksign(sigA_2,pkA_4) = (TAG_AUTH,H((LBL_AUTH,rB_3,ssid_2,o_4,p_4,pkB_5)))) then
+    {110}let ha_2: bitstring = H((LBL_TRANSCRIPT,H(oacb_4),ch_2,sigA_2,uv_2,lvl_2)) in
+    {111}let (=o_4,=p_4,=ssid_2,=ha_2,sti: bitstring,=pkA_4,=pkB_5,=MEANING) = st_2 in
+    {112}if (sti = ti_3) then
+    {113}let D_2: bitstring = H((LBL_HANDOVER,st_2)) in
+    {114}if (checksign(sigDA_1,pkA_4) = (TAG_DSHR,D_2)) then
+    {115}if (checksign(sigDB_1,pkB_5) = (TAG_DSHR,D_2)) then
+    {117}event ServerAccept(pkA_4,pkB_5,o_4,p_4,ssid_2,rB_3,ha_2,ti_3)
+)
+
+-- Query event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 168 rules (76 with conclusion selected). Queue: 10 rules.
+Starting query event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5))
+goal reachable: event(CourierAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+
+Derivation:
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+
+1. The entry recipients(pk(skA_2)) may be inserted in a table at insert {7}.
+table(recipients(pk(skA_2))).
+
+2. The entry couriers(pk(skB_2)) may be inserted in a table at insert {33}.
+table(couriers(pk(skB_2))).
+
+3. The entry recipients(pk(skA_2)) that may be in a table by 1 may be read at get {99}.
+The entry couriers(pk(skB_2)) that may be in a table by 2 may be read at get {98}.
+So the message ((o_5,p_5,pk(skB_2),pk(skA_2)),sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[])) may be sent to the attacker at output {97}.
+attacker(((o_5,p_5,pk(skB_2),pk(skA_2)),sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]))).
+
+4. By 3, the attacker may know ((o_5,p_5,pk(skB_2),pk(skA_2)),sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[])).
+Using the function 2-proj-2-tuple the attacker may obtain sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]).
+attacker(sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[])).
+
+5. The message pk(skA_2) may be sent to the attacker at output {8}.
+attacker(pk(skA_2)).
+
+6. The message pk(skB_2) may be sent to the attacker at output {34}.
+attacker(pk(skB_2)).
+
+7. The entry recipients(pk(skA_2)) that may be in a table by 1 may be read at get {99}.
+The entry couriers(pk(skB_2)) that may be in a table by 2 may be read at get {98}.
+So the message ((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[])) may be sent to the attacker at output {96}.
+attacker(((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]))).
+
+8. By 7, the attacker may know ((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[])).
+Using the function 1-proj-2-tuple the attacker may obtain (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE).
+attacker((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)).
+
+9. By 8, the attacker may know (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE).
+Using the function 3-proj-6-tuple the attacker may obtain p_5.
+attacker(p_5).
+
+10. By 8, the attacker may know (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE).
+Using the function 2-proj-6-tuple the attacker may obtain o_5.
+attacker(o_5).
+
+11. By 10, the attacker may know o_5.
+By 9, the attacker may know p_5.
+By 6, the attacker may know pk(skB_2).
+By 5, the attacker may know pk(skA_2).
+Using the function 4-tuple the attacker may obtain (o_5,p_5,pk(skB_2),pk(skA_2)).
+attacker((o_5,p_5,pk(skB_2),pk(skA_2))).
+
+12. By 11, the attacker may know (o_5,p_5,pk(skB_2),pk(skA_2)).
+By 4, the attacker may know sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]).
+Using the function 2-tuple the attacker may obtain ((o_5,p_5,pk(skB_2),pk(skA_2)),sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[])).
+attacker(((o_5,p_5,pk(skB_2),pk(skA_2)),sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]))).
+
+13. The message skA_2 may be sent to the attacker at output {29}.
+attacker(skA_2).
+
+14. The message ((o_5,p_5,pk(skB_2),pk(skA_2)),sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[])) that the attacker may have by 12 may be received at input {38}.
+The message ((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[])) that the attacker may have by 7 may be received at input {41}.
+So the message (rB_4,ssid_3,o_5,p_5,pk(skB_2)) may be sent to the attacker at output {51}.
+attacker((rB_4,ssid_3,o_5,p_5,pk(skB_2))).
+
+15. By 14, the attacker may know (rB_4,ssid_3,o_5,p_5,pk(skB_2)).
+Using the function 2-proj-5-tuple the attacker may obtain ssid_3.
+attacker(ssid_3).
+
+16. By 14, the attacker may know (rB_4,ssid_3,o_5,p_5,pk(skB_2)).
+Using the function 1-proj-5-tuple the attacker may obtain rB_4.
+attacker(rB_4).
+
+17. Using the function LBL_AUTH the attacker may obtain LBL_AUTH.
+attacker(LBL_AUTH).
+
+18. By 17, the attacker may know LBL_AUTH.
+By 16, the attacker may know rB_4.
+By 15, the attacker may know ssid_3.
+By 10, the attacker may know o_5.
+By 9, the attacker may know p_5.
+By 6, the attacker may know pk(skB_2).
+Using the function 6-tuple the attacker may obtain (LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)).
+attacker((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2))).
+
+19. By 18, the attacker may know (LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)).
+Using the function H the attacker may obtain H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2))).
+attacker(H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))).
+
+20. Using the function TAG_AUTH the attacker may obtain TAG_AUTH.
+attacker(TAG_AUTH).
+
+21. By 20, the attacker may know TAG_AUTH.
+By 19, the attacker may know H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2))).
+Using the function 2-tuple the attacker may obtain (TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))).
+attacker((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2))))).
+
+22. By 21, the attacker may know (TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))).
+By 13, the attacker may know skA_2.
+Using the function sign the attacker may obtain sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2).
+attacker(sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2)).
+
+23. By 15, the attacker may know ssid_3.
+By 22, the attacker may know sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2).
+Using the function 2-tuple the attacker may obtain (ssid_3,sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2)).
+attacker((ssid_3,sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2))).
+
+24. The message ((o_5,p_5,pk(skB_2),pk(skA_2)),sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[])) that the attacker may have by 12 may be received at input {38}.
+The message ((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[])) that the attacker may have by 7 may be received at input {41}.
+The message (ssid_3,sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2)) that the attacker may have by 23 may be received at input {52}.
+So event CourierAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4) may be executed at {56}.
+event(CourierAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4)).
+
+25. By 24, event(CourierAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4)).
+The goal is reached, represented in the following fact:
+event(CourierAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4)).
+
+
+A more detailed output of the traces is available with
+  set traceDisplay = long.
+
+new skS: skey creating skS_3 at {1}
+
+out(net, ~M) with ~M = pk(skS_3) at {3}
+
+new skB: skey creating skB_3 at {31} in copy a
+
+insert couriers(pk(skB_3)) at {33} in copy a
+
+out(net, ~M_1) with ~M_1 = pk(skB_3) at {34} in copy a
+
+new skA: skey creating skA_3 at {5} in copy a_1
+
+insert recipients(pk(skA_3)) at {7} in copy a_1
+
+out(net, ~M_2) with ~M_2 = pk(skA_3) at {8} in copy a_1
+
+event LeakA(pk(skA_3)) at {28} in copy a_1
+
+out(net, ~M_3) with ~M_3 = skA_3 at {29} in copy a_1
+
+get recipients(pk(skA_3)) at {99} in copy a_2
+
+get couriers(pk(skB_3)) at {98} in copy a_2
+
+new o_3: bitstring creating o_6 at {85} in copy a_2
+
+new p_3: bitstring creating p_6 at {86} in copy a_2
+
+new oacid_1: bitstring creating oacid_4 at {87} in copy a_2
+
+event Issued(o_6,p_6,pk(skA_3),pk(skB_3)) at {92} in copy a_2
+
+insert issuedOAC((oacid_4,o_6,p_6,pk(skA_3),pk(skB_3),PERM_RECEIVE)) at {93} in copy a_2
+
+insert assignedTo(p_6,pk(skB_3)) at {94} in copy a_2
+
+insert recipientOAC(pk(skA_3),o_6,p_6,pk(skB_3),(oacid_4,o_6,p_6,pk(skA_3),pk(skB_3),PERM_RECEIVE),sign((TAG_OAC,(oacid_4,o_6,p_6,pk(skA_3),pk(skB_3),PERM_RECEIVE)),skS_3)) at {95} in copy a_2
+
+out(net, ((~M_4,~M_5,~M_6,~M_7,~M_8,~M_9),~M_10)) with ~M_4 = oacid_4, ~M_5 = o_6, ~M_6 = p_6, ~M_7 = pk(skA_3), ~M_8 = pk(skB_3), ~M_9 = PERM_RECEIVE, ~M_10 = sign((TAG_OAC,(oacid_4,o_6,p_6,pk(skA_3),pk(skB_3),PERM_RECEIVE)),skS_3) at {96} in copy a_2
+
+out(net, ((~M_11,~M_12,~M_13,~M_14),~M_15)) with ~M_11 = o_6, ~M_12 = p_6, ~M_13 = pk(skB_3), ~M_14 = pk(skA_3), ~M_15 = sign((TAG_ASSIGN,(o_6,p_6,pk(skB_3),pk(skA_3))),skS_3) at {97} in copy a_2
+
+in(net, ((~M_5,~M_6,~M_1,~M_2),~M_15)) with ~M_5 = o_6, ~M_6 = p_6, ~M_1 = pk(skB_3), ~M_2 = pk(skA_3), ~M_15 = sign((TAG_ASSIGN,(o_6,p_6,pk(skB_3),pk(skA_3))),skS_3) at {38} in copy a, a_3
+
+in(qr, ((~M_4,~M_5,~M_6,~M_2,~M_1,PERM_RECEIVE),~M_10)) with ~M_4 = oacid_4, ~M_5 = o_6, ~M_6 = p_6, ~M_2 = pk(skA_3), ~M_1 = pk(skB_3), ~M_10 = sign((TAG_OAC,(oacid_4,o_6,p_6,pk(skA_3),pk(skB_3),PERM_RECEIVE)),skS_3) at {41} in copy a, a_3
+
+new rB_1: bitstring creating rB_5 at {48} in copy a, a_3
+
+new ssid_1: bitstring creating ssid_4 at {49} in copy a, a_3
+
+out(qr, (~M_16,~M_17,~M_18,~M_19,~M_20)) with ~M_16 = rB_5, ~M_17 = ssid_4, ~M_18 = o_6, ~M_19 = p_6, ~M_20 = pk(skB_3) at {51} in copy a, a_3
+
+in(qr, (~M_17,sign((TAG_AUTH,H((LBL_AUTH,~M_16,~M_17,~M_5,~M_6,~M_1))),~M_3))) with ~M_17 = ssid_4, sign((TAG_AUTH,H((LBL_AUTH,~M_16,~M_17,~M_5,~M_6,~M_1))),~M_3) = sign((TAG_AUTH,H((LBL_AUTH,rB_5,ssid_4,o_6,p_6,pk(skB_3)))),skA_3) at {52} in copy a, a_3
+
+event CourierAccept(pk(skA_3),pk(skB_3),o_6,p_6,ssid_4,rB_5) at {56} in copy a, a_3 (goal)
+
+The event CourierAccept(pk(skA_3),pk(skB_3),o_6,p_6,ssid_4,rB_5) is executed at {56} in copy a, a_3.
+A trace has been found.
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) is false.
+-- Query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 166 rules (76 with conclusion selected). Queue: 11 rules.
+400 rules inserted. Base: 187 rules (88 with conclusion selected). Queue: 2 rules.
+Starting query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5))
+goal reachable: attacker(rB_4) && attacker(sess) && attacker(uv_3) && attacker(lvl_3) && attacker(ti_4) -> event(ServerAccept(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skE_1 = skE[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+
+Derivation:
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skE_1 = skE[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+
+1. The message skE_1 may be sent to the attacker at output {82}.
+attacker(skE_1).
+
+2. Using the function MEANING the attacker may obtain MEANING.
+attacker(MEANING).
+
+3. By 1, the attacker may know skE_1.
+Using the function pk the attacker may obtain pk(skE_1).
+attacker(pk(skE_1)).
+
+4. The message pk(skA_2) may be sent to the attacker at output {8}.
+attacker(pk(skA_2)).
+
+5. We assume as hypothesis that
+attacker(ti_4).
+
+6. We assume as hypothesis that
+attacker(lvl_3).
+
+7. We assume as hypothesis that
+attacker(uv_3).
+
+8. The message skA_2 may be sent to the attacker at output {29}.
+attacker(skA_2).
+
+9. The entry recipients(pk(skA_2)) may be inserted in a table at insert {7}.
+table(recipients(pk(skA_2))).
+
+10. The entry couriers(pk(skE_1)) may be inserted in a table at insert {81}.
+table(couriers(pk(skE_1))).
+
+11. The entry recipients(pk(skA_2)) that may be in a table by 9 may be read at get {99}.
+The entry couriers(pk(skE_1)) that may be in a table by 10 may be read at get {98}.
+So the message ((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])) may be sent to the attacker at output {96}.
+attacker(((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[]))).
+
+12. By 11, the attacker may know ((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])).
+Using the function 1-proj-2-tuple the attacker may obtain (oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE).
+attacker((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)).
+
+13. By 12, the attacker may know (oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE).
+Using the function 3-proj-6-tuple the attacker may obtain p_5.
+attacker(p_5).
+
+14. By 12, the attacker may know (oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE).
+Using the function 2-proj-6-tuple the attacker may obtain o_5.
+attacker(o_5).
+
+15. We assume as hypothesis that
+attacker(sess).
+
+16. We assume as hypothesis that
+attacker(rB_4).
+
+17. Using the function LBL_AUTH the attacker may obtain LBL_AUTH.
+attacker(LBL_AUTH).
+
+18. By 17, the attacker may know LBL_AUTH.
+By 16, the attacker may know rB_4.
+By 15, the attacker may know sess.
+By 14, the attacker may know o_5.
+By 13, the attacker may know p_5.
+By 3, the attacker may know pk(skE_1).
+Using the function 6-tuple the attacker may obtain (LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)).
+attacker((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1))).
+
+19. By 18, the attacker may know (LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)).
+Using the function H the attacker may obtain H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1))).
+attacker(H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))).
+
+20. Using the function TAG_AUTH the attacker may obtain TAG_AUTH.
+attacker(TAG_AUTH).
+
+21. By 20, the attacker may know TAG_AUTH.
+By 19, the attacker may know H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1))).
+Using the function 2-tuple the attacker may obtain (TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))).
+attacker((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1))))).
+
+22. By 21, the attacker may know (TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))).
+By 8, the attacker may know skA_2.
+Using the function sign the attacker may obtain sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2).
+attacker(sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2)).
+
+23. By 16, the attacker may know rB_4.
+By 15, the attacker may know sess.
+By 14, the attacker may know o_5.
+By 13, the attacker may know p_5.
+By 3, the attacker may know pk(skE_1).
+Using the function 5-tuple the attacker may obtain (rB_4,sess,o_5,p_5,pk(skE_1)).
+attacker((rB_4,sess,o_5,p_5,pk(skE_1))).
+
+24. By 12, the attacker may know (oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE).
+Using the function H the attacker may obtain H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)).
+attacker(H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE))).
+
+25. Using the function LBL_TRANSCRIPT the attacker may obtain LBL_TRANSCRIPT.
+attacker(LBL_TRANSCRIPT).
+
+26. By 25, the attacker may know LBL_TRANSCRIPT.
+By 24, the attacker may know H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)).
+By 23, the attacker may know (rB_4,sess,o_5,p_5,pk(skE_1)).
+By 22, the attacker may know sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2).
+By 7, the attacker may know uv_3.
+By 6, the attacker may know lvl_3.
+Using the function 6-tuple the attacker may obtain (LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3).
+attacker((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)).
+
+27. By 26, the attacker may know (LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3).
+Using the function H the attacker may obtain H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)).
+attacker(H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3))).
+
+28. By 14, the attacker may know o_5.
+By 13, the attacker may know p_5.
+By 15, the attacker may know sess.
+By 27, the attacker may know H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)).
+By 5, the attacker may know ti_4.
+By 4, the attacker may know pk(skA_2).
+By 3, the attacker may know pk(skE_1).
+By 2, the attacker may know MEANING.
+Using the function 8-tuple the attacker may obtain (o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING).
+attacker((o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)).
+
+29. Using the function LBL_HANDOVER the attacker may obtain LBL_HANDOVER.
+attacker(LBL_HANDOVER).
+
+30. By 29, the attacker may know LBL_HANDOVER.
+By 28, the attacker may know (o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING).
+Using the function 2-tuple the attacker may obtain (LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)).
+attacker((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING))).
+
+31. By 30, the attacker may know (LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)).
+Using the function H the attacker may obtain H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING))).
+attacker(H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))).
+
+32. Using the function TAG_DSHR the attacker may obtain TAG_DSHR.
+attacker(TAG_DSHR).
+
+33. By 32, the attacker may know TAG_DSHR.
+By 31, the attacker may know H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING))).
+Using the function 2-tuple the attacker may obtain (TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))).
+attacker((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING))))).
+
+34. By 33, the attacker may know (TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))).
+By 1, the attacker may know skE_1.
+Using the function sign the attacker may obtain sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1).
+attacker(sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)).
+
+35. By 33, the attacker may know (TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))).
+By 8, the attacker may know skA_2.
+Using the function sign the attacker may obtain sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2).
+attacker(sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2)).
+
+36. By 5, the attacker may know ti_4.
+By 28, the attacker may know (o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING).
+By 35, the attacker may know sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2).
+By 34, the attacker may know sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1).
+Using the function 4-tuple the attacker may obtain (ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)).
+attacker((ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1))).
+
+37. By 3, the attacker may know pk(skE_1).
+By 11, the attacker may know ((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])).
+By 23, the attacker may know (rB_4,sess,o_5,p_5,pk(skE_1)).
+By 22, the attacker may know sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2).
+By 7, the attacker may know uv_3.
+By 6, the attacker may know lvl_3.
+By 36, the attacker may know (ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)).
+Using the function 7-tuple the attacker may obtain (pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1))).
+attacker((pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))).
+
+38. Using the function TAG_UPLOAD the attacker may obtain TAG_UPLOAD.
+attacker(TAG_UPLOAD).
+
+39. By 38, the attacker may know TAG_UPLOAD.
+By 37, the attacker may know (pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1))).
+Using the function 2-tuple the attacker may obtain (TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))).
+attacker((TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1))))).
+
+40. By 39, the attacker may know (TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))).
+By 1, the attacker may know skE_1.
+Using the function sign the attacker may obtain sign((TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))),skE_1).
+attacker(sign((TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))),skE_1)).
+
+41. By 37, the attacker may know (pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1))).
+By 40, the attacker may know sign((TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))),skE_1).
+Using the function 2-tuple the attacker may obtain ((pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1))),sign((TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))),skE_1)).
+attacker(((pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1))),sign((TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))),skE_1))).
+
+42. The entry recipients(pk(skA_2)) that may be in a table by 9 may be read at get {99}.
+The entry couriers(pk(skE_1)) that may be in a table by 10 may be read at get {98}.
+So the entry issuedOAC((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)) may be inserted in a table at insert {93}.
+table(issuedOAC((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE))).
+
+43. The entry recipients(pk(skA_2)) that may be in a table by 9 may be read at get {99}.
+The entry couriers(pk(skE_1)) that may be in a table by 10 may be read at get {98}.
+So the entry assignedTo(p_5,pk(skE_1)) may be inserted in a table at insert {94}.
+table(assignedTo(p_5,pk(skE_1))).
+
+44. The message ((pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1))),sign((TAG_UPLOAD,(pk(skE_1),((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE),sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),skS[])),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3,(ti_4,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skA_2),sign((TAG_DSHR,H((LBL_HANDOVER,(o_5,p_5,sess,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4,pk(skA_2),pk(skE_1),MEANING)))),skE_1)))),skE_1)) that the attacker may have by 41 may be received at input {103}.
+The entry couriers(pk(skE_1)) that may be in a table by 10 may be read at get {120}.
+The entry issuedOAC((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)) that may be in a table by 42 may be read at get {119}.
+The entry assignedTo(p_5,pk(skE_1)) that may be in a table by 43 may be read at get {118}.
+So event ServerAccept(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4) may be executed at {117}.
+event(ServerAccept(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4)).
+
+45. By 44, event(ServerAccept(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4)).
+The goal is reached, represented in the following fact:
+event(ServerAccept(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4)).
+
+
+A more detailed output of the traces is available with
+  set traceDisplay = long.
+
+new skS: skey creating skS_3 at {1}
+
+out(net, ~M) with ~M = pk(skS_3) at {3}
+
+new skE: skey creating skE_2 at {79} in copy a
+
+event CorruptB(pk(skE_2)) at {80} in copy a
+
+insert couriers(pk(skE_2)) at {81} in copy a
+
+out(net, ~M_1) with ~M_1 = skE_2 at {82} in copy a
+
+new skA: skey creating skA_3 at {5} in copy a_1
+
+insert recipients(pk(skA_3)) at {7} in copy a_1
+
+out(net, ~M_2) with ~M_2 = pk(skA_3) at {8} in copy a_1
+
+event LeakA(pk(skA_3)) at {28} in copy a_1
+
+out(net, ~M_3) with ~M_3 = skA_3 at {29} in copy a_1
+
+get recipients(pk(skA_3)) at {99} in copy a_2
+
+get couriers(pk(skE_2)) at {98} in copy a_2
+
+new o_3: bitstring creating o_6 at {85} in copy a_2
+
+new p_3: bitstring creating p_6 at {86} in copy a_2
+
+new oacid_1: bitstring creating oacid_4 at {87} in copy a_2
+
+event Issued(o_6,p_6,pk(skA_3),pk(skE_2)) at {92} in copy a_2
+
+insert issuedOAC((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)) at {93} in copy a_2
+
+insert assignedTo(p_6,pk(skE_2)) at {94} in copy a_2
+
+insert recipientOAC(pk(skA_3),o_6,p_6,pk(skE_2),(oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE),sign((TAG_OAC,(oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),skS_3)) at {95} in copy a_2
+
+out(net, ((~M_4,~M_5,~M_6,~M_7,~M_8,~M_9),~M_10)) with ~M_4 = oacid_4, ~M_5 = o_6, ~M_6 = p_6, ~M_7 = pk(skA_3), ~M_8 = pk(skE_2), ~M_9 = PERM_RECEIVE, ~M_10 = sign((TAG_OAC,(oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),skS_3) at {96} in copy a_2
+
+out(net, ((~M_11,~M_12,~M_13,~M_14),~M_15)) with ~M_11 = o_6, ~M_12 = p_6, ~M_13 = pk(skE_2), ~M_14 = pk(skA_3), ~M_15 = sign((TAG_ASSIGN,(o_6,p_6,pk(skE_2),pk(skA_3))),skS_3) at {97} in copy a_2
+
+in(net, ((pk(~M_1),((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE),~M_10),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6,(a_7,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING)))),~M_3),sign((TAG_DSHR,H((LBL_HANDOVER,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING)))),~M_1))),sign((TAG_UPLOAD,(pk(~M_1),((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE),~M_10),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6,(a_7,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING)))),~M_3),sign((TAG_DSHR,H((LBL_HANDOVER,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING)))),~M_1)))),~M_1))) with pk(~M_1) = pk(skE_2), ~M_4 = oacid_4, ~M_5 = o_6, ~M_6 = p_6, ~M_2 = pk(skA_3), pk(~M_1) = pk(skE_2), ~M_10 = sign((TAG_OAC,(oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),skS_3), ~M_5 = o_6, ~M_6 = p_6, pk(~M_1) = pk(skE_2), sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3) = sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3), ~M_5 = o_6, ~M_6 = p_6, H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)) = H((LBL_TRANSCRIPT,H((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6)), ~M_2 = pk(skA_3), pk(~M_1) = pk(skE_2), sign((TAG_DSHR,H((LBL_HANDOVER,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING)))),~M_3) = sign((TAG_DSHR,H((LBL_HANDOVER,(o_6,p_6,a_4,H((LBL_TRANSCRIPT,H((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6)),a_7,pk(skA_3),pk(skE_2),MEANING)))),skA_3), sign((TAG_DSHR,H((LBL_HANDOVER,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING)))),~M_1) = sign((TAG_DSHR,H((LBL_HANDOVER,(o_6,p_6,a_4,H((LBL_TRANSCRIPT,H((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6)),a_7,pk(skA_3),pk(skE_2),MEANING)))),skE_2), sign((TAG_UPLOAD,(pk(~M_1),((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE),~M_10),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6,(a_7,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING)))),~M_3),sign((TAG_DSHR,H((LBL_HANDOVER,(~M_5,~M_6,a_4,H((LBL_TRANSCRIPT,H((~M_4,~M_5,~M_6,~M_2,pk(~M_1),PERM_RECEIVE)),(a_3,a_4,~M_5,~M_6,pk(~M_1)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,~M_5,~M_6,pk(~M_1)))),~M_3),a_5,a_6)),a_7,~M_2,pk(~M_1),MEANING)))),~M_1)))),~M_1) = sign((TAG_UPLOAD,(pk(skE_2),((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE),sign((TAG_OAC,(oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),skS_3)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6,(a_7,(o_6,p_6,a_4,H((LBL_TRANSCRIPT,H((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6)),a_7,pk(skA_3),pk(skE_2),MEANING),sign((TAG_DSHR,H((LBL_HANDOVER,(o_6,p_6,a_4,H((LBL_TRANSCRIPT,H((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6)),a_7,pk(skA_3),pk(skE_2),MEANING)))),skA_3),sign((TAG_DSHR,H((LBL_HANDOVER,(o_6,p_6,a_4,H((LBL_TRANSCRIPT,H((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6)),a_7,pk(skA_3),pk(skE_2),MEANING)))),skE_2)))),skE_2) at {103} in copy a_8
+
+get couriers(pk(skE_2)) at {120} in copy a_8
+
+get issuedOAC((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)) at {119} in copy a_8
+
+get assignedTo(p_6,pk(skE_2)) at {118} in copy a_8
+
+event ServerAccept(pk(skA_3),pk(skE_2),o_6,p_6,a_4,a_3,H((LBL_TRANSCRIPT,H((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6)),a_7) at {117} in copy a_8 (goal)
+
+The event ServerAccept(pk(skA_3),pk(skE_2),o_6,p_6,a_4,a_3,H((LBL_TRANSCRIPT,H((oacid_4,o_6,p_6,pk(skA_3),pk(skE_2),PERM_RECEIVE)),(a_3,a_4,o_6,p_6,pk(skE_2)),sign((TAG_AUTH,H((LBL_AUTH,a_3,a_4,o_6,p_6,pk(skE_2)))),skA_3),a_5,a_6)),a_7) is executed at {117} in copy a_8.
+A trace has been found.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) is false.
+-- Query event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 168 rules (76 with conclusion selected). Queue: 10 rules.
+400 rules inserted. Base: 190 rules (97 with conclusion selected). Queue: 9 rules.
+Starting query event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5))
+goal reachable: b-event(CorruptA(pk(skM_1))) -> event(CourierAccept(pk(skM_1),pk(skB_2),o_5,p_5,ssid_3,rB_4))
+Abbreviations:
+skM_1 = skM[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skM_1))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skM_1)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skM_1))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skM_1)),!2 = @sid_3,!1 = @sid_1]
+goal reachable: b-event(RecipientSigned(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4)) -> event(CourierAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+goal reachable: b-event(LeakA(pk(skA_2))) -> event(CourierAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5)) is true.
+-- Query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 166 rules (76 with conclusion selected). Queue: 11 rules.
+400 rules inserted. Base: 191 rules (91 with conclusion selected). Queue: 7 rules.
+Starting query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5))
+goal reachable: attacker(rB_4) && attacker(sess) && attacker(uv_3) && attacker(lvl_3) && attacker(ti_4) && b-event(CorruptA(pk(skM_1))) -> event(ServerAccept(pk(skM_1),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skM_1),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skM_1),uv_3,lvl_3)),ti_4))
+Abbreviations:
+skM_1 = skM[!1 = @sid]
+skE_1 = skE[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skE_1),pkA_3 = pk(skM_1),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skE_1),pkA_3 = pk(skM_1),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skE_1),pkA_3 = pk(skM_1),!1 = @sid_2]
+goal reachable: b-event(CorruptA(pk(skM_1))) -> event(ServerAccept(pk(skM_1),pk(skB_2),o_5,p_5,ssid_3,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),(rB_4,ssid_3,o_5,p_5,pk(skB_2)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skM_1),NOUV,LVL_STD)),ti_4))
+Abbreviations:
+skM_1 = skM[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skM_1))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skM_1)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skM_1))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skM_1)),!2 = @sid_3,!1 = @sid_1]
+ti_4 = ti_1[sigA_1 = sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skM_1),soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skM_1))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skM_1)),!2 = @sid_3,!1 = @sid_1]
+goal reachable: b-event(LeakA(pk(skA_2))) && attacker(rB_4) && attacker(sess) && attacker(uv_3) && attacker(lvl_3) && attacker(ti_4) -> event(ServerAccept(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skE_1 = skE[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+goal reachable: b-event(RecipientSignedStmt(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),NOUV,lvl_3)),ti_4)) && attacker(lvl_3) && attacker(ti_4) && attacker(rB_4) && attacker(sess) -> event(ServerAccept(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),NOUV,lvl_3)),ti_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skE_1 = skE[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+goal reachable: b-event(RecipientSignedStmt(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),(rB_4,ssid_3,o_5,p_5,pk(skB_2)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2),NOUV,LVL_STD)),ti_4)) -> event(ServerAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),(rB_4,ssid_3,o_5,p_5,pk(skB_2)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2),NOUV,LVL_STD)),ti_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+ti_4 = ti_1[sigA_1 = sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2),soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+goal reachable: b-event(LeakA(pk(skA_2))) -> event(ServerAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),(rB_4,ssid_3,o_5,p_5,pk(skB_2)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2),NOUV,LVL_STD)),ti_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+ti_4 = ti_1[sigA_1 = sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2),soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5)) is true.
+-- Query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptB(pkB_6)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 166 rules (76 with conclusion selected). Queue: 11 rules.
+400 rules inserted. Base: 187 rules (88 with conclusion selected). Queue: 2 rules.
+Starting query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptB(pkB_6))
+goal reachable: attacker(rB_4) && attacker(sess) && attacker(uv_3) && attacker(lvl_3) && attacker(ti_4) && b-event(CorruptB(pk(skE_1))) -> event(ServerAccept(pk(skM_1),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skM_1),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skM_1),uv_3,lvl_3)),ti_4))
+Abbreviations:
+skM_1 = skM[!1 = @sid]
+skE_1 = skE[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skE_1),pkA_3 = pk(skM_1),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skE_1),pkA_3 = pk(skM_1),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skE_1),pkA_3 = pk(skM_1),!1 = @sid_2]
+goal reachable: b-event(CourierSealed(pk(skM_1),pk(skB_2),o_5,p_5,ssid_3,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),(rB_4,ssid_3,o_5,p_5,pk(skB_2)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skM_1),NOUV,LVL_STD)),ti_4)) -> event(ServerAccept(pk(skM_1),pk(skB_2),o_5,p_5,ssid_3,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),(rB_4,ssid_3,o_5,p_5,pk(skB_2)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skM_1),NOUV,LVL_STD)),ti_4))
+Abbreviations:
+skM_1 = skM[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skM_1),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skM_1))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skM_1)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skM_1))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skM_1)),!2 = @sid_3,!1 = @sid_1]
+ti_4 = ti_1[sigA_1 = sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skM_1),soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skM_1),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skM_1))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skM_1)),!2 = @sid_3,!1 = @sid_1]
+goal reachable: attacker(rB_4) && attacker(sess) && attacker(uv_3) && attacker(lvl_3) && attacker(ti_4) && b-event(CorruptB(pk(skE_1))) -> event(ServerAccept(pk(skA_2),pk(skE_1),o_5,p_5,sess,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skE_1),PERM_RECEIVE)),(rB_4,sess,o_5,p_5,pk(skE_1)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,sess,o_5,p_5,pk(skE_1)))),skA_2),uv_3,lvl_3)),ti_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skE_1 = skE[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skE_1),pkA_3 = pk(skA_2),!1 = @sid_2]
+goal reachable: b-event(CourierSealed(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),(rB_4,ssid_3,o_5,p_5,pk(skB_2)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2),NOUV,LVL_STD)),ti_4)) -> event(ServerAccept(pk(skA_2),pk(skB_2),o_5,p_5,ssid_3,rB_4,H((LBL_TRANSCRIPT,H((oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),(rB_4,ssid_3,o_5,p_5,pk(skB_2)),sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2),NOUV,LVL_STD)),ti_4))
+Abbreviations:
+skA_2 = skA[!1 = @sid]
+skB_2 = skB[!1 = @sid_1]
+o_5 = o_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+p_5 = p_3[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+oacid_3 = oacid_1[pkB_4 = pk(skB_2),pkA_3 = pk(skA_2),!1 = @sid_2]
+ssid_3 = ssid_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+rB_4 = rB_1[soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+ti_4 = ti_1[sigA_1 = sign((TAG_AUTH,H((LBL_AUTH,rB_4,ssid_3,o_5,p_5,pk(skB_2)))),skA_2),soac_2 = sign((TAG_OAC,(oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE)),skS[]),oacb_2 = (oacid_3,o_5,p_5,pk(skA_2),pk(skB_2),PERM_RECEIVE),sasg = sign((TAG_ASSIGN,(o_5,p_5,pk(skB_2),pk(skA_2))),skS[]),asgb = (o_5,p_5,pk(skB_2),pk(skA_2)),!2 = @sid_3,!1 = @sid_1]
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptB(pkB_6)) is true.
+
+--------------------------------------------------------------
+Verification summary:
+
+Query event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) is false.
+
+Query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) is false.
+
+Query event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5)) is true.
+
+Query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5)) is true.
+
+Query event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptB(pkB_6)) is true.
+
+--------------------------------------------------------------
+

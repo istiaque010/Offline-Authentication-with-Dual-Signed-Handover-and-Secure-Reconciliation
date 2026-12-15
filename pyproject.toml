@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offline-delivery"
+version = "0.1.0"
+description = "Research prototype: adaptive offline authentication, dual-signed handover and server-authoritative reconciliation (OAC/FARE/AOAP/DSHR/SAR)"
+requires-python = ">=3.11"
+dependencies = [
+  "cryptography>=42", "cbor2>=5.6", "qrcode[pil]>=7.4", "opencv-python>=4.9", "numpy>=1.26",
+  "pandas>=2.1", "scipy>=1.11", "scikit-learn>=1.3", "matplotlib>=3.8", "PyYAML>=6", "psutil>=5.9",
+]
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+offline_delivery = ["storage/*.sql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running tests"]

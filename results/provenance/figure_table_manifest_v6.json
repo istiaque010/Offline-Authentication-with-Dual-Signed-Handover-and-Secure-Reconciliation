@@ -1,0 +1,296 @@
+{
+  "stage": "v6",
+  "config_hash": "531e820c1805796f3f591cac3d09d29d47068a0811bb5edce5c4313e2cd86ae3",
+  "artifacts": [
+    {
+      "artifact_id": "X01",
+      "kind": "figure",
+      "research_question": "RQ1/RQ3",
+      "independent_variables": "outage duration x revocation hazard",
+      "dependent_variables": "LDSR, UAR, revoked acceptance, post-SAR fulfilment, KC (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "executed end-to-end, fresh seeds, frozen policies",
+      "source_files": {
+        "results\\processed\\v6\\scenario_rates_v6.csv": "13c621bf460d29334d81d12abb34b2b75c517594cc6feb1f6250cc739420a88e"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "behaviour under extended outages and delayed revocation",
+      "overlap_with": "XT02 lists selected cells as formatted strings; X01 plots every outage level",
+      "output_paths": [
+        "results\\figures\\v6\\X01.png",
+        "results\\figures\\v6\\X01.pdf",
+        "results\\figures\\v6\\X01_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "X02",
+      "kind": "figure",
+      "research_question": "RQ3/RQ4",
+      "independent_variables": "attack class x system",
+      "dependent_variables": "attack success (%)",
+      "aggregation": "per-cell rate (CIs in source CSV)",
+      "source_description": "single-attack sets + compromised-courier instances",
+      "source_files": {
+        "results\\processed\\v6\\scenario_rates_v6.csv": "13c621bf460d29334d81d12abb34b2b75c517594cc6feb1f6250cc739420a88e",
+        "results\\processed\\v6\\compromised_courier_v6.csv": "c96ca87d89419a63c3f98fa5127a8a8cad2a48a36b20e061d0f79a3fe0b3c2cf"
+      },
+      "statistical_method": "per-cell rate (CIs in source CSV)",
+      "unique_insight": "where each design stops or admits each attack",
+      "overlap_with": "XT06 lists courier attacks with CIs; X02 adds authorization attacks as a heat map",
+      "output_paths": [
+        "results\\figures\\v6\\X02.png",
+        "results\\figures\\v6\\X02.pdf",
+        "results\\figures\\v6\\X02_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "X03",
+      "kind": "figure",
+      "research_question": "RQ5",
+      "independent_variables": "upload delay x reconciliation design",
+      "dependent_variables": "correct adjudication, undetected, false dispute (%)",
+      "aggregation": "Clopper-Pearson 95% CI",
+      "source_description": "reconciliation of generated uploads",
+      "source_files": {
+        "results\\processed\\v6\\delayed_sync_v6.csv": "d1be015a62fdfbb02615f339e31038e110277382a4aa72bb64c55f3bd686fe5b"
+      },
+      "statistical_method": "Clopper-Pearson 95% CI",
+      "unique_insight": "why revocation is adjudicated by signed handover time",
+      "overlap_with": "XT04 reports paired tests; X03 rates with CIs per delay",
+      "output_paths": [
+        "results\\figures\\v6\\X03.png",
+        "results\\figures\\v6\\X03.pdf",
+        "results\\figures\\v6\\X03_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "X04",
+      "kind": "figure",
+      "research_question": "RQ5",
+      "independent_variables": "reconciliation design",
+      "dependent_variables": "double fulfilment (%), throughput (ev/s)",
+      "aggregation": "counts; median and min-max over repetitions",
+      "source_description": "4-process races, duplicate uploads, 10^4-event queues",
+      "source_files": {
+        "results\\processed\\v6\\conflicts_v6.csv": "e0d6f497345a233cc6606d1fe8a3fb915dfad696150a35517740c1222a323143",
+        "results\\processed\\v6\\sar_performance_v6.csv": "0626fda4b6f5739c06e97624b74f72cdd4ee278fa0252cb5874158d9d94f35e6"
+      },
+      "statistical_method": "counts; median and min-max over repetitions",
+      "unique_insight": "exactly-once and its cost",
+      "overlap_with": "XT05 lists counts; XT07 throughput numbers; X04 visual comparison",
+      "output_paths": [
+        "results\\figures\\v6\\X04.png",
+        "results\\figures\\v6\\X04.pdf",
+        "results\\figures\\v6\\X04_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "X05",
+      "kind": "figure",
+      "research_question": "RQ2/RQ3",
+      "independent_variables": "condition x metric",
+      "dependent_variables": "FARE - B3F (pp)",
+      "aggregation": "paired bootstrap 95% CI; fixed better/similar/worse rule",
+      "source_description": "executed end-to-end",
+      "source_files": {
+        "results\\processed\\v6\\scenario_diffs_v6.csv": "42e86886b57dc1f54342b89320d385f6f9ff686f58c9572b12b6f30fc528fdfe"
+      },
+      "statistical_method": "paired bootstrap 95% CI; fixed better/similar/worse rule",
+      "unique_insight": "where FARE is better, similar or worse than the strongest baseline",
+      "overlap_with": "XT03 counts classifications over all comparators; X05 shows FARE - B3F effects with CIs",
+      "output_paths": [
+        "results\\figures\\v6\\X05.png",
+        "results\\figures\\v6\\X05.pdf",
+        "results\\figures\\v6\\X05_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "XT01",
+      "kind": "table",
+      "research_question": "General",
+      "independent_variables": "systems and reconciliation designs",
+      "dependent_variables": [
+        "system / mode",
+        "kind",
+        "definition"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "config\\experiment_plan.yaml": "a502ed66c055060cf23d6cdb47249d1caa50748fb4f935b2db2d588574e050fd"
+      },
+      "statistical_method": "configuration",
+      "unique_insight": "definitions",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v6\\XT01.csv",
+        "results\\tables\\v6\\XT01.md",
+        "results\\tables\\v6\\XT01.tex"
+      ]
+    },
+    {
+      "artifact_id": "XT02",
+      "kind": "table",
+      "research_question": "RQ1/RQ3",
+      "independent_variables": "key condition x metric x system",
+      "dependent_variables": [
+        "condition",
+        "metric",
+        "B1",
+        "B2",
+        "B3",
+        "B3F",
+        "FARE_v03",
+        "FARE"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v6\\scenario_rates_v6.csv": "13c621bf460d29334d81d12abb34b2b75c517594cc6feb1f6250cc739420a88e"
+      },
+      "statistical_method": "Wilson",
+      "unique_insight": "rates with CIs",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v6\\XT02.csv",
+        "results\\tables\\v6\\XT02.md",
+        "results\\tables\\v6\\XT02.tex"
+      ]
+    },
+    {
+      "artifact_id": "XT03",
+      "kind": "table",
+      "research_question": "RQ2-RQ5",
+      "independent_variables": "comparisons by part and comparator",
+      "dependent_variables": [
+        "part",
+        "comparator",
+        "better",
+        "similar",
+        "worse",
+        "better after Holm",
+        "worse after Holm"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v6\\classification_summary_v6.csv": "bc37cef6097cdb2bf74e54dd2cf51cebbc632b34dc8e7ff8434c1989abc36af3"
+      },
+      "statistical_method": "paired bootstrap CI / exact tests, Holm",
+      "unique_insight": "better / similar / worse counts",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v6\\XT03.csv",
+        "results\\tables\\v6\\XT03.md",
+        "results\\tables\\v6\\XT03.tex"
+      ]
+    },
+    {
+      "artifact_id": "XT04",
+      "kind": "table",
+      "research_question": "RQ5",
+      "independent_variables": "delayed sync tests",
+      "dependent_variables": [
+        "upload delay (h)",
+        "comparator",
+        "SAR correct (%)",
+        "comparator correct (%)",
+        "diff (pp)",
+        "SAR-only / comparator-only",
+        "p (Holm)"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v6\\delayed_sync_tests_v6.csv": "0d0ed931162a96576e9ab0e89cfd78d10325b6692f62ccb01bb0e0d3fa613461"
+      },
+      "statistical_method": "exact McNemar, Holm",
+      "unique_insight": "SAR vs simpler reconciliation, Holm",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v6\\XT04.csv",
+        "results\\tables\\v6\\XT04.md",
+        "results\\tables\\v6\\XT04.tex"
+      ]
+    },
+    {
+      "artifact_id": "XT05",
+      "kind": "table",
+      "research_question": "RQ5",
+      "independent_variables": "conflicts, duplicates, crash",
+      "dependent_variables": [
+        "scenario",
+        "reconciliation",
+        "submissions",
+        "packages fulfilled > once",
+        "rate (%) [CP 95 % CI]",
+        "exactly once"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v6\\conflicts_v6.csv": "e0d6f497345a233cc6606d1fe8a3fb915dfad696150a35517740c1222a323143",
+        "results\\processed\\v6\\crash_recovery_v6.csv": "212cd5946f1625f99f640f5afe1a31c70ed50fd9ffa3734aa704f47b9a221c0e"
+      },
+      "statistical_method": "Clopper-Pearson",
+      "unique_insight": "exactly-once by design",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v6\\XT05.csv",
+        "results\\tables\\v6\\XT05.md",
+        "results\\tables\\v6\\XT05.tex"
+      ]
+    },
+    {
+      "artifact_id": "XT06",
+      "kind": "table",
+      "research_question": "RQ4",
+      "independent_variables": "compromised courier",
+      "dependent_variables": [
+        "attack",
+        "metric",
+        "B1",
+        "B2",
+        "B3",
+        "B3F",
+        "FARE_v03",
+        "FARE"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v6\\compromised_courier_v6.csv": "c96ca87d89419a63c3f98fa5127a8a8cad2a48a36b20e061d0f79a3fe0b3c2cf"
+      },
+      "statistical_method": "Clopper-Pearson; (\u2264x) = one-sided 95 % upper bound when 0 events",
+      "unique_insight": "forged-handover acceptance per system",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v6\\XT06.csv",
+        "results\\tables\\v6\\XT06.md",
+        "results\\tables\\v6\\XT06.tex"
+      ]
+    },
+    {
+      "artifact_id": "XT07",
+      "kind": "table",
+      "research_question": "RQ5",
+      "independent_variables": "performance",
+      "dependent_variables": [
+        "reconciliation",
+        "commit",
+        "events/s (median [min, max])",
+        "p50 / p95 / p99 latency (ms)",
+        "storage (bytes/event)",
+        "repetitions"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v6\\sar_performance_v6.csv": "0626fda4b6f5739c06e97624b74f72cdd4ee278fa0252cb5874158d9d94f35e6",
+        "results\\processed\\v6\\latency_end_to_end_v6.csv": "76650dc0e1a7d04738283c189534c2c90c5798b87d5887b03a9e05a14ac0dca9",
+        "results\\processed\\v6\\record_bytes_v6.csv": "36db491e7226c74fad841e4bf126c5b1c97ad6ae534775c43c622f5909d9116a"
+      },
+      "statistical_method": "median over repetitions",
+      "unique_insight": "throughput, latency, storage, record size",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v6\\XT07.csv",
+        "results\\tables\\v6\\XT07.md",
+        "results\\tables\\v6\\XT07.tex"
+      ]
+    }
+  ]
+}

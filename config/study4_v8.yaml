@@ -1,0 +1,33 @@
+# Study 4 parameters (docs/plans/STUDY4_UNCERTAINTY_ADJUDICATION_AND_FIXED_RULE.md).
+# Loaded only by experiments/v8.py, so earlier stages' configuration is unaffected.
+statistics:
+  alpha: 0.05
+  bootstrap_resamples: 2000
+  practical_difference_pp: 1.0
+  ni_margin_pp: 1.0
+v8a:
+  uncertainty_window_s: 360          # recipient tolerance 300 s + declared skew 60 s; fixed a priori, never tuned
+  designs:
+    SAR: {sar_mode: full, settlement: false, mutant: false}
+    A5: {sar_mode: uncertainty, settlement: false, mutant: true}
+    A2: {sar_mode: upload_time_revocation, settlement: false, mutant: false}
+  strata: [B01, B02, B03, B04, B05, B06, B07, B08, B09, B10, B11, B12, B13, B14, B15]
+  order_strata: [B10, B11, B12, B13]
+  order_replays: 3
+  histories: {evaluation: 3000, development: 300}
+  seed_base: {evaluation: 18101, development: 18001}
+  revocation_hazard_per_h: 0.05      # generator parameters identical to stage v7b
+  recipient_tolerance_s: 300
+  declared_skew_s: 60
+  settlement_window_h: 24
+v8b:
+  calibration_limits_s: {start: 13500, stop: 28800, step: 300}
+  sets:
+    evaluation:
+      mix: {seeds: [18201, 18202, 18203], cases: 30000}
+      rev: {seeds: [18211, 18212], cases: 20000, revocation_hazard_per_hour: 0.05}
+      kc: {seeds: [18221, 18222, 18223], cases: 30000}
+    development:
+      mix: {seeds: [18301, 18302], cases: 600}
+      rev: {seeds: [18303, 18304], cases: 600, revocation_hazard_per_hour: 0.05}
+      kc: {seeds: [18305, 18306], cases: 600}

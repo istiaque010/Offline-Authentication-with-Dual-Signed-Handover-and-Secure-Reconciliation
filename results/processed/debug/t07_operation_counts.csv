@@ -1,0 +1,5 @@
+system,level,n,qr_auth,qr_handover,auth.ed25519_verify,handover.ed25519_sign,handover.sha256,sar.ed25519_verify,sar.sha256,auth.ed25519_sign,auth.sha256,handover.ed25519_verify
+B1,STANDARD_AUTH,48,1.0,1.0,3.0,1.0,1.0,3.0,1.0,0.0,0.0,0.0
+B2,STANDARD_AUTH,48,3.0,1.0,4.0,1.0,1.0,4.0,2.0,1.0,2.0,0.0
+B3,STANDARD_AUTH,44,3.0,2.0,4.0,2.0,3.0,5.0,3.0,1.0,2.0,1.0
+PROPOSED,STANDARD_AUTH,37,3.0,2.0,4.0,3.0,10.0,6.0,6.0,1.0,3.0,1.0

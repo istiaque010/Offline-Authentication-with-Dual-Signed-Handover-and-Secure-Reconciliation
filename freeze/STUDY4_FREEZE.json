@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-12-01T08:59:42Z",
+  "freshness": {
+    "prior_seeds_checked": 4592,
+    "study4_seeds": 44,
+    "overlap": []
+  },
+  "sha256": {
+    "docs/plans/STUDY4_UNCERTAINTY_ADJUDICATION_AND_FIXED_RULE.md": "1c6b1f14b1db943114f5a857c45f30b39da959dc7d4de70482a6679420e5bc27",
+    "config/study4_v8.yaml": "294022f2a4eb3efaadf833e10240026faac010082e5a88ed8ae4d8fe0014b868",
+    "scripts/run_study4.py": "8048f5391c5b21dfbf4492e342daecefd0c164a2833f141b5cec2109ffb641a6",
+    "src/offline_delivery/experiments/v8.py": "761bf7d41e3990fe523b3dfccb271f94388cc0ab763b9ab2b25eef42b91a45a6",
+    "src/offline_delivery/actors/server.py": "5370c00940db895b59b3c5e165fbc46746428759b9a455aec9da51ac401f1f1c",
+    "src/offline_delivery/experiments/v7b.py": "75dc488909d80d60143a3ac199597a6041f97263217618d11fb083d089c42c21",
+    "src/offline_delivery/experiments/v7b_histories.py": "18f43fb07a248dd3d5ac3b0e31f3a0d342d7f9f6d53e3d77847ec61286ce3c19",
+    "src/offline_delivery/experiments/oracle_v7b.py": "d1e293e269d82b721e05542161621373ff2b98fac73de5836dda44098ae9153a",
+    "src/offline_delivery/experiments/analysis_v7.py": "96f8277a04458f528ee1d7b4aadbab6a1f484b9d90916ffad002793d8f1aa6f9",
+    "src/offline_delivery/experiments/v4.py": "cdb0750b546a7277174147eeceaa601c9649a43191b0fea2790afa3404ea0c44",
+    "src/offline_delivery/experiments/replay.py": "055815c32d2e7cd2c98b63805ab02d62fbc3c5ee5a1240ce166fae2478f22b8d",
+    "src/offline_delivery/experiments/calibration.py": "3ca65cade74ae78b462c3b65ba3a495da05d1f0c57d11e911da5b095cd42d091",
+    "src/offline_delivery/experiments/calibration_v3.py": "0e5a5203ce6e2ad5ac8d966b0314e1fe00914d0c9772a40d987d4356ec86534d",
+    "results/processed/v8b_calibration/calibration.json": "e4fe3426dd71202da92f318ce8a82d4369293b53fb4e011f2c036d8f31e7b075"
+  }
+}

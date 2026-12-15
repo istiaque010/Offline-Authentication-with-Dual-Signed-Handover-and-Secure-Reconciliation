@@ -1,0 +1,36 @@
+== handover.pv (3 s wall clock)
+RESULT not event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) is false.
+RESULT not event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) is false.
+RESULT not event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) is false.
+RESULT not (event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) && event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4))) is false.
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) is true.
+RESULT inj-event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> inj-event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) is true.
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(Issued(o_5,p_5,pkA_5,pkB_6)) is true.
+RESULT inj-event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> inj-event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(Issued(o_5,p_5,pkA_5,pkB_6)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptB(pkB_6)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptB(pkB_6)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) && event(CorruptB(pkB_6)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) is true.
+RESULT inj-event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> inj-event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptB(pkB_6)) is false.
+RESULT (but event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptB(pkB_6)) is true.)
+RESULT not attacker(skS[]) is true.
+RESULT not attacker(skA[!1 = v]) is true.
+RESULT not attacker(skB[!1 = v]) is true.
+== handover_leaked_ska.pv (1 s wall clock)
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) is false.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) is false.
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) || event(LeakA(pkA_5)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(CourierSealed(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptB(pkB_6)) is true.
+== handover_no_sid.pv (1 s wall clock)
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) is false.
+RESULT inj-event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> inj-event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,s2,rB_4)) || event(CorruptA(pkA_5)) is true.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) is true.
+== handover_no_nonce.pv (1 s wall clock)
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,s2,r2)) || event(CorruptA(pkA_5)) is true.
+RESULT inj-event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> inj-event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,s2,r2)) || event(CorruptA(pkA_5)) is false.
+RESULT (but event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,s2,r2)) || event(CorruptA(pkA_5)) is true.)
+RESULT event(CourierAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) ==> event(RecipientSigned(pkA_5,pkB_6,o_5,p_5,sess,rB_4)) || event(CorruptA(pkA_5)) is false.
+RESULT event(ServerAccept(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) ==> event(RecipientSignedStmt(pkA_5,pkB_6,o_5,p_5,sess,rB_4,ha_3,ti_4)) || event(CorruptA(pkA_5)) is true.

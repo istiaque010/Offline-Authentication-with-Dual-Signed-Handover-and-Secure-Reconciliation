@@ -1,0 +1,62 @@
+{
+  "stage": "debug",
+  "timestamp_utc": "2026-10-28T05:18:50Z",
+  "git_commit": "HEAD",
+  "environment": {
+    "OS": "Windows-11-10.0.26200-SP0",
+    "CPU": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "Logical CPUs": "24",
+    "RAM (GB)": "63.7",
+    "Python": "3.12.10",
+    "SQLite": "3.49.1",
+    "cryptography": "50.0.2",
+    "cbor2": "6.1.5",
+    "qrcode": "8.2",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.3",
+    "pytest": "9.2.0",
+    "pillow": "13.0.0"
+  },
+  "config_hash": "28610e166ee86b8820d98de6661d952f695a9eca9d653c72c0a81f9f9a700820",
+  "config_files": {
+    "config\\baselines.yaml": "85242cfb5ea5e6cec613baab704ec6590e15b8023b37d2ab5a938429c0e05b79",
+    "config\\crypto.yaml": "9970a3884b80cdb2840ffa5cc5b8ee62b67d617fe75f15a5b368d8b33887bcfb",
+    "config\\default.yaml": "4e474852789df423f77f8e84c89c1c3d5e83c8e575d926bd90014817c3a18ae2",
+    "config\\experiment_plan.yaml": "2678809d5364d71f14c161fbcfe6ad3eb999a61f94dfdace2626a39c9168c6be",
+    "config\\fare.yaml": "d666acc5e08852017c645066e1daea1ea8839203a3e083513f0ae705b6c00c06",
+    "config\\plotting.yaml": "42111bd816440c9ac6b9e1a7f1e8bb6791de9c1265b1448a50e8404e8316ad06",
+    "config\\qr.yaml": "788d6d6aa4cb07536882bdaf571d1ea21e4f845e1281fd8974169bcf90cdfd82",
+    "config\\scenarios.yaml": "8064ea7f12aa09e95b58768f37fa9bcfb0ca5dc117b6d97ecda310c49e2e0588",
+    "config\\workload.yaml": "75d6a02b5a640f14caa78d3a068cd61144394b91002d715fb5cbf0b205765184"
+  },
+  "manifests": {
+    "data\\manifests\\debug_f04.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data\\manifests\\debug_f07.jsonl": "1f8308d08a28de9c73e9e048fbe2066cd3462d16370a41dc949f4573c0619a76",
+    "data\\manifests\\debug_families.jsonl": "9de241cbf7a210fb127f5df620b924b23c00e3c46616bcb2741ea87e97c575f7",
+    "data\\manifests\\debug_mix.jsonl": "9d9a7815349dc5b720439d9e0c952f9b16702a748241e40c0efc864f6eaef9b9"
+  },
+  "raw_artifacts": {
+    "results\\raw\\debug\\bench_f09_components.csv": "a61ef0d24fd801dc074f6767482cc8e18af9eeabbd2a1557e0a4b2c025fa9391",
+    "results\\raw\\debug\\bench_f10_concurrency.csv": "a74188f22661246bf0813b5bbdd7cd878664cf3f9529de832629cbea4792ae8d",
+    "results\\raw\\debug\\bench_f12_sar_throughput.csv": "dc813259c830b735e76c545d269404e664ffd8535436698b983cfb757f0eadbe",
+    "results\\raw\\debug\\bench_f13_sar_categories.csv": "fc55816c7381dc400248185e7d5f4f4833cee7389336e0d2084f5e7bbf18fa78",
+    "results\\raw\\debug\\bench_f14_storage.csv": "1873fe989c34e060ea9295e44305974ae13e5b04ab9d2579499b3a94a903fced",
+    "results\\raw\\debug\\bench_qf01_payload.csv": "63c11ed6eff570fd5c93cb4e161ef05e01b45e621e572188d41867db90a7df34",
+    "results\\raw\\debug\\bench_qf02_degradation.csv": "39d859fc6a33be017daae6c1fe753a762a37d39fb2dff3de65a03f2a384595e0",
+    "results\\raw\\debug\\bench_qf03_ecc.csv": "369a339d9eae0589922fcc8eeac323a58166b49b884718d842567dcee8e62a7c",
+    "results\\raw\\debug\\bench_sar_race_crash.json": "a5d9ed1c3b1ec9efdc41e92bc5c39961159d77004c1e484012bba74ce4be4aaa",
+    "results\\raw\\debug\\qr_measurements_protocol.csv": "82cd9c787fa386f1a43497b41598cf9448d55df441dc6fedce126bf70e84abbb",
+    "results\\raw\\debug\\reconciliation_protocol.csv": "86fb1667c5a4016a2f2116325ce755a1b8d43a4c97202fcd331caa532def3955",
+    "results\\raw\\debug\\timings.csv": "0a03beb5733c893e19ae7e28dd463a61145799b98cc9e7d9ca9a738ae6a56871",
+    "results\\raw\\debug\\trials.jsonl": "75a88f5ad10c19ad42f29389996d6dea84b994243b41f6ac1572d829c4f1a653",
+    "results\\raw\\debug\\trials_confirm.jsonl": "b3b43d1109862ce7f9c7051f04064bb0e3e83e41d0102374d51eeccbf9568e74",
+    "results\\raw\\debug\\trials_designed.jsonl": "abf1ac6676e066fb57a2cb83770004a8a555d52de4a0b270b1a8a467967912d3",
+    "results\\raw\\debug\\trials_explore.jsonl": "33bd87e2a3d6f22829d4dae9ae52899b1b12edc6d8c3b66915401dacecadf8be",
+    "results\\raw\\debug\\trials_families.jsonl": "a7e87a8a1c55be55f284af75891c7c416a74db863ac1d7ef7df43eba91de5db3"
+  }
+}

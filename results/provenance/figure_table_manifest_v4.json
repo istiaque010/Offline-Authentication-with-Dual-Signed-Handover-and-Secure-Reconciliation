@@ -1,0 +1,233 @@
+{
+  "stage": "v4",
+  "config_hash": "4fe12a7a7163879920f6053f5e1970aa3156fd8430b592dda944d9efdd86d63a",
+  "artifacts": [
+    {
+      "artifact_id": "Y01",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "system x recipient device class",
+      "dependent_variables": "fresh KC acceptance vs fresh LDSR",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "executed decisions on fresh v4 sets (frozen policies)",
+      "source_files": {
+        "results\\processed\\v4\\metrics_v4.csv": "126d1181d754349a04b21d781d65429369ea552c3c3b928dd432d6c52c1ab871"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "mandatory vs conditional floor vs B3F, and where each one's residual risk lies",
+      "overlap_with": "YT02 reports pooled fresh rates; the per-device breakdown appears only in Y01",
+      "output_paths": [
+        "results\\figures\\v4\\Y01.png",
+        "results\\figures\\v4\\Y01.pdf",
+        "results\\figures\\v4\\Y01_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "Y02",
+      "kind": "figure",
+      "research_question": "RQ1/RQ3",
+      "independent_variables": "outage duration (h)",
+      "dependent_variables": "LDSR, KC acceptance, revocation exposure (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "fresh per-outage sets (executed)",
+      "source_files": {
+        "results\\processed\\v4\\outage_v4.csv": "719340ebdf43a190e59e9576f777155fcb23703925b190239d5bc70fcb18a5f2"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "short-outage stolen-key risk; 8 h reversal; exposure cost of v0.4's longer limit",
+      "overlap_with": "YT05 attributes the 8 h LDSR difference; Y02 shows rates per outage level",
+      "output_paths": [
+        "results\\figures\\v4\\Y02.png",
+        "results\\figures\\v4\\Y02.pdf",
+        "results\\figures\\v4\\Y02_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "Y03",
+      "kind": "figure",
+      "research_question": "RQ2/RQ3",
+      "independent_variables": "hypothesis / outage level",
+      "dependent_variables": "paired differences vs comparator (pp)",
+      "aggregation": "paired bootstrap 95% CI; NI margin",
+      "source_description": "fresh sets (executed)",
+      "source_files": {
+        "results\\processed\\v4\\hypothesis_tests_v4.csv": "694fd1c412e3f28bdc42d347a3ac4c739a091045ee9533ebef71bf010d2705af",
+        "results\\processed\\v4\\outage_diff_v4.csv": "2c611c4a267e75242a2ff63c5792d70bd26e9221fec6c3e03ad82eae6a5a4ab3"
+      },
+      "statistical_method": "paired bootstrap 95% CI; NI margin",
+      "unique_insight": "confirmatory inference at a glance",
+      "overlap_with": "YT03 lists the confirmatory tests numerically; Y03 adds the outage differences",
+      "output_paths": [
+        "results\\figures\\v4\\Y03.png",
+        "results\\figures\\v4\\Y03.pdf",
+        "results\\figures\\v4\\Y03_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "YT01",
+      "kind": "table",
+      "research_question": "RQ3",
+      "independent_variables": "frozen policies (v0.4)",
+      "dependent_variables": [
+        "system",
+        "assurance floor",
+        "weights f/v/d/c",
+        "status-age limit (h)",
+        "step-up / defer",
+        "source"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "config\\experiment_plan.yaml": "af26a1eac595614fbcde678cb092fb8bd420f9fef7b9d510811d02a8f353c5bf"
+      },
+      "statistical_method": "configuration",
+      "unique_insight": "policy specification; no tuning in v0.4",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v4\\YT01.csv",
+        "results\\tables\\v4\\YT01.md",
+        "results\\tables\\v4\\YT01.tex"
+      ]
+    },
+    {
+      "artifact_id": "YT02",
+      "kind": "table",
+      "research_question": "RQ2/RQ3",
+      "independent_variables": "systems x metrics, v0.3 test vs v0.4 fresh",
+      "dependent_variables": [
+        "metric",
+        "system",
+        "v0.3 test rate",
+        "v0.3 test 95% CI",
+        "v0.4 fresh rate",
+        "v0.4 fresh 95% CI",
+        "v0.4 n"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v4\\comparison_v3_v4.csv": "cf2933a4e6d33cb58092459df0741dbcce06c4e919c85957072387cd65e66dc2",
+        "results\\processed\\v3\\metrics_v3.csv": "7b77e0ea9ea71508bb6218603c9dc7e92757dcda76059581f5d8ad441dfdd70c"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "replication of v0.3 rates on fresh cases",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v4\\YT02.csv",
+        "results\\tables\\v4\\YT02.md",
+        "results\\tables\\v4\\YT02.tex"
+      ]
+    },
+    {
+      "artifact_id": "YT03",
+      "kind": "table",
+      "research_question": "RQ2/RQ3",
+      "independent_variables": "hypothesis tests (v0.4)",
+      "dependent_variables": [
+        "hypothesis",
+        "family",
+        "metric",
+        "comparison",
+        "first",
+        "second",
+        "diff pp [95% CI]",
+        "test",
+        "p",
+        "p (Holm)",
+        "n"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v4\\hypothesis_tests_v4.csv": "694fd1c412e3f28bdc42d347a3ac4c739a091045ee9533ebef71bf010d2705af",
+        "results\\processed\\v4\\claim_v4.json": "c0ea22adbe9bfc7e01a8e9674e70d717000b5f1c5f8973767633f19d8fd24bb8"
+      },
+      "statistical_method": "paired stratified bootstrap + exact McNemar / one-sided bootstrap non-inferiority; Holm",
+      "unique_insight": "pre-registered inference with Holm; claim rule outcome",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v4\\YT03.csv",
+        "results\\tables\\v4\\YT03.md",
+        "results\\tables\\v4\\YT03.tex"
+      ]
+    },
+    {
+      "artifact_id": "YT04",
+      "kind": "table",
+      "research_question": "RQ3",
+      "independent_variables": "kappa budget (v0.4 fresh KC)",
+      "dependent_variables": [
+        "system",
+        "accepted / attempts",
+        "rate",
+        "95% CI",
+        "one-sided 95% UCB",
+        "kappa",
+        "point <= kappa",
+        "UCB <= kappa"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v4\\kappa_bound_v4.csv": "3be8cbdf40d28ededee279855c68174f3d8497cdaa4454d678215f1b1e98f9bb"
+      },
+      "statistical_method": "Wilson",
+      "unique_insight": "point and one-sided upper bound vs kappa",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v4\\YT04.csv",
+        "results\\tables\\v4\\YT04.md",
+        "results\\tables\\v4\\YT04.tex"
+      ]
+    },
+    {
+      "artifact_id": "YT05",
+      "kind": "table",
+      "research_question": "RQ1",
+      "independent_variables": "status-age band at 8 h outage",
+      "dependent_variables": [
+        "status_age_band",
+        "n_legit",
+        "v03_only",
+        "B3F_only",
+        "net_v03_minus_B3F_pp_of_all_legit"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v4\\outage_8h_attribution_v4.csv": "aab661e4709115440fc889c49b189e24a644f5020dc6939b1306ea8c9a6a60c9",
+        "results\\processed\\v4\\outage_8h_attribution_reasons_v4.csv": "f68c4c12b038f05e6deeff2974ae0d26e8c905312cefccdd956f6190e7e41b21"
+      },
+      "statistical_method": "counts of discordant pairs by status-age band",
+      "unique_insight": "mechanism of the 8 h reversal",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v4\\YT05.csv",
+        "results\\tables\\v4\\YT05.md",
+        "results\\tables\\v4\\YT05.tex"
+      ]
+    },
+    {
+      "artifact_id": "YT06",
+      "kind": "table",
+      "research_question": "RQ2",
+      "independent_variables": "B3F status-age limit (exploratory)",
+      "dependent_variables": [
+        "B3F limit (h)",
+        "metric",
+        "B3F",
+        "B3F one-sided UCB",
+        "v0.4",
+        "v0.4 - B3F pp [95% CI]"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v4\\exploratory_b3f_limit_sweep.csv": "efd0b6c55a5652785b9d37a918991fa326cee83df4183aed40038e326d17ffbb"
+      },
+      "statistical_method": "exact replay + paired bootstrap; no multiplicity correction",
+      "unique_insight": "is v0.4's gain the score or the longer limit? matched-exposure comparison",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v4\\YT06.csv",
+        "results\\tables\\v4\\YT06.md",
+        "results\\tables\\v4\\YT06.tex"
+      ]
+    }
+  ]
+}

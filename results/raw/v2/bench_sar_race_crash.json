@@ -1,0 +1,23 @@
+{
+  "race": {
+    "packages": 200,
+    "processes": 4,
+    "submissions": 800,
+    "accepted": 200,
+    "disputed": 600,
+    "packages_with_exactly_one_fulfillment": 200,
+    "packages_with_double_fulfillment": 0
+  },
+  "crash": {
+    "trials": 25,
+    "process_crashes_observed": 25,
+    "recovered_exactly_once": 25
+  },
+  "batch_crash": {
+    "trials": 20,
+    "batch_size": 50,
+    "process_crashes_observed": 20,
+    "no_partial_batch_visible": 20,
+    "recovered_exactly_once": 20
+  }
+}

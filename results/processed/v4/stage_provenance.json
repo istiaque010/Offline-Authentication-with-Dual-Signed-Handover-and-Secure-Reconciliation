@@ -1,0 +1,419 @@
+{
+  "stage": "v4",
+  "started_utc": "2026-11-02T00:14:00Z",
+  "earlier_results_sha256_before": {
+    "results\\processed\\main\\calibration.json": "264efc58dc66f1669b76e7d67aad95d87ae13da10f163c785754127a7e67dd48",
+    "results\\processed\\main\\confidence_intervals.csv": "2c221150b80e7ab571d62dc034c590e7c28c79424651ea766667841db0cee5ea",
+    "results\\processed\\main\\f01_f02_by_outage.csv": "e42f1acca9a2cbf3b1b7ed6fc5634c8a5c20d9152d07efbe849280a5a93e1a27",
+    "results\\processed\\main\\f03_frontier.csv": "60cd00e914beea3b237eb96e8ceb1c59820629ff68b1d2b50690a0c48fac8d68",
+    "results\\processed\\main\\f04_staleness.csv": "18078409c69d54aaef2a11ac7ee474349627baaa8829f5d348be6a27ff8ae124",
+    "results\\processed\\main\\f05_deferral_limits.csv": "56ee5e6e74ed57ce177a68baeb9cd71744635404c0024f4c5a2f5dffccf635f5",
+    "results\\processed\\main\\f06_fare_by_value.csv": "76b005a1b6aae3856a6be4698df80d57390eb1e3fdbc5f472feeeff19353c222",
+    "results\\processed\\main\\f07_assurance.csv": "8402b3ae3c99d519be4bbfc351f9b4af6225257c49519aeefe372dd737afe976",
+    "results\\processed\\main\\f08_weights.csv": "605db14bdf419fade6c8e1ba2e0f8f20fc275e9e2e251ba55adb50ff0043aaab",
+    "results\\processed\\main\\metrics.csv": "0338cf921f8273ffcb287c11edf4f53c0c92c6d59b7150aa794aeb2ac06f31bd",
+    "results\\processed\\main\\scenario_matrix_long.csv": "356def80f5d6fdfee744e8fb6ac4a6467a264f55ddb7311572d2b025161a5a52",
+    "results\\processed\\main\\sensitivity_alpha.csv": "fbdef22c155ec163d74f2867f8d56e768f16dcd3c236bdbd80a4ba5c72499de8",
+    "results\\processed\\main\\stage_provenance.json": "94d634bca7e2f44dde8e1eb9cd4fc5809d614260bab53dd3c3c67697e66b37f9",
+    "results\\processed\\main\\t05_attack_outcomes.csv": "b416078ade3ce22d30b41c39006ce06329ae9959cf193c69d688a21dc3fa043c",
+    "results\\processed\\main\\t07_operation_counts.csv": "7b430308fbc98c040eb2b7e3ecdb745eaa84693c89c29e5b007ed5f11ca789f7",
+    "results\\processed\\main\\t08_ablation.csv": "4d6ff3c2698c13be5de308fd82120cca631b5b2c520c9688277e653824eed75a",
+    "results\\processed\\main\\t10_hypothesis_tests.csv": "37a4651582d51b6ed732415d62ae9262bb84e5dadb600c9c9f58b2eef10ed109",
+    "results\\processed\\v2\\ablation_v2.csv": "f0eef73c690bbde7a310c1e22081347596b1d5c8ddae85045814467e8f33bdfb",
+    "results\\processed\\v2\\calibration.json": "d33818e1d79ea2277a6738f126ed5b3681df99e45123c585a4f0595e328d828d",
+    "results\\processed\\v2\\corr_v2.csv": "dd05a1fabbc01567e136882e3ff0bfce3e532f7224caeb2c1db8b123c542a0d9",
+    "results\\processed\\v2\\f04_v2.csv": "8e330ab6bf8f8db1f4ffefcb0cb4d8d78c9471be48e7679d1d58cd720ca21993",
+    "results\\processed\\v2\\grid_v2.csv": "6cb6ce8233731674b1c1e846aa2ed0e1628ad1d34511ac5e9028aa6724b67bf5",
+    "results\\processed\\v2\\hypothesis_tests_v2.csv": "7fe9efeac2753e932c220fc1d5462ba745204638f5207584489dac5bc111e0d3",
+    "results\\processed\\v2\\metrics_v2.csv": "462eb4e98b18f27d0b2414e146f211d27c2262ce030ef1c9cd2d4bedd49d7d78",
+    "results\\processed\\v2\\outage_v2.csv": "59b597993aaa0a77e3f6761b70d09685705b0573cd91f9d2819afced4bc9b728",
+    "results\\processed\\v2\\scenario_matrix_long.csv": "46bc13c618d5cb6d577de0c23dfd67667536bcd0a96733252462495517ae92ca",
+    "results\\processed\\v2\\sensitivity_diff_v2.csv": "cdca60193c90c033ce886c63d932ee4339e1cc80b5ef71245d806e95e54554c2",
+    "results\\processed\\v2\\sensitivity_v2.csv": "8461a6782a02406c858b4a66ba4cd11913cbae7398a4e3a68b4bd74d1a12809b",
+    "results\\processed\\v2\\stage_provenance.json": "ff547c573b062cb6ec2aa04973cd147dc41c5461d3d89802a7df61f9757c863c",
+    "results\\processed\\v2\\tradeoff_v2.csv": "0f8861f0ab1870650c50c52661b32d778f15975eab67ba75ff2e1d69b2307f86",
+    "results\\processed\\v3\\calibration.json": "cbc314488c010f8e83024bd4d91c4f0f0a725a406608e6cb6404cff6687e8c87",
+    "results\\processed\\v3\\corr_v3.csv": "ae5f4e6ded79ea32e4b794f6867b580ad00f9ea499ec729e89eec4499863efc1",
+    "results\\processed\\v3\\exploratory_floor_all_vs_b3f.csv": "4484334dc78f007a1a56d7f15c47a53e4093ac0f3360a45ac62de447cf2c7339",
+    "results\\processed\\v3\\f04_v3.csv": "d135274c901c366c4efa7a3ebf1183d60ba00914f865d20c01b0a115ab86de86",
+    "results\\processed\\v3\\hypothesis_tests_v3.csv": "7c0d9e2317aeac03dc94d51f713c9ea62f6802cbf58d952b2fbde607436b9ff0",
+    "results\\processed\\v3\\metrics_v3.csv": "7b77e0ea9ea71508bb6218603c9dc7e92757dcda76059581f5d8ad441dfdd70c",
+    "results\\processed\\v3\\outage_v3.csv": "b111dac629a40191b086404903f690edc0e4207575c81736e8c5d2495651307c",
+    "results\\processed\\v3\\scenario_matrix_long.csv": "7d2cedd1288e35326188ca02c3c8fbf8ccf4c363665df5040977c4971123abf7",
+    "results\\processed\\v3\\sensitivity_diff_v3.csv": "7e8215f06328d5caa8bc4db568f698ceb070716279a72120f8f33f604313deee",
+    "results\\processed\\v3\\sensitivity_v3.csv": "984e6cdc553e9ae262e9dd53b9f74aac5a8779a20f5d6e54cac56629bf847b2a",
+    "results\\processed\\v3\\stage_provenance.json": "35634eb6ec2747e1f6429832ee49e42e5e090cfd1d647d4fa4ea45c96158079c",
+    "results\\processed\\v3\\stale_value_decision.json": "ad453667d3646a984b043ddd25e43496f5363730aab944c366cb90413a2060ac",
+    "results\\processed\\v3\\tradeoff_v3.csv": "7044f8ae1b0a542fa3385a1df2f3caea1ca0e23142a84bb7cfaf9b42304cacf4",
+    "results\\processed\\v3\\variants_v3.csv": "699a88ed63c40b6ef1ea91b76a3e835a4d46d45e22a0ffd2a7e3da3c49b1a349"
+  },
+  "freshness": {
+    "v4_seeds": [
+      9001,
+      9002,
+      9003,
+      9007,
+      9101,
+      9102,
+      9201,
+      9202,
+      9203,
+      9301,
+      9302,
+      9303,
+      9311,
+      9312,
+      9313,
+      9321,
+      9322,
+      9323,
+      9331,
+      9332,
+      9333,
+      9500,
+      9510,
+      9520,
+      9530,
+      9540,
+      9550,
+      9560,
+      9570,
+      9580,
+      9590
+    ],
+    "prior_seeds_checked": 54,
+    "overlap": []
+  },
+  "frozen_policies": {
+    "PROPOSED_v04": {
+      "weights": [
+        0.5,
+        0.4,
+        0.1,
+        0.0,
+        0.0
+      ],
+      "assurance_floor": "all",
+      "max_age_s": 28800,
+      "step_up": 0.0,
+      "defer": 0.35,
+      "step_up_floor_krw": 500000
+    },
+    "PROPOSED_v03": {
+      "weights": [
+        0.4,
+        0.5,
+        0.1,
+        0.0,
+        0.0
+      ],
+      "assurance_floor": "uv_available",
+      "max_age_s": 10800,
+      "step_up": 0.4,
+      "defer": 0.75,
+      "step_up_floor_krw": 500000
+    },
+    "B3F": {
+      "rule": "always",
+      "max_age_s": 13500
+    }
+  },
+  "manifest_sha256": {
+    "mix": "3580bb35146b192117dbc0639b87a825baaa46a9e7055b3af6b492b1a1e4eaa2",
+    "rev": "699b5d75a48dcc076b200147c61efa0e8712606b8dd1461c35b0176f6c9680a6",
+    "kc": "238c04a7ce37867fe47d809e6e107b813fba2992d420e4696e2f4fede53a2148",
+    "out_mix_0.5h": "8a7e1a03c4f7490d64e2864e32acffe6b540ff5ff88aa612916477c767521b19",
+    "out_kc_0.5h": "20e23b43bd5691dd28f7f618df8f5d55e0d7b3c34d1b72237df369f33a83df2c",
+    "out_rev_0.5h": "9a618ddb0b372d2ac7e1f11e465d8d429de4e38fcc142ebb1d9b44c290fc534e",
+    "out_mix_2h": "bd17c0aafee8841f4f37b1cde8ff494e79ce7c4697edcc3f706b8a0855cf934e",
+    "out_kc_2h": "d61d6effaeeb94c0575217290d5f1e329e0929c702b266647f745c8a5eb971da",
+    "out_rev_2h": "540af4f40e5b61df32cc50515214bdaf91e680efa3efcf83de887b114b73edf9",
+    "out_mix_8h": "1b95ce95d3f5cef5fef488efd63169def5d4a95a7088cc479ff3ebd12fc8e851",
+    "out_kc_8h": "755f63582e30435593730538cdb40a81a1d10d955e7e628ea8bbd9b8a618e7dc",
+    "out_rev_8h": "5e93473c4342d8bca426d4e900c4b0eb11dfb3854334045deaa72039ef92a6b6",
+    "out_mix_24h": "e63aeb3c95a4be8a8bb29afc1f589c159ed6c1b580f05dcc9e3488d5e44da319",
+    "out_kc_24h": "b24d53d10dd8dccef780f38fa7dd3e3bd5cd90eac3eb630e80ebfa92246f9c8e",
+    "out_rev_24h": "e25d4f94b3ee6d68e9853411d988eab3f461cac2813e2b70426d780cd1789e39",
+    "corr": "9015e5e3eee7f4a0a9afb5cec57fa14864b2f9cfdeaa605ee24c9ca67c70a797",
+    "families": "b7d914c2ce2656a1be7f4896876a5866205e01648dd45499f00a88576d8611b8"
+  },
+  "replay_validation": {
+    "B3F/mix": {
+      "n": 30000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/mix": {
+      "n": 30000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/mix": {
+      "n": 30000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/rev": {
+      "n": 20000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/rev": {
+      "n": 20000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/rev": {
+      "n": 20000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/kc": {
+      "n": 30000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/kc": {
+      "n": 30000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/kc": {
+      "n": 30000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_mix_0.5h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_mix_0.5h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_mix_0.5h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_kc_0.5h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_kc_0.5h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_kc_0.5h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_rev_0.5h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_rev_0.5h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_rev_0.5h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_mix_2h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_mix_2h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_mix_2h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_kc_2h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_kc_2h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_kc_2h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_rev_2h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_rev_2h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_rev_2h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_mix_8h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_mix_8h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_mix_8h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_kc_8h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_kc_8h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_kc_8h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_rev_8h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_rev_8h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_rev_8h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_mix_24h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_mix_24h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_mix_24h": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_kc_24h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_kc_24h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_kc_24h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/out_rev_24h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/out_rev_24h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/out_rev_24h": {
+      "n": 3000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "B3F/corr": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v03/corr": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    },
+    "PROPOSED_v04/corr": {
+      "n": 6000,
+      "mismatches": 0,
+      "authorized_without_complete_handover": 0
+    }
+  },
+  "replay_mismatches_total": 0,
+  "kc_compromise_attempts": 28454,
+  "families_fail": 0,
+  "config_hash": "4fe12a7a7163879920f6053f5e1970aa3156fd8430b592dda944d9efdd86d63a",
+  "config_files": {
+    "config\\baselines.yaml": "85242cfb5ea5e6cec613baab704ec6590e15b8023b37d2ab5a938429c0e05b79",
+    "config\\crypto.yaml": "9970a3884b80cdb2840ffa5cc5b8ee62b67d617fe75f15a5b368d8b33887bcfb",
+    "config\\default.yaml": "4e474852789df423f77f8e84c89c1c3d5e83c8e575d926bd90014817c3a18ae2",
+    "config\\experiment_plan.yaml": "af26a1eac595614fbcde678cb092fb8bd420f9fef7b9d510811d02a8f353c5bf",
+    "config\\fare.yaml": "d666acc5e08852017c645066e1daea1ea8839203a3e083513f0ae705b6c00c06",
+    "config\\plotting.yaml": "42111bd816440c9ac6b9e1a7f1e8bb6791de9c1265b1448a50e8404e8316ad06",
+    "config\\qr.yaml": "788d6d6aa4cb07536882bdaf571d1ea21e4f845e1281fd8974169bcf90cdfd82",
+    "config\\scenarios.yaml": "e1a81caede144d47235bfe20c1a02fedf081a6965549bf02b2106a6dd88c14dc",
+    "config\\workload.yaml": "75d6a02b5a640f14caa78d3a068cd61144394b91002d715fb5cbf0b205765184"
+  },
+  "truth_columns": [
+    "case_id",
+    "family",
+    "seed",
+    "split",
+    "truth_unauthorized",
+    "truth_revoked_unknown_offline",
+    "attack",
+    "uv_compromised",
+    "revocation",
+    "revocation_reason",
+    "value_krw",
+    "value_band",
+    "device_class",
+    "outage_h",
+    "snapshot_lag_s",
+    "elapsed_s",
+    "true_status_age_s",
+    "online"
+  ],
+  "runtime_s": 1773.3879930973053,
+  "earlier_results_unchanged": true
+}

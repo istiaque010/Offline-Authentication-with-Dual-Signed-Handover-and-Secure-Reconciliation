@@ -1,0 +1,17 @@
+# Signed offline policy (hard limits) and FARE parameters. Weights/thresholds below are
+# PRE-CALIBRATION DEFAULTS; experiments re-calibrate on the training/validation split.
+policy:
+  policy_id: POL-OFFLINE
+  max_status_age_s: 28800        # hard limit 8 h: beyond -> mandatory DEFER
+  max_clock_skew_s: 300
+  oac_validity_s: 172800         # 48 h
+  challenge_lifetime_s: 120
+  handover_time_tolerance_s: 300
+  allowed_operations: [RECEIVE_PACKAGE]
+  require_step_up_min_value_krw: 500000   # signed evidence rule: high-value band always needs independent assurance
+weights: {freshness: 0.4, value: 0.3, device: 0.2, context: 0.1}
+thresholds: {step_up: 0.35, defer: 0.75}
+normalization:
+  value_krw: {low: 10000, high: 2000000}
+  device_risk: {uv: 0.0, software: 1.0}
+  context: {failed_attempts_cap: 3}

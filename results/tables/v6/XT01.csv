@@ -1,0 +1,12 @@
+system / mode,kind,definition
+B1 Bearer token,system,{'system': 'B1'}
+B2 Signed credential,system,{'system': 'B2'}
+B3 Fixed freshness + signed receipt,system,"{'system': 'B3', 'b3_age_s': 1800}"
+B3F Fixed freshness + step-up + DSHR,system,{'frozen': 'B3F'}
+FARE v0.3 (conditional floor),system,{'frozen': 'PROPOSED_v03'}
+FARE (mandatory floor),system,{'frozen': 'PROPOSED_v04'}
+Naive (no dedup),reconciliation,naive
+Event-idempotent,reconciliation,idempotent
+No revocation adjudication,reconciliation,no_revocation
+Revocation checked at upload,reconciliation,upload_time_revocation
+SAR (full),reconciliation,full

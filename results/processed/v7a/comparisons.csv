@@ -1,0 +1,33 @@
+n,rate_a,rate_b,diff,ci_lo,ci_hi,p,discordant_a_only,discordant_b_only,family,condition,attack,comparison,upper_a,upper_b,p_holm,label
+2977,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,X1,D-R,0.0010057861900605591,0.0010057861900605591,1.0,no difference detected
+2977,0.0,1.0,-1.0,-1.0,-1.0,0.0,0,2977,primary,U-S,X1,D-C,0.0010057861900605591,1.0,0.0,difference demonstrated
+2936,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,X2,D-R,0.0010198244050882493,0.0010198244050882493,1.0,no difference detected
+2936,0.0,1.0,-1.0,-1.0,-1.0,0.0,0,2936,primary,U-S,X2,D-C,0.0010198244050882493,1.0,0.0,difference demonstrated
+2976,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,X3,D-R,0.0010061239857754474,0.0010061239857754474,1.0,no difference detected
+2976,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,X3,D-C,0.0010061239857754474,0.0010061239857754474,1.0,no difference detected
+2965,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,X4,D-R,0.00100985476950222,0.00100985476950222,1.0,no difference detected
+2965,0.0,1.0,-1.0,-1.0,-1.0,0.0,0,2965,primary,U-S,X4,D-C,0.00100985476950222,1.0,0.0,difference demonstrated
+2962,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,S1,D-R,0.0010108770627277437,0.0010108770627277437,1.0,no difference detected
+2970,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,S2,D-C,0.0010081555345647314,0.0010081555345647314,1.0,no difference detected
+2970,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,S3,D-R,0.0010081555345647314,0.0010081555345647314,1.0,no difference detected
+2970,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,S3,D-C,0.0010081555345647314,0.0010081555345647314,1.0,no difference detected
+2961,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,S4,D-R,0.0010112182872403079,0.0010112182872403079,1.0,no difference detected
+2961,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,S4,D-C,0.0010112182872403079,0.0010112182872403079,1.0,no difference detected
+2958,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,S5,D-R,0.0010122433443549746,0.0010122433443549746,1.0,no difference detected
+2958,0.0,1.0,-1.0,-1.0,-1.0,0.0,0,2958,primary,U-S,S5,D-C,0.0010122433443549746,1.0,0.0,difference demonstrated
+2958,1.0,1.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,P1,D-R,1.0,1.0,1.0,no difference detected
+2958,1.0,1.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,P1,D-C,1.0,1.0,1.0,no difference detected
+2967,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,P2,D-R,0.0010091743886204126,0.0010091743886204126,1.0,no difference detected
+2967,0.0,1.0,-1.0,-1.0,-1.0,0.0,0,2967,primary,U-S,P2,D-C,0.0010091743886204126,1.0,0.0,difference demonstrated
+3000,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,P3,D-R,0.0009980790119965867,0.0009980790119965867,1.0,no difference detected
+3000,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,P3,D-C,0.0009980790119965867,0.0009980790119965867,1.0,no difference detected
+2973,0.0,0.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,F1,D-R,0.0010071387356871185,0.0010071387356871185,1.0,no difference detected
+2973,0.0,1.0,-1.0,-1.0,-1.0,0.0,0,2973,primary,U-S,F1,D-C,0.0010071387356871185,1.0,0.0,difference demonstrated
+2973,1.0,1.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,F2,D-R,1.0,1.0,1.0,no difference detected
+2973,1.0,1.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,F2,D-C,1.0,1.0,1.0,no difference detected
+2959,1.0,1.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,F3,D-R,1.0,1.0,1.0,no difference detected
+2959,1.0,1.0,0.0,0.0,0.0,1.0,0,0,primary,U-S,F3,D-C,1.0,1.0,1.0,no difference detected
+2961,0.0,1.0,-1.0,-1.0,-1.0,0.0,0,2961,secondary,U-T,S4,D-R,0.0010112182872403079,1.0,0.0,difference demonstrated
+2961,0.0,0.0,0.0,0.0,0.0,1.0,0,0,secondary,U-T,S4,D-C,0.0010112182872403079,0.0010112182872403079,1.0,no difference detected
+3000,0.0,1.0,-1.0,-1.0,-1.0,0.0,0,3000,secondary,U-T,P3,D-R,0.0009980790119965867,1.0,0.0,difference demonstrated
+3000,0.0,0.0,0.0,0.0,0.0,1.0,0,0,secondary,U-T,P3,D-C,0.0009980790119965867,0.0009980790119965867,1.0,no difference detected

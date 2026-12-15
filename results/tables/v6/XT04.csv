@@ -1,0 +1,17 @@
+upload delay (h),comparator,SAR correct (%),comparator correct (%),diff (pp),SAR-only / comparator-only,p (Holm)
+0,Naive (no dedup),100.0,82.4,17.6,527 / 0,2.3e-158
+0,Event-idempotent,100.0,82.4,17.6,527 / 0,2.3e-158
+0,No revocation adjudication,100.0,82.4,17.6,527 / 0,2.3e-158
+0,Revocation checked at upload,100.0,100.0,0.0,0 / 0,1
+1,Naive (no dedup),100.0,82.4,17.6,529 / 0,9.1e-159
+1,Event-idempotent,100.0,82.4,17.6,529 / 0,9.1e-159
+1,No revocation adjudication,100.0,82.4,17.6,529 / 0,9.1e-159
+1,Revocation checked at upload,100.0,95.9,4.1,124 / 0,1.9e-37
+24,Naive (no dedup),100.0,81.7,18.3,549 / 0,1.2e-164
+24,Event-idempotent,100.0,81.7,18.3,549 / 0,1.2e-164
+24,No revocation adjudication,100.0,81.7,18.3,549 / 0,1.2e-164
+24,Revocation checked at upload,100.0,43.2,56.8,1705 / 0,0
+72,Naive (no dedup),100.0,81.4,18.6,559 / 0,1.5e-167
+72,Event-idempotent,100.0,81.4,18.6,559 / 0,1.5e-167
+72,No revocation adjudication,100.0,81.4,18.6,559 / 0,1.5e-167
+72,Revocation checked at upload,100.0,21.1,78.9,2368 / 0,0

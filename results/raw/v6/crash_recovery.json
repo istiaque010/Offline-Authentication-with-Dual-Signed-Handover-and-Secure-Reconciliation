@@ -1,0 +1,14 @@
+{
+  "per_event": {
+    "trials": 100,
+    "process_crashes_observed": 100,
+    "recovered_exactly_once": 100
+  },
+  "batch": {
+    "trials": 30,
+    "batch_size": 50,
+    "process_crashes_observed": 30,
+    "no_partial_batch_visible": 30,
+    "recovered_exactly_once": 30
+  }
+}

@@ -1,0 +1,5 @@
+system,"weights (f, v, d, c, f*v)",status-age limit (min),step-up / defer,fixed step-up rule,val UAR (bound),val exposure (bound),val LDSR
+PROPOSED (FARE v0.2),"[0.4, 0.5, 0.0, 0.1, 0.0]",240,0.3 / 0.45,—,3.6 (4.9),8.2 (9.9),33.5
+B3F,—,225,—,always,2.7 (3.9),7.7 (9.3),27.3
+B3,—,30,—,—,3.1 (4.3),0.3 (0.8),7.0
+PROPOSED v0.1 (frozen),"[0.2, 0.8, 0.0, 0.0]",480,0.15 / 0.6,—,4.9,—,49.4

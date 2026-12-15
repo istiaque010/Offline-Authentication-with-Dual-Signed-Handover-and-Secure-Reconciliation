@@ -1,0 +1,16 @@
+{
+  "race": {
+    "packages": 50,
+    "processes": 4,
+    "submissions": 200,
+    "accepted": 50,
+    "disputed": 150,
+    "packages_with_exactly_one_fulfillment": 50,
+    "packages_with_double_fulfillment": 0
+  },
+  "crash": {
+    "trials": 5,
+    "process_crashes_observed": 5,
+    "recovered_exactly_once": 5
+  }
+}

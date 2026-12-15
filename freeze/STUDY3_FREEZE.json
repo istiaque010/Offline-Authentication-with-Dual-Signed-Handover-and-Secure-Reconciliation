@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-11-04T00:54:17Z",
+  "freshness": {
+    "prior_seeds_checked": 4303,
+    "study3_seeds": 280,
+    "overlap": []
+  },
+  "sha256": {
+    "docs/plans/STUDY3_DUAL_SIGNATURE_AND_RECONCILIATION_ORACLE.md": "8fcaf4a6301894b8ad41f256efddf032e760091ce55bbf3e2552f188c1e6f614",
+    "docs/plans/STUDY3_ORACLE_SEMANTICS.md": "f46a0fd705db1979f874516146559d055bb5bf8bc05361d803fb46f9d4857572",
+    "config/study3_v7.yaml": "99cc7c2b0a28f95bad0a3a883cf964526a3603b1498f484926ac45a3d9615088",
+    "scripts/run_study3.py": "ae4bf616b6e691ceaa54dfdd84d2d47d275d645bfd8144390de52e0781b5ecbf",
+    "src/offline_delivery/actors/server.py": "5370c00940db895b59b3c5e165fbc46746428759b9a455aec9da51ac401f1f1c",
+    "src/offline_delivery/protocol/dshr.py": "6e2ecad0377ad6af7bf4adb2b6ed759ff62c0a8fd5ce330d6933d00167808064",
+    "src/offline_delivery/experiments/v7a.py": "7f4b892f90c4caf34b49f9bf588ba9bc26db7067a2a83602f8cf4808b060ae20",
+    "src/offline_delivery/experiments/attribution_v7a.py": "340ab0f2beb43712b7e7f4d5ca8fc5999d1c1a611540a6c44383be7c492f4a1a",
+    "src/offline_delivery/experiments/v7b.py": "75dc488909d80d60143a3ac199597a6041f97263217618d11fb083d089c42c21",
+    "src/offline_delivery/experiments/v7b_histories.py": "18f43fb07a248dd3d5ac3b0e31f3a0d342d7f9f6d53e3d77847ec61286ce3c19",
+    "src/offline_delivery/experiments/oracle_v7b.py": "d1e293e269d82b721e05542161621373ff2b98fac73de5836dda44098ae9153a",
+    "src/offline_delivery/experiments/analysis_v7.py": "96f8277a04458f528ee1d7b4aadbab6a1f484b9d90916ffad002793d8f1aa6f9"
+  }
+}

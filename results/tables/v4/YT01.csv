@@ -1,0 +1,4 @@
+system,assurance floor,weights f/v/d/c,status-age limit (h),step-up / defer,source
+Proposed v0.4 (mandatory floor),all,0.5/0.4/0.1/0,8,0 / 0.35,v3 variant 'floor forced: all'
+Proposed v0.3 (conditional floor),uv_available,0.4/0.5/0.1/0,3,0.4 / 0.75,v3 primary-cell calibration
+B3F Fixed freshness + always step-up,— (fixed rule: always step-up),—,3.75,—,v3 primary-cell calibration

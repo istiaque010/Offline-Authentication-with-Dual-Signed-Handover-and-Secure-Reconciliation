@@ -1,0 +1,5 @@
+signature: Ed25519 (pure, RFC 8032) via cryptography
+hash: SHA-256
+signing_convention: "TAG || 0x00 || canonical_cbor(obj)  or  TAG || 0x00 || SHA256(canonical_cbor(list))"
+canonical_profile: OD-CBOR-1
+nonce_bytes: 16

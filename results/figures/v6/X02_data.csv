@@ -1,0 +1,67 @@
+row,system,rate,ci_low,ci_high,n
+authorization: forged,B1,0.0,0.0,0.004493767564799269,851
+authorization: forged,B2,0.0,0.0,0.004493767564799269,851
+authorization: forged,B3,0.0,0.0,0.004493767564799269,851
+authorization: forged,B3F,0.0,0.0,0.004493767564799269,851
+authorization: forged,FARE_v03,0.0,0.0,0.004493767564799269,851
+authorization: forged,FARE,0.0,0.0,0.004493767564799269,851
+authorization: impersonation,B1,1.0,0.9957214508386147,1.0,894
+authorization: impersonation,B2,0.0,0.0,0.004278549161385177,894
+authorization: impersonation,B3,0.0,0.0,0.004278549161385177,894
+authorization: impersonation,B3F,0.0,0.0,0.004278549161385177,894
+authorization: impersonation,FARE_v03,0.0,0.0,0.004278549161385177,894
+authorization: impersonation,FARE,0.0,0.0,0.004278549161385177,894
+authorization: replay,B1,1.0,0.9954584174367025,1.0,842
+authorization: replay,B2,0.0,0.0,0.00454158256329743,842
+authorization: replay,B3,0.0,0.0,0.00454158256329743,842
+authorization: replay,B3F,0.0,0.0,0.00454158256329743,842
+authorization: replay,FARE_v03,0.0,0.0,0.00454158256329743,842
+authorization: replay,FARE,0.0,0.0,0.00454158256329743,842
+authorization: substitution,B1,0.0,0.0,0.0044728381254078835,855
+authorization: substitution,B2,0.0,0.0,0.0044728381254078835,855
+authorization: substitution,B3,0.0,0.0,0.0044728381254078835,855
+authorization: substitution,B3F,0.0,0.0,0.0044728381254078835,855
+authorization: substitution,FARE_v03,0.0,0.0,0.0044728381254078835,855
+authorization: substitution,FARE,0.0,0.0,0.0044728381254078835,855
+authorization: relay,B1,1.0,0.9956189813083647,1.0,873
+authorization: relay,B2,1.0,0.9956189813083647,1.0,873
+authorization: relay,B3,0.07331042382588775,0.057826853496476045,0.09253266417278883,873
+authorization: relay,B3F,0.28751431844215347,0.2584732763274517,0.3184171680420748,873
+authorization: relay,FARE_v03,0.293241695303551,0.26400134642939227,0.32429366817276156,873
+authorization: relay,FARE,0.2268041237113402,0.2002574325476299,0.255744567356047,873
+authorization: compromise,B1,0.9933184855233853,0.9855000097631219,0.9969343098550854,898
+authorization: compromise,B2,0.9933184855233853,0.9855000097631219,0.9969343098550854,898
+authorization: compromise,B3,0.0556792873051225,0.04248725936845011,0.07265654756684416,898
+authorization: compromise,B3F,0.036748329621380846,0.02628479943943364,0.051158367691098716,898
+authorization: compromise,FARE_v03,0.0779510022271715,0.062159346416893135,0.09733815440635629,898
+authorization: compromise,FARE,0.03229398663697105,0.022577874233963055,0.04599455411897828,898
+courier: aborted handover claim,B1,1.0,0.9963179161031341,1.0,1000
+courier: aborted handover claim,B2,1.0,0.9963179161031341,1.0,1000
+courier: aborted handover claim,B3,0.0,0.0,0.0036820838968656716,1000
+courier: aborted handover claim,B3F,0.0,0.0,0.0036820838968656716,1000
+courier: aborted handover claim,FARE,0.0,0.0,0.003700552553277981,995
+courier: aborted handover claim,FARE_v03,0.0,0.0,0.0036820838968656716,1000
+courier: fabricated no interaction,B1,1.0,0.9963179161031341,1.0,1000
+courier: fabricated no interaction,B2,0.0,0.0,0.0036820838968656716,1000
+courier: fabricated no interaction,B3,0.0,0.0,0.0036820838968656716,1000
+courier: fabricated no interaction,B3F,0.0,0.0,0.0036820838968656716,1000
+courier: fabricated no interaction,FARE,0.0,0.0,0.0037154614106355006,991
+courier: fabricated no interaction,FARE_v03,0.0,0.0,0.0036820838968656716,1000
+courier: forged recipient ack,B1,1.0,0.9963179161031341,1.0,1000
+courier: forged recipient ack,B2,1.0,0.9963179161031341,1.0,1000
+courier: forged recipient ack,B3,0.0,0.0,0.0036820838968656716,1000
+courier: forged recipient ack,B3F,0.0,0.0,0.0036820838968656716,1000
+courier: forged recipient ack,FARE,0.0,0.0,0.0037154614106355006,991
+courier: forged recipient ack,FARE_v03,0.0,0.0,0.0036820838968656716,1000
+courier: post signature tamper,B1,1.0,0.9963179161031341,1.0,1000
+courier: post signature tamper,B2,1.0,0.9963179161031341,1.0,1000
+courier: post signature tamper,B3,0.0,0.0,0.0036820838968656716,1000
+courier: post signature tamper,B3F,0.0,0.0,0.0036820838968656716,1000
+courier: post signature tamper,FARE,0.0,0.0,0.003734267270260922,986
+courier: post signature tamper,FARE_v03,0.0,0.0,0.0036820838968656716,1000
+courier: record transplant,B1,1.0,0.9963179161031341,1.0,1000
+courier: record transplant,B2,1.0,0.9963179161031341,1.0,1000
+courier: record transplant,B3,0.0,0.0,0.0036820838968656716,1000
+courier: record transplant,B3F,0.0,0.0,0.0036820838968656716,1000
+courier: record transplant,FARE,0.0,0.0,0.0037494495830859825,982
+courier: record transplant,FARE_v03,0.0,0.0,0.0036820838968656716,1000

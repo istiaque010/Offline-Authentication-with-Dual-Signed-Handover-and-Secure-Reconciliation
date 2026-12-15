@@ -1,0 +1,333 @@
+{
+  "stage": "v3",
+  "config_hash": "3bd230aee3f80b1c0ad18f109f25b9fc35ed26a929882f41e14211c823326238",
+  "artifacts": [
+    {
+      "artifact_id": "W01",
+      "kind": "figure",
+      "research_question": "RQ2/RQ3",
+      "independent_variables": "key-compromise budget kappa; tau x eps at primary kappa",
+      "dependent_variables": "test LDSR vs KC acceptance",
+      "aggregation": "Wilson 95% CI; operating points selected on validation",
+      "source_description": "test replay of explore evidence",
+      "source_files": {
+        "results\\processed\\v3\\tradeoff_v3.csv": "7044f8ae1b0a542fa3385a1df2f3caea1ca0e23142a84bb7cfaf9b42304cacf4"
+      },
+      "statistical_method": "Wilson 95% CI; operating points selected on validation",
+      "unique_insight": "what the key-compromise constraint costs in availability, vs B3F",
+      "overlap_with": "WT02 reports executed primary-cell rates; W01 replayed kappa and tau x eps sweeps",
+      "output_paths": [
+        "results\\figures\\v3\\W01.png",
+        "results\\figures\\v3\\W01.pdf",
+        "results\\figures\\v3\\W01_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "W02",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "recipient device class",
+      "dependent_variables": "key-compromise acceptance (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "confirmatory KC test execution",
+      "source_files": {
+        "results\\processed\\v3\\metrics_v3.csv": "7b77e0ea9ea71508bb6218603c9dc7e92757dcda76059581f5d8ad441dfdd70c"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "where residual key-compromise risk lies (software-only devices)",
+      "overlap_with": "WT02 reports pooled KC acceptance only; the per-device breakdown appears only in W02",
+      "output_paths": [
+        "results\\figures\\v3\\W02.png",
+        "results\\figures\\v3\\W02.pdf",
+        "results\\figures\\v3\\W02_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "W03",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "P(second factor usable | key stolen)",
+      "dependent_variables": "UAR under key compromise (%)",
+      "aggregation": "Wilson 95% CI (pooled over bypass levels)",
+      "source_description": "designed CORR set (executed)",
+      "source_files": {
+        "results\\processed\\v3\\corr_v3.csv": "ae5f4e6ded79ea32e4b794f6867b580ad00f9ea499ec729e89eec4499863efc1"
+      },
+      "statistical_method": "Wilson 95% CI (pooled over bypass levels)",
+      "unique_insight": "correlated compromise: v0.3 vs v0.2 vs B3F",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\figures\\v3\\W03.png",
+        "results\\figures\\v3\\W03.pdf",
+        "results\\figures\\v3\\W03_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "W04",
+      "kind": "figure",
+      "research_question": "RQ1/RQ2",
+      "independent_variables": "outage duration (h)",
+      "dependent_variables": "LDSR, UAR, KC acceptance (%)",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "confirmatory test execution",
+      "source_files": {
+        "results\\processed\\v3\\outage_v3.csv": "b111dac629a40191b086404903f690edc0e4207575c81736e8c5d2495651307c"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "security and availability vs outage length",
+      "overlap_with": "WT02 pools outage levels; W04 resolves them",
+      "output_paths": [
+        "results\\figures\\v3\\W04.png",
+        "results\\figures\\v3\\W04.pdf",
+        "results\\figures\\v3\\W04_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "W05",
+      "kind": "figure",
+      "research_question": "RQ2",
+      "independent_variables": "hypothesis / threat-model condition",
+      "dependent_variables": "paired differences v0.3 - comparator (pp)",
+      "aggregation": "paired bootstrap 95% CI",
+      "source_description": "confirmatory execution + sensitivity sets (frozen policies)",
+      "source_files": {
+        "results\\processed\\v3\\hypothesis_tests_v3.csv": "7c0d9e2317aeac03dc94d51f713c9ea62f6802cbf58d952b2fbde607436b9ff0",
+        "results\\processed\\v3\\sensitivity_diff_v3.csv": "7e8215f06328d5caa8bc4db568f698ceb070716279a72120f8f33f604313deee"
+      },
+      "statistical_method": "paired bootstrap 95% CI",
+      "unique_insight": "inference and robustness",
+      "overlap_with": "WT03 lists the confirmatory tests numerically; W05 adds the sensitivity differences",
+      "output_paths": [
+        "results\\figures\\v3\\W05.png",
+        "results\\figures\\v3\\W05.pdf",
+        "results\\figures\\v3\\W05_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "W06",
+      "kind": "figure",
+      "research_question": "RQ3",
+      "independent_variables": "pre-specified variant",
+      "dependent_variables": "test LDSR vs KC acceptance",
+      "aggregation": "Wilson 95% CI",
+      "source_description": "test replay, each variant calibrated",
+      "source_files": {
+        "results\\processed\\v3\\variants_v3.csv": "699a88ed63c40b6ef1ea91b76a3e835a4d46d45e22a0ffd2a7e3da3c49b1a349"
+      },
+      "statistical_method": "Wilson 95% CI",
+      "unique_insight": "mandatory vs conditional floor vs score-only; f*v usefulness",
+      "overlap_with": "WT04 lists variant configurations and paired differences; W06 absolute rates",
+      "output_paths": [
+        "results\\figures\\v3\\W06.png",
+        "results\\figures\\v3\\W06.pdf",
+        "results\\figures\\v3\\W06_data.csv"
+      ]
+    },
+    {
+      "artifact_id": "WT01",
+      "kind": "table",
+      "research_question": "RQ3",
+      "independent_variables": "calibrated operating points (v0.3)",
+      "dependent_variables": [
+        "system",
+        "assurance floor",
+        "weights (f, v, d, c, f*v)",
+        "status-age limit (min)",
+        "step-up / defer",
+        "fixed step-up rule",
+        "val UAR (bound)",
+        "val exposure (bound)",
+        "val KC (bound)",
+        "val LDSR"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v3\\calibration.json": "cbc314488c010f8e83024bd4d91c4f0f0a725a406608e6cb6404cff6687e8c87"
+      },
+      "statistical_method": "validation selection",
+      "unique_insight": "policy specification incl. validation bounds",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v3\\WT01.csv",
+        "results\\tables\\v3\\WT01.md",
+        "results\\tables\\v3\\WT01.tex"
+      ]
+    },
+    {
+      "artifact_id": "WT02",
+      "kind": "table",
+      "research_question": "RQ1/RQ2/RQ3",
+      "independent_variables": "systems incl. frozen v0.2",
+      "dependent_variables": [
+        "system",
+        "LDSR",
+        "LDSR UV devices",
+        "LDSR software devices",
+        "UAR",
+        "revocation exposure",
+        "KC acceptance"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v3\\metrics_v3.csv": "7b77e0ea9ea71508bb6218603c9dc7e92757dcda76059581f5d8ad441dfdd70c"
+      },
+      "statistical_method": "Wilson 95 % CI",
+      "unique_insight": "v0.2 vs v0.3 vs baselines (executed), incl. device breakdown",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v3\\WT02.csv",
+        "results\\tables\\v3\\WT02.md",
+        "results\\tables\\v3\\WT02.tex"
+      ]
+    },
+    {
+      "artifact_id": "WT03",
+      "kind": "table",
+      "research_question": "RQ2",
+      "independent_variables": "hypothesis tests (v0.3)",
+      "dependent_variables": [
+        "hypothesis",
+        "family",
+        "comparison",
+        "cell",
+        "PROPOSED_rate",
+        "comparator_rate",
+        "effect_pp",
+        "ci95_low_pp",
+        "ci95_high_pp",
+        "p_value",
+        "p_holm",
+        "discordant_first_only",
+        "discordant_second_only",
+        "n"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v3\\hypothesis_tests_v3.csv": "7c0d9e2317aeac03dc94d51f713c9ea62f6802cbf58d952b2fbde607436b9ff0"
+      },
+      "statistical_method": "paired bootstrap + McNemar + Holm",
+      "unique_insight": "inference with Holm correction",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v3\\WT03.csv",
+        "results\\tables\\v3\\WT03.md",
+        "results\\tables\\v3\\WT03.tex"
+      ]
+    },
+    {
+      "artifact_id": "WT04",
+      "kind": "table",
+      "research_question": "RQ3",
+      "independent_variables": "v0.3 variants",
+      "dependent_variables": [
+        "variant",
+        "feasible",
+        "assurance_floor",
+        "weights",
+        "max_age_s",
+        "step_up",
+        "defer",
+        "test_UAR",
+        "test_EXP",
+        "test_KC_uv",
+        "test_KC_software",
+        "LDSR_diff_vs_v03_pp",
+        "LDSR_ci_low_pp",
+        "LDSR_ci_high_pp",
+        "LDSR_p_holm",
+        "KC_diff_vs_v03_pp",
+        "KC_ci_low_pp",
+        "KC_ci_high_pp",
+        "KC_p_holm"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v3\\variants_v3.csv": "699a88ed63c40b6ef1ea91b76a3e835a4d46d45e22a0ffd2a7e3da3c49b1a349",
+        "results\\processed\\v3\\stale_value_decision.json": "ad453667d3646a984b043ddd25e43496f5363730aab944c366cb90413a2060ac"
+      },
+      "statistical_method": "paired bootstrap + McNemar + Holm (variant family)",
+      "unique_insight": "contribution of floor type, f*v, kappa constraint",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v3\\WT04.csv",
+        "results\\tables\\v3\\WT04.md",
+        "results\\tables\\v3\\WT04.tex"
+      ]
+    },
+    {
+      "artifact_id": "WT05",
+      "kind": "table",
+      "research_question": "RQ2",
+      "independent_variables": "sensitivity conditions x systems (v0.3)",
+      "dependent_variables": [
+        "condition",
+        "B3",
+        "B3F",
+        "PROPOSED_v02",
+        "PROPOSED"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v3\\sensitivity_v3.csv": "984e6cdc553e9ae262e9dd53b9f74aac5a8779a20f5d6e54cac56629bf847b2a"
+      },
+      "statistical_method": "rates; CIs in sensitivity_v3.csv",
+      "unique_insight": "absolute rates (complements W05 differences)",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v3\\WT05.csv",
+        "results\\tables\\v3\\WT05.md",
+        "results\\tables\\v3\\WT05.tex"
+      ]
+    },
+    {
+      "artifact_id": "WT06",
+      "kind": "table",
+      "research_question": "RQ1",
+      "independent_variables": "scenario families x systems (v0.3)",
+      "dependent_variables": [
+        "family",
+        "B3",
+        "B3F",
+        "PROPOSED"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "results\\processed\\v3\\scenario_matrix_long.csv": "7d2cedd1288e35326188ca02c3c8fbf8ccf4c363665df5040977c4971123abf7"
+      },
+      "statistical_method": "counts",
+      "unique_insight": "real-QR property verdicts",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v3\\WT06.csv",
+        "results\\tables\\v3\\WT06.md",
+        "results\\tables\\v3\\WT06.tex"
+      ]
+    },
+    {
+      "artifact_id": "WT07",
+      "kind": "table",
+      "research_question": "General",
+      "independent_variables": "assumptions register (v0.3)",
+      "dependent_variables": [
+        "parameter",
+        "value",
+        "kind",
+        "varied in"
+      ],
+      "aggregation": "see table notes",
+      "source_files": {
+        "config\\scenarios.yaml": "e1a81caede144d47235bfe20c1a02fedf081a6965549bf02b2106a6dd88c14dc",
+        "config\\workload.yaml": "75d6a02b5a640f14caa78d3a068cd61144394b91002d715fb5cbf0b205765184",
+        "config\\experiment_plan.yaml": "eab47deeb6586bb209a6a3bd87b5227f258357ba0908469f3ceb6ad2d5c0d78f"
+      },
+      "statistical_method": "configuration",
+      "unique_insight": "synthetic inputs vs measured outputs",
+      "overlap_with": "none",
+      "output_paths": [
+        "results\\tables\\v3\\WT07.csv",
+        "results\\tables\\v3\\WT07.md",
+        "results\\tables\\v3\\WT07.tex"
+      ]
+    }
+  ]
+}

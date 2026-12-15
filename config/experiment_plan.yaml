@@ -1,0 +1,193 @@
+# Pre-registered analysis plan (fixed before main-stage execution).
+splits: {train: 0.4, validation: 0.2, test: 0.4}
+primary_hypothesis: "Frontier LDSR(PROPOSED) - LDSR(B3) > 0 at test UAR <= tau_primary, frontier re-maximised per bootstrap resample. Key secondary: same vs B3F (fixed freshness + identical signed value step-up rule) isolating FARE adaptivity. Secondary: validation-selected operating points. Revised after pilot, before main (DECISIONS D-16)."
+tau_primary: 0.05
+tau_secondary: [0.02, 0.10]
+alpha: 0.05
+multiplicity: holm
+bootstrap_resamples: 2000
+calibration:
+  weight_grid_step: 0.1
+  threshold_grid: [0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.01]
+  top_k_weight_vectors: 10
+stages:
+  debug: {cases: 200, seeds: [11], transport: bypass, qr_subsample_per_family: 0}
+  pilot: {cases: 2000, seeds: [101, 102], transport: bypass, qr_subsample_per_family: 5}
+  main: {cases: 20000, seeds: [1001, 1002, 1003], transport: bypass, qr_subsample_per_family: 10}
+  v2: {cases: 20000, seeds: [1001, 1002, 1003], transport: bypass, qr_subsample_per_family: 10}   # same mix as main (v0.1)
+  v3: {cases: 20000, seeds: [1001, 1002, 1003], transport: bypass, qr_subsample_per_family: 10}   # same mix as main (v0.1) and v2
+  v4: {cases: 30000, seeds: [9001, 9002, 9003], transport: bypass, qr_subsample_per_family: 10}   # FRESH seeds, evaluation only (no tuning)
+  v6: {cases: 6000, seeds: [15001], transport: bypass, qr_subsample_per_family: 10}   # scenario evaluation, FRESH seeds, frozen policies
+factorial_f04:
+  fixed_outage_hours: 2
+  fixed_elapsed_minutes: 30
+  cases_per_level: 1500
+  revocation_hazard_per_hour: 0.05   # designed stress setting (operational mix uses 0.004); DECISIONS D-25
+sensitivity:
+  attacker_value_targeting_alpha: [0.0, 1.0, 2.0]
+concurrency_levels: [1, 2, 4, 8, 16]
+concurrency_sessions_per_worker: 40
+sar_queue_sizes: [100, 1000, 10000, 30000, 100000]   # v0.1 stopped at 3e4 (missing indexes, D-31); v0.2 completes 1e5
+sar_batch_size: 500
+sar_batch_sweep: {queued_events: 10000, batch_sizes: [1, 10, 50, 100, 500, 2000]}
+storage_pending_sizes: [0, 100, 500, 1000, 2000, 5000]
+
+# ---------------------------------------------------------------------------------------
+# v0.2 analysis plan (stage v2). Fixed BEFORE executing stage v2; the v0.1 plan above is
+# unchanged and still describes stages debug/pilot/main. DECISIONS D-27..D-32.
+v2:
+  primary_hypothesis: "At operating points selected on train/validation under BOTH constraints UAR <= 5 % and revocation exposure <= 10 % (one-sided 95 % Wilson upper bounds on validation), PROPOSED (FARE v0.2) authorizes more legitimate offline deliveries (LDSR) than B3F on the same held-out test cases. Paired: stratified case bootstrap 95 % CI + exact McNemar; Holm across the confirmatory family (B3F, B3, PROPOSED-v0.1 comparisons at the primary cell)."
+  tau_primary: 0.05
+  eps_primary: 0.10
+  tau_grid: [0.02, 0.05, 0.10]
+  eps_grid: [0.05, 0.10, 0.20, 0.35, 0.50, 1.0]   # 1.0 = no exposure constraint (v0.1 objective)
+  constraint_bound: wilson_upper_95   # feasibility on validation uses one-sided 95 % Wilson upper bounds (D-29); 'point' = v0.1 rule
+  max_age_grid_s: [1800, 3600, 7200, 10800, 14400, 21600, 28800]   # FARE signed status-age limit is now calibrated
+  weight_grid_step: 0.1        # 5-feature simplex (freshness, value, device, context, staleness x value)
+  top_k_weight_vectors: 10
+  v01_calibration: results/processed/main/calibration.json   # frozen v0.1 operating point, re-evaluated on v2 test
+  revocation_set: {cases: 40000, seeds: [2001, 2002, 2003, 2004], revocation_hazard_per_hour: 0.05}
+  f04: {fixed_outage_hours: 2, fixed_elapsed_minutes: 30, cases_per_level: 1500, revocation_hazard_per_hour: 0.05}
+  correlated_compromise:
+    cases_per_condition: 600
+    device_theft_share: [0.0, 0.25, 0.5, 0.75, 1.0]
+    unlock_bypass_given_theft: [0.3, 1.0]
+    uv_given_remote_exfiltration: 0.02
+  sensitivity:
+    cases_per_condition: 6000
+    seed_base: 3001
+    conditions:           # overrides of config/scenarios.yaml; policies are FROZEN (calibrated on the base mix)
+      base: {}
+      attack_rate_0.05: {attack_rate: 0.05}
+      attack_rate_0.10: {attack_rate: 0.10}
+      attack_rate_0.40: {attack_rate: 0.40}
+      mix_compromise_heavy: {attack_mix: {forged: 0.05, impersonation: 0.05, replay: 0.05, substitution: 0.05, compromise: 0.70, relay: 0.10}}
+      mix_relay_heavy: {attack_mix: {forged: 0.10, impersonation: 0.10, replay: 0.10, substitution: 0.10, compromise: 0.10, relay: 0.50}}
+      mix_no_compromise: {attack_mix: {forged: 0.25, impersonation: 0.25, replay: 0.20, substitution: 0.20, compromise: 0.0, relay: 0.10}}
+      revocation_0.001: {revocation: {hazard_per_hour: 0.001}}
+      revocation_0.02: {revocation: {hazard_per_hour: 0.02}}
+      revocation_0.05: {revocation: {hazard_per_hour: 0.05}}
+      correlated_compromise: {compromise_model: {mode: correlated}}
+      alpha_0: {attacker_value_targeting_alpha: 0.0}
+      alpha_2: {attacker_value_targeting_alpha: 2.0}
+      outage_0.5h: {outage_hours: [0.5]}
+      outage_2h: {outage_hours: [2]}
+      outage_8h: {outage_hours: [8]}
+      outage_24h: {outage_hours: [24]}
+v3:
+  # Fixed BEFORE stage v3 ran (DECISIONS D-34..D-37). Motivated by v0.2 findings (CORR, alpha_0); the new
+  # key-compromise set KC has fresh seeds and was not inspected before this plan was written.
+  primary_cell: {tau: 0.05, eps: 0.10, kappa: 0.10}   # kappa chosen a priori, same order as tau/eps (as eps in D-27)
+  confirmatory:   # executed decisions on held-out TEST, paired by case; stratified bootstrap 95 % CI + exact McNemar; Holm over H1-H4
+    H1: "KC-test UAR: PROPOSED(v0.3) - PROPOSED_v02  (primary security question: does v0.3 reduce key-compromise acceptance?)"
+    H2: "MIX-test LDSR: PROPOSED(v0.3) - B3F(v0.3 calibration)  (primary comparator; two-sided)"
+    H3: "MIX-test LDSR: PROPOSED(v0.3) - PROPOSED_v02  (availability cost of the added protection)"
+    H4: "KC-test UAR: PROPOSED(v0.3) - B3F(v0.3 calibration)"
+  constraint_bound: wilson_upper_95
+  kappa_grid: [0.05, 0.10, 0.20, 0.35, 1.0]          # swept at the primary (tau, eps); 1.0 = no key-compromise constraint
+  tau_grid: [0.02, 0.05, 0.10]                        # (tau, eps) grid swept at the primary kappa
+  eps_grid: [0.05, 0.10, 0.20, 0.35, 1.0]
+  assurance_floors: [none, uv_available, all]         # signed policy rule; calibrated (PROPOSED) or forced (variants)
+  features: [freshness, value, device, context]       # primary v0.3: staleness x value REMOVED from the claimed model (D-36)
+  weight_grid_step: 0.1
+  top_k_weight_vectors: 10
+  max_age_grid_s: [1800, 3600, 7200, 10800, 14400, 21600, 28800]
+  stale_value_rule: "f*v stays in the claimed contribution only if the 5-feature variant selects w_fv > 0 at the primary cell AND its test LDSR exceeds the 4-feature PROPOSED with Holm-adjusted p < 0.05 (secondary family); otherwise it is reported as not useful"
+  v02_calibration: results/processed/v2/calibration.json   # frozen v0.2 operating points (PROPOSED and B3F), re-executed
+  key_compromise_set:   # KC: every attempt is a primary-key compromise, values NOT attacker-targeted (alpha = 0)
+    cases: 30000
+    seeds: [5001, 5002, 5003]
+    overrides: {attack_rate: 1.0, attack_mix: {forged: 0.0, impersonation: 0.0, replay: 0.0, substitution: 0.0, compromise: 1.0, relay: 0.0}, attacker_value_targeting_alpha: 0.0}
+    # uv compromise: operational independent model (P = 0.10); correlation is evaluated on CORR (held out)
+  sensitivity_conditions: [base, outage_0.5h, outage_2h, outage_8h, outage_24h, alpha_0, correlated_compromise, mix_compromise_heavy]
+v4:
+  # v0.4 CONFIRMATORY study of the mandatory assurance floor. Fixed and committed BEFORE any v0.4 code ran
+  # (DECISIONS D-39..D-42). The floor=all configuration was identified as EXPLORATORY after inspecting
+  # v0.3 test results; v0.4 tests it on FRESH cases that played no part in selection or tuning.
+  # NO calibration happens in stage v4: every parameter below is frozen; every v4 case is an evaluation case.
+  frozen_from: results/processed/v3/calibration.json   # code asserts these literals equal the stored v0.3 selections
+  frozen_policies:
+    PROPOSED_v04:   # v3 variant "floor forced: all" (selected on v0.3 train/validation at tau 5 %, eps 10 %, kappa 10 %)
+      {weights: [0.5, 0.4, 0.1, 0.0, 0.0], assurance_floor: all, max_age_s: 28800, step_up: 0.0, defer: 0.35, step_up_floor_krw: 500000}
+    PROPOSED_v03:   # v0.3 confirmatory policy (floor calibrated -> uv_available)
+      {weights: [0.4, 0.5, 0.1, 0.0, 0.0], assurance_floor: uv_available, max_age_s: 10800, step_up: 0.4, defer: 0.75, step_up_floor_krw: 500000}
+    B3F:            # v0.3 B3F calibration (rule always), primary comparator
+      {rule: always, max_age_s: 13500}
+  fresh_seeds:      # disjoint from every seed of stages debug/pilot/main/v2/v3 (asserted against all existing manifests)
+    mix: [9001, 9002, 9003]            # 30,000 operational-mix cases (stage v4)
+    rev: {seeds: [9101, 9102], cases: 20000, revocation_hazard_per_hour: 0.05}
+    kc: {seeds: [9201, 9202, 9203], cases: 30000}          # v3 key_compromise_set overrides
+    outage: {levels_h: [0.5, 2, 8, 24], seed_base: 9300, mix_cases: 6000, kc_cases: 3000, rev_cases: 3000}
+                                       # level i: mix seed 9300+10i+1, kc 9300+10i+2, rev 9300+10i+3
+    corr: {seed_base: 9500}            # condition j (v2 correlated_compromise grid order): seed 9500+10j, 600 cases each
+    families: 9007
+  metrics:
+    security_primary: "KC acceptance = P(AUTHORIZED | offline, attack = compromise) on the fresh KC set"
+    availability_primary: "LDSR = P(AUTHORIZED | offline, legitimate) on the fresh MIX set (same definition as v0.3 H2)"
+    guardrails: "UAR = P(AUTHORIZED | offline, unauthorized) on fresh MIX; revocation exposure = P(AUTHORIZED | offline, revoked-unknown) on fresh REV"
+  ni_margin_pp: 1.0       # non-inferiority margin for KC acceptance and the guardrails (absolute percentage points)
+  alpha: 0.05
+  confirmatory:   # executed decisions, paired by case, stratified (seed) bootstrap B = 2000; Holm over H1-H3
+    H1: "Security non-inferiority: KC(PROPOSED_v04) - KC(B3F) < +1.0 pp. One-sided bootstrap p = P*(diff >= margin)"
+    H2: "Availability: LDSR(PROPOSED_v04) - LDSR(B3F) != 0. Exact McNemar, two-sided; superiority requires effect > 0"
+    H3: "Security vs v0.3: KC(PROPOSED_v04) - KC(PROPOSED_v03) != 0. Exact McNemar, two-sided"
+  guardrail_family: "G1 UAR(v04) - UAR(B3F) < +1.0 pp; G2 exposure(v04) - exposure(B3F) < +1.0 pp; one-sided bootstrap NI, Holm over G1-G2"
+  publication_claim: "'v0.4 gives stolen-key protection non-inferior to B3F while completing more legitimate offline deliveries' is SUPPORTED only if H1 and H2 reject (Holm) with H2 effect > 0 AND G1 and G2 hold; if a guardrail fails the claim must be qualified by it; if H1 or H2 fails it is NOT supported"
+  secondary:      # descriptive, CIs; tests Holm-adjusted within each item
+    S1: "Outage (0.5/2/8/24 h): LDSR, KC and exposure differences v04-B3F and v03-B3F per level. 8 h attribution: legitimate cases discordant between v0.3 and B3F, classified by status-age band (<=3 h, 3-3.75 h, >3.75 h) and v0.3 deferral reason. Mechanism stated a priori: v0.3's signed limit (3 h) is shorter than B3F's (3.75 h)"
+    S2: "Short-outage stolen-key acceptance: KC per outage level per system, Wilson CI, paired diff vs B3F"
+    S3: "kappa bound: KC point estimate and one-sided 95 % Wilson upper bound on fresh KC for v03 and v04 vs kappa = 0.10 (replication of the v0.3 bound)"
+    S4: "Correlated compromise on fresh CORR cases, per condition"
+    S5: "Per-device-class LDSR and KC"
+  checks: "replay of each system's own executed probe rows = its decisions (0 mismatches); S01-S20 with real QR PNG for PROPOSED_v04 and B3F, 0 FAIL; v1-v3 results untouched (hashes recorded)"
+v6:
+  # Scenario-based evaluation (DECISIONS D-48). Fixed and committed BEFORE any v6 run. All policies are FROZEN
+  # (no tuning in v6); every seed is fresh (asserted against all manifests). No scenario is added, removed or
+  # re-parameterised after results are seen; every scenario is reported.
+  systems:      # identical workloads and attacker capabilities for all
+    B1: {system: B1}                                   # bearer token, unsigned record
+    B2: {system: B2}                                   # signed credential + holder proof, unsigned record
+    B3: {system: B3, b3_age_s: 1800}                   # fixed freshness (v0.3 calibration), single-signed receipt
+    B3F: {frozen: B3F}                                 # v0.4 frozen: fixed freshness 3.75 h + always step-up, DSHR
+    FARE_v03: {frozen: PROPOSED_v03}                   # conditional floor, DSHR
+    FARE: {frozen: PROPOSED_v04}                       # mandatory floor (confirmed v0.4), DSHR
+  sar_modes: [naive, idempotent, no_revocation, upload_time_revocation, full]   # full = SAR as specified
+  conditions:
+    normal: {seed: 15001, cases: 6000, overrides: {attack_rate: 0.0, outage_hours: [0.5, 1, 2]}}
+    outage_revocation:            # extended outages x delayed (unknown-offline) revocation, operational attack mix
+      levels_h: [0.5, 2, 8, 24, 72]
+      hazards_per_h: [0.004, 0.05]
+      cases: 4000
+      seed_base: 15100            # level i, hazard j: 15100 + 10i + j
+    stolen_key_by_outage: {levels_h: [0.5, 2, 8, 24, 72], cases: 2000, seed_base: 15200}   # KC overrides (v3)
+    adversarial:                  # attack_rate 1, one attack type per set, alpha 1
+      attacks: [forged, impersonation, replay, substitution, relay, compromise]
+      cases: 2000
+      seed_base: 15300            # attack k: 15301 + k
+    delayed_sync:                 # reconciliation level, UploadFactory, all SAR modes
+      upload_delay_h: [0, 1, 24, 72]
+      packages: 3000
+      hazard_per_h: 0.05
+      handover_elapsed_h: [0, 8]  # uniform after the last status sync
+      seed_base: 15400
+    conflicts:                    # concurrent conflicting claims and duplicate uploads, all SAR modes
+      packages: 1000
+      processes: 4
+      conflicting_sessions: 4
+      duplicate_k: [2, 5]
+      seed: 15501
+    compromised_courier:          # courier holds its own key; per system, identical cases
+      attacks: [aborted_handover_claim, forged_recipient_ack, post_signature_tamper, record_transplant, fabricated_no_interaction]
+      honest_control: true
+      instances: 1000
+      seed_base: 15600            # honest 15600, attack k: 15601 + k
+    crash_recovery: {per_event_trials: 100, batch_trials: 30, batch_size: 50}
+    performance: {sar_queue_events: 10000, repetitions: 3, seed_base: 15701}
+  metrics: [LDSR, UAR, revoked_acceptance, stolen_key_acceptance, undetected_revoked_after_SAR, forged_handover_acceptance,
+            double_fulfilment, correct_adjudication, false_dispute, decision_latency_ms, end_to_end_latency_ms, sar_throughput, storage_bytes]
+  classification:  # per metric and condition, FARE minus comparator, paired by case, bootstrap 95 % CI (B = 2000)
+    better: "CI excludes 0 in FARE's favour AND |diff| >= 1.0 pp"
+    worse: "CI excludes 0 against FARE AND |diff| >= 1.0 pp"
+    similar: "otherwise (reported with its CI)"
+    comparators: [B3F, B3, B2, B1, FARE_v03]
+  multiplicity: "Holm within each condition family; zero-event rates reported with one-sided 95 % Clopper-Pearson bounds"

@@ -1,0 +1,13 @@
+scenario,comparator,full_rate,comparator_rate,diff_pp,p_value,p_holm
+concurrent_conflicting_sessions,naive,0.0,1.0,-100.0,0.0,0.0
+concurrent_conflicting_sessions,idempotent,0.0,1.0,-100.0,0.0,0.0
+concurrent_conflicting_sessions,no_revocation,0.0,0.0,0.0,1.0,1.0
+concurrent_conflicting_sessions,upload_time_revocation,0.0,0.0,0.0,1.0,1.0
+duplicate_uploads_k2,naive,0.0,1.0,-100.0,0.0,0.0
+duplicate_uploads_k2,idempotent,0.0,0.0,0.0,1.0,1.0
+duplicate_uploads_k2,no_revocation,0.0,0.0,0.0,1.0,1.0
+duplicate_uploads_k2,upload_time_revocation,0.0,0.0,0.0,1.0,1.0
+duplicate_uploads_k5,naive,0.0,1.0,-100.0,0.0,0.0
+duplicate_uploads_k5,idempotent,0.0,0.0,0.0,1.0,1.0
+duplicate_uploads_k5,no_revocation,0.0,0.0,0.0,1.0,1.0
+duplicate_uploads_k5,upload_time_revocation,0.0,0.0,0.0,1.0,1.0

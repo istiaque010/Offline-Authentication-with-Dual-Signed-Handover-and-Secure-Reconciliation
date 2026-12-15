@@ -1,0 +1,218 @@
+[
+  {
+    "design": "SAR",
+    "point": "crash_before_event_insert",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "SAR",
+    "point": "crash_before_event_insert",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "SAR",
+    "point": "crash_after_event_insert",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "SAR",
+    "point": "crash_after_event_insert",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "SAR",
+    "point": "crash_before_commit",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "SAR",
+    "point": "crash_before_commit",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT1",
+    "point": "crash_before_event_insert",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT1",
+    "point": "crash_before_event_insert",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT1",
+    "point": "crash_after_event_insert",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT1",
+    "point": "crash_after_event_insert",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT1",
+    "point": "crash_before_commit",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT1",
+    "point": "crash_before_commit",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT2",
+    "point": "crash_before_event_insert",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT2",
+    "point": "crash_before_event_insert",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT2",
+    "point": "crash_after_event_insert",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT2",
+    "point": "crash_after_event_insert",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT2",
+    "point": "crash_before_commit",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT2",
+    "point": "crash_before_commit",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT3",
+    "point": "crash_before_event_insert",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT3",
+    "point": "crash_before_event_insert",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT3",
+    "point": "crash_after_event_insert",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT3",
+    "point": "crash_after_event_insert",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT3",
+    "point": "crash_before_commit",
+    "mode": "per_event",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  },
+  {
+    "design": "ALT3",
+    "point": "crash_before_commit",
+    "mode": "batch",
+    "trials": 10,
+    "crashed": 10,
+    "atomic_after_crash": 10,
+    "recovered_exactly_once": 10
+  }
+]

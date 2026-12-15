@@ -1,0 +1,2401 @@
+component,operation,latency_ms
+OAC,verify issuer signature + decode + schema,0.0961
+OAC,verify issuer signature + decode + schema,0.075
+OAC,verify issuer signature + decode + schema,0.07
+OAC,verify issuer signature + decode + schema,0.0681
+OAC,verify issuer signature + decode + schema,0.0663
+OAC,verify issuer signature + decode + schema,0.0657
+OAC,verify issuer signature + decode + schema,0.0648
+OAC,verify issuer signature + decode + schema,0.0638
+OAC,verify issuer signature + decode + schema,0.0634
+OAC,verify issuer signature + decode + schema,0.0649
+OAC,verify issuer signature + decode + schema,0.0642
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0629
+OAC,verify issuer signature + decode + schema,0.0632
+OAC,verify issuer signature + decode + schema,0.0634
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0641
+OAC,verify issuer signature + decode + schema,0.0633
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0635
+OAC,verify issuer signature + decode + schema,0.0639
+OAC,verify issuer signature + decode + schema,0.0635
+OAC,verify issuer signature + decode + schema,0.0701
+OAC,verify issuer signature + decode + schema,0.0635
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0632
+OAC,verify issuer signature + decode + schema,0.0629
+OAC,verify issuer signature + decode + schema,0.0633
+OAC,verify issuer signature + decode + schema,0.063
+OAC,verify issuer signature + decode + schema,0.0618
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0637
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0631
+OAC,verify issuer signature + decode + schema,0.0668
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.063
+OAC,verify issuer signature + decode + schema,0.0681
+OAC,verify issuer signature + decode + schema,0.065
+OAC,verify issuer signature + decode + schema,0.0641
+OAC,verify issuer signature + decode + schema,0.0639
+OAC,verify issuer signature + decode + schema,0.0634
+OAC,verify issuer signature + decode + schema,0.0632
+OAC,verify issuer signature + decode + schema,0.063
+OAC,verify issuer signature + decode + schema,0.0631
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0634
+OAC,verify issuer signature + decode + schema,0.0636
+OAC,verify issuer signature + decode + schema,0.0632
+OAC,verify issuer signature + decode + schema,0.0631
+OAC,verify issuer signature + decode + schema,0.0631
+OAC,verify issuer signature + decode + schema,0.0631
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0631
+OAC,verify issuer signature + decode + schema,0.063
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.066
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0658
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0635
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.063
+OAC,verify issuer signature + decode + schema,0.0626
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0618
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0618
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0631
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.077
+OAC,verify issuer signature + decode + schema,0.0715
+OAC,verify issuer signature + decode + schema,0.0639
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0716
+OAC,verify issuer signature + decode + schema,0.0675
+OAC,verify issuer signature + decode + schema,0.0638
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0629
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0626
+OAC,verify issuer signature + decode + schema,0.0633
+OAC,verify issuer signature + decode + schema,0.0636
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0651
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0632
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0632
+OAC,verify issuer signature + decode + schema,0.0628
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0618
+OAC,verify issuer signature + decode + schema,0.0629
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0662
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.061
+OAC,verify issuer signature + decode + schema,0.0612
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0611
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0659
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0626
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0633
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0618
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0618
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0609
+OAC,verify issuer signature + decode + schema,0.0656
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0711
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0625
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0632
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0626
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0624
+OAC,verify issuer signature + decode + schema,0.0629
+OAC,verify issuer signature + decode + schema,0.0629
+OAC,verify issuer signature + decode + schema,0.0634
+OAC,verify issuer signature + decode + schema,0.0634
+OAC,verify issuer signature + decode + schema,0.0627
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0651
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0608
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0612
+OAC,verify issuer signature + decode + schema,0.0612
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0615
+OAC,verify issuer signature + decode + schema,0.062
+OAC,verify issuer signature + decode + schema,0.0618
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0611
+OAC,verify issuer signature + decode + schema,0.0608
+OAC,verify issuer signature + decode + schema,0.0623
+OAC,verify issuer signature + decode + schema,0.0622
+OAC,verify issuer signature + decode + schema,0.0612
+OAC,verify issuer signature + decode + schema,0.0613
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0645
+OAC,verify issuer signature + decode + schema,0.0621
+OAC,verify issuer signature + decode + schema,0.0612
+OAC,verify issuer signature + decode + schema,0.0616
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0609
+OAC,verify issuer signature + decode + schema,0.0614
+OAC,verify issuer signature + decode + schema,0.0612
+OAC,verify issuer signature + decode + schema,0.0617
+OAC,verify issuer signature + decode + schema,0.0619
+OAC,verify issuer signature + decode + schema,0.061
+FARE,normalise features + score + level,0.0141
+FARE,normalise features + score + level,0.0052
+FARE,normalise features + score + level,0.0026
+FARE,normalise features + score + level,0.0017
+FARE,normalise features + score + level,0.0016
+FARE,normalise features + score + level,0.0012
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0012
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0012
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0012
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0012
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0012
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0012
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0011
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0012
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0396
+FARE,normalise features + score + level,0.0016
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0008
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.0009
+FARE,normalise features + score + level,0.001
+AOAP,challenge generation (CSPRNG nonce/SID),0.0037
+AOAP,challenge generation (CSPRNG nonce/SID),0.0031
+AOAP,challenge generation (CSPRNG nonce/SID),0.003
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0023
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.0023
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0023
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0018
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0018
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0018
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0018
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0022
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0018
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.002
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,challenge generation (CSPRNG nonce/SID),0.0021
+AOAP,challenge generation (CSPRNG nonce/SID),0.0019
+AOAP,recipient signs challenge digest,0.0231
+AOAP,recipient signs challenge digest,0.0207
+AOAP,recipient signs challenge digest,0.0201
+AOAP,recipient signs challenge digest,0.0196
+AOAP,recipient signs challenge digest,0.0198
+AOAP,recipient signs challenge digest,0.0198
+AOAP,recipient signs challenge digest,0.0197
+AOAP,recipient signs challenge digest,0.0198
+AOAP,recipient signs challenge digest,0.0196
+AOAP,recipient signs challenge digest,0.0198
+AOAP,recipient signs challenge digest,0.0197
+AOAP,recipient signs challenge digest,0.0199
+AOAP,recipient signs challenge digest,0.0197
+AOAP,recipient signs challenge digest,0.0199
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0196
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0218
+AOAP,recipient signs challenge digest,0.0289
+AOAP,recipient signs challenge digest,0.0208
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0232
+AOAP,recipient signs challenge digest,0.0225
+AOAP,recipient signs challenge digest,0.0196
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0189
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0189
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0231
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0188
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0189
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0188
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0188
+AOAP,recipient signs challenge digest,0.0187
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0189
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0188
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0189
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0196
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0188
+AOAP,recipient signs challenge digest,0.0189
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0188
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0195
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.019
+AOAP,recipient signs challenge digest,0.0189
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0191
+AOAP,recipient signs challenge digest,0.0221
+AOAP,recipient signs challenge digest,0.0196
+AOAP,recipient signs challenge digest,0.0193
+AOAP,recipient signs challenge digest,0.0196
+AOAP,recipient signs challenge digest,0.0192
+AOAP,recipient signs challenge digest,0.0194
+AOAP,recipient signs challenge digest,0.0193
+AOAP,courier verifies response,0.0529
+AOAP,courier verifies response,0.0494
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.0486
+AOAP,courier verifies response,0.0485
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.05
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0512
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0488
+AOAP,courier verifies response,0.0489
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0487
+AOAP,courier verifies response,0.0508
+AOAP,courier verifies response,0.0677
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0487
+AOAP,courier verifies response,0.0486
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0524
+AOAP,courier verifies response,0.0485
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0492
+AOAP,courier verifies response,0.0497
+AOAP,courier verifies response,0.0499
+AOAP,courier verifies response,0.0491
+AOAP,courier verifies response,0.0487
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0486
+AOAP,courier verifies response,0.0489
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0485
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0499
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0469
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.047
+AOAP,courier verifies response,0.047
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0469
+AOAP,courier verifies response,0.047
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0469
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.047
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0469
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.047
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0515
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0519
+AOAP,courier verifies response,0.0485
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0487
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.047
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0476
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0513
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0487
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0506
+AOAP,courier verifies response,0.0517
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0489
+AOAP,courier verifies response,0.0488
+AOAP,courier verifies response,0.0488
+AOAP,courier verifies response,0.0485
+AOAP,courier verifies response,0.0486
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.048
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0483
+AOAP,courier verifies response,0.0485
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0484
+AOAP,courier verifies response,0.0486
+AOAP,courier verifies response,0.0513
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0472
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0477
+AOAP,courier verifies response,0.0478
+AOAP,courier verifies response,0.0482
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0481
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0471
+AOAP,courier verifies response,0.0474
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0469
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0473
+AOAP,courier verifies response,0.0479
+AOAP,courier verifies response,0.0475
+AOAP,courier verifies response,0.0472
+DSHR,transcript hash + statement + recipient signature,0.0399
+DSHR,transcript hash + statement + recipient signature,0.0371
+DSHR,transcript hash + statement + recipient signature,0.0349
+DSHR,transcript hash + statement + recipient signature,0.0348
+DSHR,transcript hash + statement + recipient signature,0.0342
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0327
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0371
+DSHR,transcript hash + statement + recipient signature,0.0343
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0328
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.039
+DSHR,transcript hash + statement + recipient signature,0.0529
+DSHR,transcript hash + statement + recipient signature,0.0353
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0339
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0342
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0345
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0364
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0339
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0328
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0328
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0341
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0364
+DSHR,transcript hash + statement + recipient signature,0.0422
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0341
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0327
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0372
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0356
+DSHR,transcript hash + statement + recipient signature,0.0364
+DSHR,transcript hash + statement + recipient signature,0.0341
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0339
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0365
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0348
+DSHR,transcript hash + statement + recipient signature,0.036
+DSHR,transcript hash + statement + recipient signature,0.0345
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0328
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0328
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0328
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0327
+DSHR,transcript hash + statement + recipient signature,0.0324
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0328
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0327
+DSHR,transcript hash + statement + recipient signature,0.034
+DSHR,transcript hash + statement + recipient signature,0.0349
+DSHR,transcript hash + statement + recipient signature,0.0353
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0329
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.037
+DSHR,transcript hash + statement + recipient signature,0.033
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0343
+DSHR,transcript hash + statement + recipient signature,0.0394
+DSHR,transcript hash + statement + recipient signature,0.0349
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0344
+DSHR,transcript hash + statement + recipient signature,0.0346
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0339
+DSHR,transcript hash + statement + recipient signature,0.0345
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0366
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0342
+DSHR,transcript hash + statement + recipient signature,0.0347
+DSHR,transcript hash + statement + recipient signature,0.035
+DSHR,transcript hash + statement + recipient signature,0.0346
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0351
+DSHR,transcript hash + statement + recipient signature,0.0346
+DSHR,transcript hash + statement + recipient signature,0.0356
+DSHR,transcript hash + statement + recipient signature,0.0398
+DSHR,transcript hash + statement + recipient signature,0.0395
+DSHR,transcript hash + statement + recipient signature,0.0356
+DSHR,transcript hash + statement + recipient signature,0.0444
+DSHR,transcript hash + statement + recipient signature,0.0527
+DSHR,transcript hash + statement + recipient signature,0.0532
+DSHR,transcript hash + statement + recipient signature,0.0424
+DSHR,transcript hash + statement + recipient signature,0.0348
+DSHR,transcript hash + statement + recipient signature,0.0342
+DSHR,transcript hash + statement + recipient signature,0.0534
+DSHR,transcript hash + statement + recipient signature,0.049
+DSHR,transcript hash + statement + recipient signature,0.0454
+DSHR,transcript hash + statement + recipient signature,0.0503
+DSHR,transcript hash + statement + recipient signature,0.0409
+DSHR,transcript hash + statement + recipient signature,0.0387
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0445
+DSHR,transcript hash + statement + recipient signature,0.0391
+DSHR,transcript hash + statement + recipient signature,0.0339
+DSHR,transcript hash + statement + recipient signature,0.0331
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0335
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0339
+DSHR,transcript hash + statement + recipient signature,0.0337
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0336
+DSHR,transcript hash + statement + recipient signature,0.0339
+DSHR,transcript hash + statement + recipient signature,0.0366
+DSHR,transcript hash + statement + recipient signature,0.036
+DSHR,transcript hash + statement + recipient signature,0.0334
+DSHR,transcript hash + statement + recipient signature,0.0332
+DSHR,transcript hash + statement + recipient signature,0.0333
+DSHR,transcript hash + statement + recipient signature,0.0486
+DSHR,transcript hash + statement + recipient signature,0.0366
+DSHR,transcript hash + statement + recipient signature,0.0338
+DSHR,transcript hash + statement + recipient signature,0.0344
+DSHR,transcript hash + statement + recipient signature,0.0375
+DSHR,transcript hash + statement + recipient signature,0.0364
+DSHR,transcript hash + statement + recipient signature,0.0389
+DSHR,transcript hash + statement + recipient signature,0.0388
+DSHR,transcript hash + statement + recipient signature,0.0368
+DSHR,transcript hash + statement + recipient signature,0.042
+DSHR,transcript hash + statement + recipient signature,0.0454
+DSHR,courier verifies + countersigns,0.0984
+DSHR,courier verifies + countersigns,0.0797
+DSHR,courier verifies + countersigns,0.0778
+DSHR,courier verifies + countersigns,0.0795
+DSHR,courier verifies + countersigns,0.0887
+DSHR,courier verifies + countersigns,0.0876
+DSHR,courier verifies + countersigns,0.0801
+DSHR,courier verifies + countersigns,0.0981
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0794
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0788
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0778
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0814
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0783
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0784
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0784
+DSHR,courier verifies + countersigns,0.0784
+DSHR,courier verifies + countersigns,0.0786
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0783
+DSHR,courier verifies + countersigns,0.0765
+DSHR,courier verifies + countersigns,0.0825
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.0791
+DSHR,courier verifies + countersigns,0.0793
+DSHR,courier verifies + countersigns,0.079
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.077
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0817
+DSHR,courier verifies + countersigns,0.0762
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0765
+DSHR,courier verifies + countersigns,0.0763
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0764
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0794
+DSHR,courier verifies + countersigns,0.0798
+DSHR,courier verifies + countersigns,0.0797
+DSHR,courier verifies + countersigns,0.0934
+DSHR,courier verifies + countersigns,0.094
+DSHR,courier verifies + countersigns,0.0799
+DSHR,courier verifies + countersigns,0.0802
+DSHR,courier verifies + countersigns,0.0786
+DSHR,courier verifies + countersigns,0.0783
+DSHR,courier verifies + countersigns,0.0787
+DSHR,courier verifies + countersigns,0.0778
+DSHR,courier verifies + countersigns,0.0814
+DSHR,courier verifies + countersigns,0.0764
+DSHR,courier verifies + countersigns,0.077
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0763
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.0778
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.0813
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0778
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0778
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0802
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.0807
+DSHR,courier verifies + countersigns,0.0783
+DSHR,courier verifies + countersigns,0.0783
+DSHR,courier verifies + countersigns,0.0804
+DSHR,courier verifies + countersigns,0.0778
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.077
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0785
+DSHR,courier verifies + countersigns,0.0803
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0766
+DSHR,courier verifies + countersigns,0.0761
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0766
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0762
+DSHR,courier verifies + countersigns,0.0765
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.077
+DSHR,courier verifies + countersigns,0.0766
+DSHR,courier verifies + countersigns,0.0799
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0766
+DSHR,courier verifies + countersigns,0.077
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0786
+DSHR,courier verifies + countersigns,0.0791
+DSHR,courier verifies + countersigns,0.0788
+DSHR,courier verifies + countersigns,0.0793
+DSHR,courier verifies + countersigns,0.0786
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0778
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0798
+DSHR,courier verifies + countersigns,0.0792
+DSHR,courier verifies + countersigns,0.0797
+DSHR,courier verifies + countersigns,0.079
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0798
+DSHR,courier verifies + countersigns,0.076
+DSHR,courier verifies + countersigns,0.0776
+DSHR,courier verifies + countersigns,0.0897
+DSHR,courier verifies + countersigns,0.0896
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0763
+DSHR,courier verifies + countersigns,0.0978
+DSHR,courier verifies + countersigns,0.0829
+DSHR,courier verifies + countersigns,0.0783
+DSHR,courier verifies + countersigns,0.0787
+DSHR,courier verifies + countersigns,0.0782
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0799
+DSHR,courier verifies + countersigns,0.0765
+DSHR,courier verifies + countersigns,0.0765
+DSHR,courier verifies + countersigns,0.0787
+DSHR,courier verifies + countersigns,0.0786
+DSHR,courier verifies + countersigns,0.0786
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0787
+DSHR,courier verifies + countersigns,0.0807
+DSHR,courier verifies + countersigns,0.0791
+DSHR,courier verifies + countersigns,0.0817
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.077
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0765
+DSHR,courier verifies + countersigns,0.0766
+DSHR,courier verifies + countersigns,0.0762
+DSHR,courier verifies + countersigns,0.0764
+DSHR,courier verifies + countersigns,0.0762
+DSHR,courier verifies + countersigns,0.0766
+DSHR,courier verifies + countersigns,0.0766
+DSHR,courier verifies + countersigns,0.0763
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0765
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.077
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0773
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0784
+DSHR,courier verifies + countersigns,0.0794
+DSHR,courier verifies + countersigns,0.0764
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0786
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0784
+DSHR,courier verifies + countersigns,0.0787
+DSHR,courier verifies + countersigns,0.0767
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.0772
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.0789
+DSHR,courier verifies + countersigns,0.0799
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0783
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0791
+DSHR,courier verifies + countersigns,0.0774
+DSHR,courier verifies + countersigns,0.0781
+DSHR,courier verifies + countersigns,0.078
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0769
+DSHR,courier verifies + countersigns,0.0815
+DSHR,courier verifies + countersigns,0.0768
+DSHR,courier verifies + countersigns,0.0771
+DSHR,courier verifies + countersigns,0.0777
+DSHR,courier verifies + countersigns,0.0775
+DSHR,courier verifies + countersigns,0.077
+DSHR,courier verifies + countersigns,0.0779
+DSHR,courier verifies + countersigns,0.0854
+DSHR,courier verifies + countersigns,0.078
+DSHR,verify both signatures (server side),0.1109
+DSHR,verify both signatures (server side),0.1082
+DSHR,verify both signatures (server side),0.1078
+DSHR,verify both signatures (server side),0.1073
+DSHR,verify both signatures (server side),0.1075
+DSHR,verify both signatures (server side),0.1063
+DSHR,verify both signatures (server side),0.1064
+DSHR,verify both signatures (server side),0.1065
+DSHR,verify both signatures (server side),0.1066
+DSHR,verify both signatures (server side),0.1069
+DSHR,verify both signatures (server side),0.1077
+DSHR,verify both signatures (server side),0.1064
+DSHR,verify both signatures (server side),0.1092
+DSHR,verify both signatures (server side),0.1046
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1065
+DSHR,verify both signatures (server side),0.1071
+DSHR,verify both signatures (server side),0.1061
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1067
+DSHR,verify both signatures (server side),0.108
+DSHR,verify both signatures (server side),0.1071
+DSHR,verify both signatures (server side),0.1092
+DSHR,verify both signatures (server side),0.1075
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.1038
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.106
+DSHR,verify both signatures (server side),0.1068
+DSHR,verify both signatures (server side),0.1065
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1064
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1092
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1061
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1063
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1196
+DSHR,verify both signatures (server side),0.109
+DSHR,verify both signatures (server side),0.1164
+DSHR,verify both signatures (server side),0.1072
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1068
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1046
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1046
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1044
+DSHR,verify both signatures (server side),0.1043
+DSHR,verify both signatures (server side),0.1047
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1094
+DSHR,verify both signatures (server side),0.1072
+DSHR,verify both signatures (server side),0.1068
+DSHR,verify both signatures (server side),0.1067
+DSHR,verify both signatures (server side),0.1072
+DSHR,verify both signatures (server side),0.1075
+DSHR,verify both signatures (server side),0.1077
+DSHR,verify both signatures (server side),0.106
+DSHR,verify both signatures (server side),0.1064
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1046
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1046
+DSHR,verify both signatures (server side),0.1114
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1072
+DSHR,verify both signatures (server side),0.1044
+DSHR,verify both signatures (server side),0.1043
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1075
+DSHR,verify both signatures (server side),0.1065
+DSHR,verify both signatures (server side),0.1074
+DSHR,verify both signatures (server side),0.1083
+DSHR,verify both signatures (server side),0.1069
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1087
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1075
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.106
+DSHR,verify both signatures (server side),0.1045
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1088
+DSHR,verify both signatures (server side),0.1061
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1061
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1077
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.107
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1061
+DSHR,verify both signatures (server side),0.1067
+DSHR,verify both signatures (server side),0.1063
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.109
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1061
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.106
+DSHR,verify both signatures (server side),0.1065
+DSHR,verify both signatures (server side),0.107
+DSHR,verify both signatures (server side),0.1075
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1046
+DSHR,verify both signatures (server side),0.1086
+DSHR,verify both signatures (server side),0.1067
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1047
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1047
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1092
+DSHR,verify both signatures (server side),0.1077
+DSHR,verify both signatures (server side),0.1067
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1047
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1071
+DSHR,verify both signatures (server side),0.1047
+DSHR,verify both signatures (server side),0.1045
+DSHR,verify both signatures (server side),0.1043
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1069
+DSHR,verify both signatures (server side),0.1066
+DSHR,verify both signatures (server side),0.1065
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1054
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1047
+DSHR,verify both signatures (server side),0.1086
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1061
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1064
+DSHR,verify both signatures (server side),0.1069
+DSHR,verify both signatures (server side),0.107
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1061
+DSHR,verify both signatures (server side),0.106
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1063
+DSHR,verify both signatures (server side),0.1088
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1073
+DSHR,verify both signatures (server side),0.107
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1063
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1074
+DSHR,verify both signatures (server side),0.1071
+DSHR,verify both signatures (server side),0.1068
+DSHR,verify both signatures (server side),0.1065
+DSHR,verify both signatures (server side),0.106
+DSHR,verify both signatures (server side),0.1072
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.1056
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1041
+DSHR,verify both signatures (server side),0.1044
+DSHR,verify both signatures (server side),0.1052
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.1119
+DSHR,verify both signatures (server side),0.1076
+DSHR,verify both signatures (server side),0.1063
+DSHR,verify both signatures (server side),0.1055
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1058
+DSHR,verify both signatures (server side),0.1059
+DSHR,verify both signatures (server side),0.1063
+DSHR,verify both signatures (server side),0.1045
+DSHR,verify both signatures (server side),0.1049
+DSHR,verify both signatures (server side),0.1057
+DSHR,verify both signatures (server side),0.106
+DSHR,verify both signatures (server side),0.1063
+DSHR,verify both signatures (server side),0.1068
+DSHR,verify both signatures (server side),0.1069
+DSHR,verify both signatures (server side),0.1062
+DSHR,verify both signatures (server side),0.1051
+DSHR,verify both signatures (server side),0.1053
+DSHR,verify both signatures (server side),0.1077
+DSHR,verify both signatures (server side),0.1048
+DSHR,verify both signatures (server side),0.105
+DSHR,verify both signatures (server side),0.106
+DSHR,verify both signatures (server side),0.1071
+DSHR,verify both signatures (server side),0.1082
+DSHR,verify both signatures (server side),0.1078
+DSHR,verify both signatures (server side),0.1079

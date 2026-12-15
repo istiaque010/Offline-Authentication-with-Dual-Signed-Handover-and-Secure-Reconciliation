@@ -1,0 +1,9 @@
+hypothesis,family,metric,comparison,first,second,diff pp [95% CI],test,p,p (Holm),n
+H1 security non-inferiority,confirmatory,KC,PROPOSED_v04 - B3F,2.6,2.6,"+0.01 [-0.08, +0.10]",one-sided bootstrap non-inferiority,0.0005,0.0005,24931
+H2 availability,confirmatory,LDSR,PROPOSED_v04 - B3F,28.6,27.3,"+1.33 [+1.03, +1.65]","exact McNemar, two-sided",5.2e-18,1e-17,20511
+H3 security vs v0.3,confirmatory,KC,PROPOSED_v04 - PROPOSED_v03,2.6,9.1,"-6.49 [-6.80, -6.15]","exact McNemar, two-sided",0,0,24931
+G1 UAR guardrail,guardrail,UAR,PROPOSED_v04 - B3F,2.6,3.6,"-1.00 [-1.29, -0.72]",one-sided bootstrap non-inferiority,0.0005,0.001,5806
+G2 exposure guardrail,guardrail,exposure,PROPOSED_v04 - B3F,7.3,6.2,"+1.12 [+0.51, +1.77]",one-sided bootstrap non-inferiority,0.64,0.64,2142
+D availability cost vs v0.3,descriptive,LDSR,PROPOSED_v04 - PROPOSED_v03,28.6,32.8,"-4.19 [-4.69, -3.68]","exact McNemar, two-sided",1e-58,—,20511
+D v0.3 replication: LDSR,descriptive,LDSR,PROPOSED_v03 - B3F,32.8,27.3,"+5.52 [+5.07, +5.96]","exact McNemar, two-sided",7.1e-133,—,20511
+D v0.3 replication: KC,descriptive,KC,PROPOSED_v03 - B3F,9.1,2.6,"+6.50 [+6.19, +6.81]","exact McNemar, two-sided",0,—,24931

@@ -1,0 +1,24 @@
+# Operational-mix threat model used by the main benchmark (all values are ASSUMPTIONS,
+# varied in sensitivity analyses; see docs/THREAT_MODEL.md).
+outage_hours: [0, 0.5, 1, 2, 4, 8, 12, 24]
+snapshot_lag_minutes: [0, 15, 30, 60, 120, 240, 480]
+attack_rate: 0.20                # fraction of attempts that are attacker-initiated
+attack_mix:                      # conditional on an attack
+  forged: 0.10
+  impersonation: 0.20
+  replay: 0.10
+  substitution: 0.10
+  compromise: 0.40
+  relay: 0.10
+attacker_value_targeting_alpha: 1.0   # P(attack | value) proportional to (value/median)^alpha
+uv_compromise_given_key_compromise: 0.10
+revocation:
+  hazard_per_hour: 0.004         # authoritative revocations of legitimate orders
+  reason_mix: {cancel: 0.6, reassign: 0.2, account_compromise: 0.2}
+physical_handover_given_authorized: 1.0
+compromise_model:                # how the independent (UV) key gets stolen with the primary key
+  mode: independent              # v0.1 assumption, kept for the operational mix (DECISIONS D-30)
+  # parameters used only when mode: correlated (v0.2 designed set + sensitivity conditions)
+  device_theft_share: 0.5        # share of key compromises that are device thefts
+  unlock_bypass_given_theft: 0.6 # thief also unlocks the UV-gated key
+  uv_given_remote_exfiltration: 0.02

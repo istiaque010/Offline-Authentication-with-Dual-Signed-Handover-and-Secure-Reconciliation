@@ -1,0 +1,13 @@
+invariant,property,checks,failures,note
+I1,no valid OAC signature -> never authorize,2776,0,
+I2,wrong order/package binding -> never authorize,2648,0,
+I3,mandatory freshness violated -> never authorize (PROPOSED),8413,0,
+I4,replayed / cross-session response -> never authorize (holder-proof systems),2058,0,
+I5,"incomplete/invalid dual signature -> never fulfilled (PROPOSED, B3)",40,0,
+I6,at most one fulfillment per package (all trials),158640,0,
+I7,re-upload never creates a second fulfillment (uploaded S19 events),32,0,
+I9,SAR never ACCEPTs an action revoked before handover,4644,0,
+I6b,concurrent conflicting submissions (multi-process),200,0,SQLite BEGIN IMMEDIATE + UNIQUE
+I7b,process crash inside SAR transaction then retry,25,0,os._exit mid-transaction
+I8,server state / ground truth never accessed by offline actors,7,0,audit-hook enforced subprocess isolation tests
+ALL,automated test suite (pytest),110,0,skipped=0

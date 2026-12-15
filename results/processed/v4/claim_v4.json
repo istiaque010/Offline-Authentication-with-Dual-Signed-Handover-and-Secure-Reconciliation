@@ -1,0 +1,9 @@
+{
+  "H1_noninferior_KC": true,
+  "H2_more_LDSR": true,
+  "G1_UAR_holds": true,
+  "G2_exposure_holds": false,
+  "claim_supported": true,
+  "qualified_by_guardrail": true,
+  "rule": "'v0.4 gives stolen-key protection non-inferior to B3F while completing more legitimate offline deliveries' is SUPPORTED only if H1 and H2 reject (Holm) with H2 effect > 0 AND G1 and G2 hold; if a guardrail fails the claim must be qualified by it; if H1 or H2 fails it is NOT supported"
+}

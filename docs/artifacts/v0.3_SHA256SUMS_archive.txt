@@ -1,0 +1,16 @@
+5788d4853ede475fb3ef51d301d0022da796b9b6b8fd70e69277f06c9efbb8c6 *./data/manifests/v3_corr.jsonl.gz
+6849282cf9e0a80e5842022f5140e50c5f28d27ebbeac9f77614072b8946470a *./data/manifests/v3_f04.jsonl.gz
+0bfe5c65884722933fafbd187b45e4a961eaefe4a64ada72ba2892ee566271d1 *./data/manifests/v3_families.jsonl.gz
+dc23836de4d57fd16e5bb41079ab3f28f0f266043f98a247c75b56badf05b399 *./data/manifests/v3_kc.jsonl.gz
+62e5722fb378ea3276fa5a2007a5bf792f4a61625d936a90d1f312248ba9cf4e *./data/manifests/v3_mix.jsonl.gz
+ed4bfe11807b5393837fbc3cfe421eb39be5825f2dd7f28e0edf5eddda6104b3 *./data/manifests/v3_rev.jsonl.gz
+78faccf8bbe921456b530c4da5c88918546e0fe70506d7f8c1361a7a98a31838 *./data/manifests/v3_sensitivity.jsonl.gz
+9b44cc2a6c34fe71f70d04b3b53f2ce4e1f4dd15ee40cdab23d481f3f04bd6de *./results/raw/v3/qr_measurements_protocol.csv.gz
+5c0eec8d39acc5c3060069a5c18132f661fac55fac965c4cdb3404cf4484d80d *./results/raw/v3/reconciliation_protocol.csv.gz
+bb7a44bf2988560c36b1432ccb0961c3e9be605c5ce2d54b016a95a6924a63bd *./results/raw/v3/timings.csv.gz
+3bd87e186b62e04a820626de9e5acad704baefa5fc5bc0c3bb6eb8664317ade9 *./results/raw/v3/trials.jsonl.gz
+268f2ae1da5ebf87f0338f1c508d06bac380cc62a85eb7b9fc25f6e52978c94e *./results/raw/v3/trials_confirm.jsonl.gz
+13943fe35ce4cb3357e8f97437608c2a734e896e71b572dd7fa6714039b60452 *./results/raw/v3/trials_designed.jsonl.gz
+10f30c404fecc836281be734a07c4cb359020ba8a12283444644afa9b55c1159 *./results/raw/v3/trials_explore.jsonl.gz
+240c3d7dcdc2fe4d491c7e99082e14b318014fc4db6156ff0a7f2cae2fa8d719 *./results/raw/v3/trials_families.jsonl.gz
+2bccd287ef0cccfd194c3c0bfb46ad00d073523acf42dff2bb41081a58c54576 *./results/raw/v3/trials_sensitivity.jsonl.gz

@@ -1,0 +1,9 @@
+# Root configuration. Component files in this directory are loaded automatically.
+project: offline-delivery-research
+runtime_dir: runtime
+results_dir: results
+data_dir: data
+sqlite:
+  actor_synchronous: NORMAL      # WAL + NORMAL for actor DBs during bulk experiments
+  server_synchronous: FULL       # server SAR uses FULL durability
+hosting: inprocess               # inprocess | subprocess (actors as isolated OS processes)

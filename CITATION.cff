@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Offline Authentication with Dual-Signed Handover and Secure Reconciliation"
+type: software
+license: MIT
+repository-code: "https://github.com/istiaque010/Offline-Authentication-with-Dual-Signed-Handover-and-Secure-Reconciliation"
+authors:
+  - family-names: Ahmed
+    given-names: Istiaque
+    orcid: "https://orcid.org/0000-0002-3112-6568"
+  - family-names: Igboanusi
+    given-names: Ikechi Saviour
+    orcid: "https://orcid.org/0000-0003-2325-5105"
+  - family-names: Kim
+    given-names: Dong-Seong
+    orcid: "https://orcid.org/0000-0002-2977-5964"
+keywords:
+  - offline authentication
+  - secure delivery
+  - reconciliation
+  - digital signatures
+  - ProVerif

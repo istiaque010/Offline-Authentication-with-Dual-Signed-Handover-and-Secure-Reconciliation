@@ -1,0 +1,9 @@
+item,value
+envelope,"canonical CBOR {v, t, p (canonical CBOR payload), c (CRC32)}"
+text encoding,OD1+ Base45 (QR alphanumeric mode) | OD1~ Base64url (byte mode)
+multi-frame header,ODF:<msgid8>:<idx>:<count>: (msgid = SHA-256 prefix of full text)
+ECC / box / border,M / 4 px / 4 modules
+max chars per frame / frames,1000 / 8
+decoder,OpenCV QRCodeDetectorAruco on PNG pixels
+max tested single-QR payload (bytes),"{""base45"": 1500, ""base64url"": 1500}"
+security,integrity/authenticity from Ed25519 signatures only; CRC detects transport corruption

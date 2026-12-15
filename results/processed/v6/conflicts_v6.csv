@@ -1,0 +1,16 @@
+scenario,sar_mode,submissions,metric,k,n,rate,ci_low,ci_high,upper95_if_zero,exactly_one
+concurrent_conflicting_sessions,naive,4000,double_fulfilment,1000,1000,1.0,0.9963179161031341,1.0,,0
+duplicate_uploads_k2,naive,2000,double_fulfilment,1000,1000,1.0,0.9963179161031341,1.0,,0
+duplicate_uploads_k5,naive,5000,double_fulfilment,1000,1000,1.0,0.9963179161031341,1.0,,0
+concurrent_conflicting_sessions,idempotent,4000,double_fulfilment,1000,1000,1.0,0.9963179161031341,1.0,,0
+duplicate_uploads_k2,idempotent,2000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+duplicate_uploads_k5,idempotent,5000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+concurrent_conflicting_sessions,no_revocation,4000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+duplicate_uploads_k2,no_revocation,2000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+duplicate_uploads_k5,no_revocation,5000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+concurrent_conflicting_sessions,upload_time_revocation,4000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+duplicate_uploads_k2,upload_time_revocation,2000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+duplicate_uploads_k5,upload_time_revocation,5000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+concurrent_conflicting_sessions,full,4000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+duplicate_uploads_k2,full,2000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000
+duplicate_uploads_k5,full,5000,double_fulfilment,0,1000,0.0,0.0,0.0036820838968656716,0.0029912495450953314,1000

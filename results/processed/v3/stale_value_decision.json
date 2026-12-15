@@ -1,0 +1,7 @@
+{
+  "w_stale_value_selected": 0.4,
+  "LDSR_diff_pp": 0.5761613251710479,
+  "LDSR_p_holm": 0.00039251628462595365,
+  "keep_in_claimed_model": true,
+  "rule": "f*v stays in the claimed contribution only if the 5-feature variant selects w_fv > 0 at the primary cell AND its test LDSR exceeds the 4-feature PROPOSED with Holm-adjusted p < 0.05 (secondary family); otherwise it is reported as not useful"
+}

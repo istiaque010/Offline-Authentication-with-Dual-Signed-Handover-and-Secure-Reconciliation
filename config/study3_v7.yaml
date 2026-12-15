@@ -1,0 +1,49 @@
+# Study 3 parameters (docs/plans/STUDY3_DUAL_SIGNATURE_AND_RECONCILIATION_ORACLE.md).
+# Loaded only by experiments/v7a.py and v7b.py, so earlier stages' configuration is unaffected.
+statistics:
+  alpha: 0.05
+  correction: holm
+  paired_test: exact_mcnemar
+  bootstrap_resamples: 2000
+  practical_difference_pp: 1.0
+  zero_event_upper_bound: clopper_pearson_one_sided_95
+  no_difference_upper_bound_pct: 0.1
+v7a:
+  frozen_policy: FARE               # stage v6 label of the frozen v0.4 mandatory-floor policy
+  arms: [D, R, C, U]
+  attacks_sealed: [H0, X1, X2, X3, X4, S1, S2, S3, S4, S5, P1, P2, P3, L1, L2, F1, F2, F3]
+  attacks_channel: [H0, S4, P3]
+  holm_attacks: [X1, X2, X3, X4, S1, S2, S3, S4, S5, P1, P2, P3]
+  holm_faults: [F1, F2, F3]
+  instances: {evaluation: 3000, development: 60}
+  seed_base: {evaluation: 16101, development: 16001}
+  attribution_cases: {evaluation: 3000, development: 60}
+  backdate_within_s: [30, 290]
+  backdate_beyond_s: [310, 3600]
+  overhead: {repetitions: 5, reps_per_operation: 2000}
+v7b:
+  designs:
+    SAR: {sar_mode: full, settlement: false}
+    ALT1: {sar_mode: no_revocation, settlement: false}
+    ALT2: {sar_mode: upload_time_revocation, settlement: false}
+    ALT3: {sar_mode: status_cutoff, settlement: false}
+    ALT4: {sar_mode: full, settlement: true}
+  settlement_window_h: 24
+  semantics: {primary: S1, alternatives: [S2, S3]}
+  strata: [B01, B02, B03, B04, B05, B06, B07, B08, B09, B10, B11, B12, B13, B14, B15]
+  order_strata: [B10, B11, B12, B13]
+  order_replays: 3
+  histories: {evaluation: 3000, development: 300}
+  seed_base: {evaluation: 17101, development: 17001}
+  revocation_hazard_per_h: 0.05
+  recipient_tolerance_s: 300
+  declared_skew_s: 60
+  crash:
+    designs: [SAR, ALT1, ALT2, ALT3]   # ALT4 shares SAR's commit path, and a single upload is unaffected by settlement
+    points: [crash_before_event_insert, crash_after_event_insert, crash_before_commit]
+    modes: [per_event, batch]
+    batch_size: 20
+    trials: {evaluation: 500, development: 10}
+    seed_base: {evaluation: 17301, development: 17051}
+  reference_set_per_stratum: 8
+  primary_metrics: [incorrect_acceptance, incorrect_rejection, false_dispute]
