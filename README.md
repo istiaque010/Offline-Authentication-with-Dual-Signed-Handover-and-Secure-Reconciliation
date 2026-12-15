@@ -2,7 +2,7 @@
 
 Research prototype, experiment pipeline and formal model for the article
 
-> **Offline Authentication with Dual-Signed Handover and Secure Reconciliation for E-Commerce Delivery Systems**
+> **Offline Authentication with Dual-Signed Handover and Secure Reconciliation for Online Delivery Systems**
 > Istiaque Ahmed, Ikechi Saviour Igboanusi, Dong-Seong Kim (manuscript, 2026).
 
 The code lets a courier hand over a prepaid parcel safely while **neither the courier's nor the recipient's phone can
@@ -285,7 +285,7 @@ If you use this code, please cite the article (citation details will be added af
 ```bibtex
 @unpublished{ahmed2026offline,
   author = {Ahmed, Istiaque and Igboanusi, Ikechi Saviour and Kim, Dong-Seong},
-  title  = {Offline Authentication with Dual-Signed Handover and Secure Reconciliation for E-Commerce Delivery Systems},
+  title  = {Offline Authentication with Dual-Signed Handover and Secure Reconciliation for Online Delivery Systems},
   note   = {Manuscript},
   year   = {2026}
 }
